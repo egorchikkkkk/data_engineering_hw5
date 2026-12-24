@@ -1,0 +1,52 @@
+Name:                 priority-low-5fc5b
+Namespace:            default
+Priority:             100
+Priority Class Name:  lab-low
+Service Account:      default
+Node:                 <none>
+Labels:               batch.kubernetes.io/controller-uid=cbb5bb09-2fc6-4f3f-956d-7a459c31466a
+                      batch.kubernetes.io/job-name=priority-low
+                      controller-uid=cbb5bb09-2fc6-4f3f-956d-7a459c31466a
+                      job-name=priority-low
+Annotations:          <none>
+Status:               Pending
+IP:                   
+IPs:                  <none>
+Controlled By:        Job/priority-low
+Containers:
+  sleeper:
+    Image:      skills-mapreduce:local
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      /bin/sh
+      -c
+    Args:
+      sleep 600
+    Limits:
+      cpu:     6
+      memory:  64Mi
+    Requests:
+      cpu:        6
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-6p8pp (ro)
+Conditions:
+  Type           Status
+  PodScheduled   False 
+Volumes:
+  kube-api-access-6p8pp:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age                  From               Message
+  ----     ------            ----                 ----               -------
+  Warning  FailedScheduling  106s (x2 over 2m6s)  default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Insufficient cpu.

@@ -1,0 +1,68 @@
+Name:                 priority-high-l49k7
+Namespace:            default
+Priority:             1000
+Priority Class Name:  lab-high
+Service Account:      default
+Node:                 hw5-resources-control-plane/172.20.0.2
+Start Time:           Thu, 24 Dec 2026 05:49:18 +0300
+Labels:               batch.kubernetes.io/controller-uid=58b625c1-7727-4e8c-a81d-459be03c6414
+                      batch.kubernetes.io/job-name=priority-high
+                      controller-uid=58b625c1-7727-4e8c-a81d-459be03c6414
+                      job-name=priority-high
+Annotations:          <none>
+Status:               Running
+IP:                   10.244.0.21
+IPs:
+  IP:           10.244.0.21
+Controlled By:  Job/priority-high
+Containers:
+  sleeper:
+    Container ID:  containerd://0fa745c09461ab8dd564352694b55f4ed999b5ac8b698cd6715237f946cf3c65
+    Image:         skills-mapreduce:local
+    Image ID:      docker.io/library/import-2026-12-24@sha256:ef44aa4b064880af1ef44e725cbd146d6c229e012dab91e66a29bc59e083a679
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      /bin/sh
+      -c
+    Args:
+      sleep 600
+    State:          Running
+      Started:      Thu, 24 Dec 2026 05:49:18 +0300
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     6
+      memory:  64Mi
+    Requests:
+      cpu:        6
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-cnd6s (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-cnd6s:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age    From               Message
+  ----     ------            ----   ----               -------
+  Warning  FailedScheduling  2m16s  default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node hw5-resources-control-plane, preempting 1 victims
+  Normal   Scheduled         106s   default-scheduler  Successfully assigned default/priority-high-l49k7 to hw5-resources-control-plane
+  Normal   Pulled            106s   kubelet            spec.containers{sleeper}: Container image "skills-mapreduce:local" already present on machine and can be accessed by the pod
+  Normal   Created           106s   kubelet            spec.containers{sleeper}: Container created
+  Normal   Started           106s   kubelet            spec.containers{sleeper}: Container started

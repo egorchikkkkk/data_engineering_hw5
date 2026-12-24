@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: priority-high
+spec:
+  template:
+    spec:
+      priorityClassName: lab-high
+      restartPolicy: Never
+      containers:
+        - name: sleeper
+          image: skills-mapreduce:local
+          imagePullPolicy: Never
+          command: ["/bin/sh", "-c"]
+          args: ["sleep 600"]
+          resources:
+            requests:
+              cpu: "6"
+              memory: 32Mi
+            limits:
+              cpu: "6"
+              memory: 64Mi

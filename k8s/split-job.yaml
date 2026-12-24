@@ -1,0 +1,39 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: split-csv
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: splitter
+          image: skills-mapreduce:local
+          imagePullPolicy: Never
+          command:
+            - uv
+            - run
+            - --no-sync
+            - python
+            - src/split_csv.py
+          env:
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-credentials
+                  key: access-key
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-credentials
+                  key: secret-key
+          resources:
+            requests:
+              cpu: 500m
+              memory: 256Mi
+              ephemeral-storage: 1Gi
+            limits:
+              cpu: "1"
+              memory: 512Mi
+              ephemeral-storage: 2Gi

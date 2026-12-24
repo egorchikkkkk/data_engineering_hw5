@@ -1,0 +1,54 @@
+Name:             quota-two
+Namespace:        quota-lab
+Selector:         batch.kubernetes.io/controller-uid=8c2a6eeb-edf5-44d9-9539-b29dbb21ae9d
+Labels:           batch.kubernetes.io/controller-uid=8c2a6eeb-edf5-44d9-9539-b29dbb21ae9d
+                  batch.kubernetes.io/job-name=quota-two
+                  controller-uid=8c2a6eeb-edf5-44d9-9539-b29dbb21ae9d
+                  job-name=quota-two
+Annotations:      <none>
+Parallelism:      1
+Completions:      1
+Completion Mode:  NonIndexed
+Suspend:          false
+Backoff Limit:    6
+Start Time:       Thu, 24 Dec 2026 06:15:01 +0300
+Pods Statuses:    0 Active (0 Ready) / 0 Succeeded / 0 Failed
+Pod Template:
+  Labels:  batch.kubernetes.io/controller-uid=8c2a6eeb-edf5-44d9-9539-b29dbb21ae9d
+           batch.kubernetes.io/job-name=quota-two
+           controller-uid=8c2a6eeb-edf5-44d9-9539-b29dbb21ae9d
+           job-name=quota-two
+  Containers:
+   sleeper:
+    Image:      skills-mapreduce:local
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      /bin/sh
+      -c
+    Args:
+      sleep 600
+    Limits:
+      cpu:     1
+      memory:  128Mi
+    Requests:
+      cpu:         700m
+      memory:      64Mi
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type     Reason        Age    From            Message
+  ----     ------        ----   ----            -------
+  Warning  FailedCreate  4m39s  job-controller  Error creating: pods "quota-two-5j8t7" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  4m38s  job-controller  Error creating: pods "quota-two-p2c82" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  4m36s  job-controller  Error creating: pods "quota-two-t6rwc" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  4m32s  job-controller  Error creating: pods "quota-two-hgctv" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  4m24s  job-controller  Error creating: pods "quota-two-xm66c" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  4m8s   job-controller  Error creating: pods "quota-two-28f46" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  3m36s  job-controller  Error creating: pods "quota-two-6rkvf" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  2m36s  job-controller  Error creating: pods "quota-two-46mk5" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  96s    job-controller  Error creating: pods "quota-two-x8sw6" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1
+  Warning  FailedCreate  36s    job-controller  (combined from similar events): Error creating: pods "quota-two-l98n8" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=700m, used: requests.cpu=700m, limited: requests.cpu=1

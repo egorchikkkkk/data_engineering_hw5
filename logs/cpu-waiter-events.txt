@@ -1,0 +1,51 @@
+Name:             cpu-waiter-2hpvb
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             <none>
+Labels:           batch.kubernetes.io/controller-uid=b7482bc9-a48e-4e86-b2a3-7ec8707dc2c6
+                  batch.kubernetes.io/job-name=cpu-waiter
+                  controller-uid=b7482bc9-a48e-4e86-b2a3-7ec8707dc2c6
+                  job-name=cpu-waiter
+Annotations:      <none>
+Status:           Pending
+IP:               
+IPs:              <none>
+Controlled By:    Job/cpu-waiter
+Containers:
+  sleeper:
+    Image:      skills-mapreduce:local
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      /bin/sh
+      -c
+    Args:
+      sleep 600
+    Limits:
+      cpu:     6
+      memory:  64Mi
+    Requests:
+      cpu:        6
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-lwv7n (ro)
+Conditions:
+  Type           Status
+  PodScheduled   False 
+Volumes:
+  kube-api-access-lwv7n:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age                    From               Message
+  ----     ------            ----                   ----               -------
+  Warning  FailedScheduling  2m50s (x5 over 2m59s)  default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.

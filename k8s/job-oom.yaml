@@ -1,0 +1,40 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-oom
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: calculation
+          image: skills-mapreduce:local
+          imagePullPolicy: Never
+          args:
+            - --endpoint
+            - http://host.docker.internal:9010
+            - --bucket
+            - hh-lake
+            - --key
+            - it_vacancies_2024.csv
+            - --chunk-size
+            - "5000"
+          env:
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-source
+                  key: access-key
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-source
+                  key: secret-key
+          resources:
+            requests:
+              cpu: 100m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 128Mi

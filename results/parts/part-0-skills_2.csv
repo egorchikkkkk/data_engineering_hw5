@@ -1,0 +1,7015 @@
+skill_1,skill_2,count
+.net core,.net framework,1
+.net core,android,1
+.net core,asp.net core,1
+.net core,atlassian confluence,1
+.net core,atlassian jira,1
+.net core,c#,1
+.net core,ef,1
+.net core,ef core,1
+.net core,git,1
+.net core,gitlab,1
+.net core,ms sql,1
+.net core,openapi,1
+.net core,postgresql,1
+.net core,rabbitmq,1
+.net core,react,1
+.net core,redis,1
+.net core,typescript,1
+.net core,wpf,1
+.net framework,android,3
+.net framework,asp.net,1
+.net framework,c#,2
+.net framework,docker,1
+.net framework,ef,1
+.net framework,ef core,1
+.net framework,git,2
+.net framework,ios,1
+.net framework,maui,1
+.net framework,ms sql,1
+.net framework,mysql,1
+.net framework,net core,1
+.net framework,openapi,2
+.net framework,oracle pl/sql,1
+.net framework,postgresql,2
+.net framework,solid,1
+.net framework,windows forms,1
+.net framework,wpf,1
+.net framework,xamarin,2
+.net framework,разработка по,1
+1с программирование,1с: документооборот,2
+1с программирование,1с: предприятие 8,2
+1с программирование,agile project management,2
+1с программирование,atlassian confluence,2
+1с программирование,atlassian jira,2
+1с программирование,entity framework,2
+1с программирование,postgresql,2
+1с программирование,rest,2
+1с программирование,sql,2
+1с программирование,активные продажи,2
+1с программирование,бизнес-анализ,2
+1с программирование,информационные технологии,2
+1с программирование,обновление конфигурации 1с,2
+1с программирование,обучение и развитие,2
+1с программирование,разработка по,2
+1с программирование,разработка технических заданий,2
+1с: документооборот,1с: предприятие 8,2
+1с: документооборот,agile project management,2
+1с: документооборот,atlassian confluence,2
+1с: документооборот,atlassian jira,2
+1с: документооборот,entity framework,2
+1с: документооборот,postgresql,2
+1с: документооборот,rest,2
+1с: документооборот,sql,2
+1с: документооборот,активные продажи,2
+1с: документооборот,бизнес-анализ,2
+1с: документооборот,информационные технологии,2
+1с: документооборот,обновление конфигурации 1с,2
+1с: документооборот,обучение и развитие,2
+1с: документооборот,разработка по,2
+1с: документооборот,разработка технических заданий,2
+1с: предприятие 8,agile project management,2
+1с: предприятие 8,atlassian confluence,2
+1с: предприятие 8,atlassian jira,2
+1с: предприятие 8,entity framework,2
+1с: предприятие 8,postgresql,2
+1с: предприятие 8,rest,2
+1с: предприятие 8,sql,2
+1с: предприятие 8,активные продажи,2
+1с: предприятие 8,бизнес-анализ,2
+1с: предприятие 8,информационные технологии,2
+1с: предприятие 8,обновление конфигурации 1с,2
+1с: предприятие 8,обучение и развитие,2
+1с: предприятие 8,разработка по,2
+1с: предприятие 8,разработка технических заданий,2
+active directory,android sdk,1
+active directory,code review,1
+active directory,git,1
+active directory,java,1
+active directory,jetpack compose,1
+active directory,jira,1
+active directory,kotlin,1
+active directory,mvi,1
+active directory,mvvm,1
+active directory,rest,1
+active directory,rest api,1
+active directory,sqlite,1
+active directory,ооп,1
+active directory,рефакторинг кода,1
+activity-ktx,android,1
+activity-ktx,android sdk,1
+activity-ktx,androidx,1
+activity-ktx,cardview,1
+activity-ktx,cicerone,1
+activity-ktx,compose,1
+activity-ktx,dagger,1
+activity-ktx,firebase,1
+activity-ktx,glide,1
+activity-ktx,oracle,1
+activity-ktx,room,1
+activity-ktx,sql,1
+adjust,amplitude,1
+adjust,appmetrica,1
+adjust,appsflyer,1
+adjust,architecture components,1
+adjust,concurrency,1
+adjust,mvvm,1
+adjust,коммуникабельность,1
+adobe photoshop,android,1
+adobe photoshop,c#,1
+adobe photoshop,git,1
+adobe photoshop,html5,1
+adobe photoshop,ios,1
+adobe photoshop,java,1
+adobe photoshop,javascript,1
+adobe photoshop,linux,1
+adobe photoshop,mac os,1
+adobe photoshop,maui,1
+adobe photoshop,swift alliance,1
+adobe photoshop,wpf,1
+adobe photoshop,xamarin,1
+adobe photoshop,xcode,1
+adobe photoshop,английский язык,1
+adobe photoshop,работа в графических редакторах,1
+afnetworking,alamofire,2
+afnetworking,cocoapods,2
+afnetworking,git,2
+afnetworking,ios,2
+afnetworking,ios sdk,2
+afnetworking,promisekit,1
+afnetworking,storyboard/xib,2
+afnetworking,swift,3
+afnetworking,xcode,2
+agile,android,3
+agile,android framework,1
+agile,android sdk,1
+agile,android studio,1
+agile,aosp,1
+agile,api,2
+agile,clean architecture,2
+agile,cocoa touch,1
+agile,code review,1
+agile,confluence,1
+agile,core text,1
+agile,dagger,1
+agile,dart,4
+agile,figma,2
+agile,firebase,1
+agile,flutter,4
+agile,gerrit,1
+agile,git,5
+agile,gradle,1
+agile,ios,6
+agile,java,1
+agile,jetpack compose,1
+agile,jira,1
+agile,json api,1
+agile,kanban,2
+agile,koltin flow,1
+agile,kotlin,2
+agile,mobile,2
+agile,mvi,1
+agile,mvp,1
+agile,mvvm,1
+agile,mvvw,1
+agile,objective-c,2
+agile,postman,1
+agile,react,1
+agile,react native,1
+agile,rest api,5
+agile,retrofit,1
+agile,room,1
+agile,scrum,7
+agile,solid,2
+agile,sqlite,1
+agile,swagger,2
+agile,swift,3
+agile,typescript,1
+agile,ui,1
+agile,unit testing,2
+agile,unit-тесты,1
+agile,битрикс 24,2
+agile,ооп,2
+agile,работа в команде,1
+agile project management,atlassian confluence,2
+agile project management,atlassian jira,2
+agile project management,entity framework,2
+agile project management,gitlab,1
+agile project management,postgresql,2
+agile project management,react native,1
+agile project management,rest,2
+agile project management,sql,2
+agile project management,активные продажи,2
+agile project management,бизнес-анализ,2
+agile project management,информационные технологии,2
+agile project management,обновление конфигурации 1с,2
+agile project management,обучение и развитие,2
+agile project management,разработка по,3
+agile project management,разработка технических заданий,2
+agile project management,удаленная работа,1
+agile project management,управление командой,1
+aidl,android hal,1
+aidl,aosp,1
+aidl,c++/c,1
+aidl,camera2,1
+aidl,camera3,1
+aidl,driver,1
+aidl,hidl,1
+aidl,linux,1
+alamofire,apollo,1
+alamofire,autolayout,2
+alamofire,carthage,1
+alamofire,clean architecture,1
+alamofire,cocoapods,3
+alamofire,combine,2
+alamofire,coredata,1
+alamofire,firebase,1
+alamofire,foundation,2
+alamofire,git,4
+alamofire,graphgl,1
+alamofire,graphql,1
+alamofire,ios,4
+alamofire,ios 15+,1
+alamofire,ios sdk,2
+alamofire,keychain,1
+alamofire,kingfisher,1
+alamofire,moya,1
+alamofire,mvvm,2
+alamofire,realm,1
+alamofire,rest,1
+alamofire,rxswift,1
+alamofire,snapkit,1
+alamofire,spm,1
+alamofire,starscream,1
+alamofire,storyboard/xib,2
+alamofire,swift,5
+alamofire,swiftui,1
+alamofire,uikit,2
+alamofire,unit testing,1
+alamofire,urlsession,1
+alamofire,view,1
+alamofire,websocket,1
+alamofire,xcode,4
+alamofire,ооп,1
+ami,aptio,1
+ami,assembler,1
+ami,c/c++,1
+ami,coreboot,1
+ami,edk2,1
+ami,insyde h2o,1
+ami,uefi,1
+ami,x86_x64,1
+amplitude,appmetrica,1
+amplitude,appsflyer,1
+amplitude,architecture components,1
+amplitude,concurrency,1
+amplitude,mvvm,1
+amplitude,коммуникабельность,1
+android,android 7.0+,1
+android,android api,1
+android,android framework,1
+android,android jetpack,2
+android,android material,2
+android,android qt,1
+android,android sdk,121
+android,android studio,18
+android,android ui,1
+android,androidx,1
+android,angular,1
+android,aosp,3
+android,api,6
+android,appsflyer,1
+android,asp.net,1
+android,atlassian confluence,3
+android,atlassian jira,7
+android,ble,2
+android,bloc,4
+android,bug tracking systems,1
+android,c#,4
+android,c++,5
+android,c/c++,2
+android,canva,1
+android,cardview,1
+android,charts,1
+android,ci/cd,12
+android,cicerone,1
+android,clean architecture,9
+android,cli,1
+android,cocoa,1
+android,cocoapods,1
+android,code review,1
+android,compose,10
+android,compose multiplatform,4
+android,confluence,1
+android,coroutines,23
+android,css,1
+android,dager,2
+android,dagger,11
+android,dagger 2,19
+android,dagger2,5
+android,dart,32
+android,design patterns,1
+android,desktop,2
+android,developer,1
+android,development,2
+android,docker,5
+android,dry,1
+android,ef,1
+android,ef core,1
+android,electron,1
+android,figma,3
+android,firebase,6
+android,flow,1
+android,flutter,47
+android,flutterflow,1
+android,frontend,1
+android,fvm,1
+android,game programming,1
+android,gamedev,1
+android,gerrit,1
+android,git,83
+android,github,2
+android,gitlab,2
+android,gitlab ci,1
+android,glide,1
+android,gms + hms,1
+android,google analytics,2
+android,google maps api,2
+android,google play,1
+android,google play console,1
+android,google play market,1
+android,gradle,13
+android,graphql,2
+android,hilt,8
+android,html,1
+android,html5,3
+android,http,5
+android,imageloader,1
+android,ionic,1
+android,ios,75
+android,iot,1
+android,iphone,1
+android,it,1
+android,java,99
+android,java script,1
+android,java se,8
+android,javascript,14
+android,jenkins,1
+android,jetpack,2
+android,jetpack compose,10
+android,jetpack navigation,1
+android,jira,6
+android,jquery,1
+android,js,2
+android,json,8
+android,json api,17
+android,jssip,1
+android,junit,2
+android,kiss,1
+android,kmm,2
+android,kmp,2
+android,koin,3
+android,koltin flow,1
+android,kotlin,190
+android,kotlin coroutine,2
+android,kotlin coroutines,6
+android,kotlin dsl,1
+android,kotlin multiplatform,1
+android,ktor,1
+android,linux,4
+android,mac os,4
+android,material design,3
+android,maui,1
+android,meteorjs,1
+android,mobile application development,1
+android,mobile developer,1
+android,mongodb,3
+android,mpv,2
+android,ms sql,2
+android,mvc,4
+android,mvi,9
+android,mvi coroutines,1
+android,mvp,14
+android,mvvm,41
+android,mvvw,1
+android,mysql,1
+android,net core,1
+android,node.js,2
+android,nosql,1
+android,objective-c,3
+android,openapi,2
+android,oracle,1
+android,oracle pl/sql,1
+android,orm,2
+android,php,2
+android,postgresql,7
+android,pwa,1
+android,python,4
+android,qml,2
+android,qt,2
+android,react,7
+android,react native,16
+android,react.js,1
+android,reactjs,1
+android,realm,2
+android,redux,5
+android,rest,21
+android,rest api,17
+android,restful,1
+android,restful api,1
+android,retrofit,23
+android,retrofit + okhttp,1
+android,retrofit 2,1
+android,retrofit2,1
+android,room,8
+android,rps,1
+android,rx,3
+android,rxjava,24
+android,rxjava 2,3
+android,rxjava2,1
+android,scicharts,1
+android,scrum,9
+android,sdk,3
+android,server driven ui,1
+android,snapshot testing,1
+android,soap,3
+android,solid,14
+android,solid edge,2
+android,sql,5
+android,sqlite,10
+android,swift,16
+android,swift alliance,4
+android,typescript,8
+android,ui,3
+android,ui-тесты,1
+android,ui/ux,1
+android,uikit,2
+android,unit testing,3
+android,unit-тестирование,1
+android,unit-тесты,1
+android,unity,3
+android,version control system,1
+android,viper,1
+android,visualstudio,1
+android,vue,1
+android,web,6
+android,web sql,1
+android,webrtc,1
+android,websocket,3
+android,websockets,1
+android,webview,2
+android,windows forms,1
+android,wpf,1
+android,xamarin,2
+android,xcode,3
+android,xib,1
+android,xml,5
+android,yandex сервис,1
+android,youtrack,1
+android,алгоритмы,1
+android,аналитическое мышление,3
+android,английский язык,18
+android,база данных: oracle,3
+android,базы данных,3
+android,банковское по,1
+android,верстка на xml,1
+android,дизайн интерфейсов,1
+android,желание обучаться,3
+android,линейное программирование,1
+android,многопоточность,1
+android,мобильные приложения,7
+android,немецкий язык,2
+android,обучение и развитие,1
+android,онлайн касса,1
+android,ооп,25
+android,оптимизация кода,2
+android,паттерны,1
+android,паттерны проектирования,1
+android,приложения,1
+android,программирование,1
+android,программист,3
+android,программист мобильных приложений,1
+android,работа в команде,2
+android,работа в условиях многозадачности,2
+android,работа с банками,1
+android,разрабатывать приложения,1
+android,разработка,2
+android,разработка мобильных приложений,1
+android,разработка нового продукта,3
+android,разработка по,14
+android,разработка под android,1
+android,разработчик,1
+android,с#,1
+android,сicerone,3
+android,сoroutines,3
+android,сustomview,1
+android,средний middle,1
+android,тестирование android,1
+android,торговая площадка,1
+android,удаленная работа,4
+android,умение адаптироваться,1
+android,управление проектами,1
+android 7.0+,gms + hms,1
+android 7.0+,java,1
+android 7.0+,kotlin,1
+android 7.0+,retrofit2,1
+android api,coroutines,1
+android api,git,1
+android api,gitlab,1
+android api,gradle,1
+android api,jetpack,1
+android api,junit,1
+android api,kotlin,1
+android api,mvvm,1
+android api,solid,1
+android framework,android sdk,1
+android framework,android studio,1
+android framework,aosp,1
+android framework,clean architecture,1
+android framework,confluence,1
+android framework,dagger,1
+android framework,gerrit,1
+android framework,gradle,1
+android framework,java,1
+android framework,jetpack compose,1
+android framework,jira,1
+android framework,koltin flow,1
+android framework,kotlin,1
+android framework,mvi,1
+android framework,mvp,1
+android framework,mvvw,1
+android framework,scrum,1
+android framework,unit-тесты,1
+android hal,aosp,1
+android hal,c++/c,1
+android hal,camera2,1
+android hal,camera3,1
+android hal,driver,1
+android hal,hidl,1
+android hal,linux,1
+android jetpack,android sdk,2
+android jetpack,dagger 2,2
+android jetpack,hilt,2
+android jetpack,kotlin,2
+android material,coroutines,2
+android material,kotlin,3
+android material,mvvm,2
+android material,scrum,2
+android qt,android sdk,1
+android qt,c++,1
+android qt,compose,1
+android qt,flutter,1
+android qt,jetpack,1
+android qt,swift,1
+android qt,ui,1
+android sdk,android studio,15
+android sdk,android ui,1
+android sdk,androidx,1
+android sdk,aosp,2
+android sdk,api,1
+android sdk,api для web приложений,3
+android sdk,appsflyer,1
+android sdk,appstore,1
+android sdk,atlassian confluence,1
+android sdk,atlassian jira,1
+android sdk,bloc,1
+android sdk,c#,1
+android sdk,c++,3
+android sdk,c/c++,1
+android sdk,cardview,1
+android sdk,ci/cd,6
+android sdk,cicerone,1
+android sdk,clean architecture,7
+android sdk,code review,2
+android sdk,compose,9
+android sdk,confluence,1
+android sdk,coroutines,15
+android sdk,dager,2
+android sdk,dagger,7
+android sdk,dagger 2,13
+android sdk,dagger2,3
+android sdk,dart,1
+android sdk,development,2
+android sdk,docker,1
+android sdk,dry,1
+android sdk,firebase,2
+android sdk,flow,2
+android sdk,flutter,8
+android sdk,gambling industry,1
+android sdk,gerrit,1
+android sdk,git,58
+android sdk,github,2
+android sdk,gitlab,1
+android sdk,glide,1
+android sdk,google analytics,1
+android sdk,google play,1
+android sdk,google play market,1
+android sdk,gradle,13
+android sdk,graphql,1
+android sdk,hilt,6
+android sdk,html5,2
+android sdk,http,4
+android sdk,ios,4
+android sdk,java,86
+android sdk,java script,1
+android sdk,java se,8
+android sdk,javascript,2
+android sdk,jetpack,1
+android sdk,jetpack compose,13
+android sdk,jira,7
+android sdk,js,1
+android sdk,json,6
+android sdk,json api,8
+android sdk,kiss,1
+android sdk,kmp,1
+android sdk,koin,3
+android sdk,koltin flow,1
+android sdk,kotlin,136
+android sdk,kotlin coroutines,7
+android sdk,kotlin dsl,1
+android sdk,ktor,1
+android sdk,linux,2
+android sdk,material design,3
+android sdk,mongodb,2
+android sdk,mpv,2
+android sdk,ms sql,1
+android sdk,mvc,2
+android sdk,mvi,8
+android sdk,mvi coroutines,1
+android sdk,mvp,11
+android sdk,mvvm,31
+android sdk,mvvw,1
+android sdk,okhttp,4
+android sdk,oracle,1
+android sdk,orm,2
+android sdk,postgresql,2
+android sdk,python,2
+android sdk,react,1
+android sdk,react native,3
+android sdk,realm,1
+android sdk,redux,2
+android sdk,rest,11
+android sdk,rest api,11
+android sdk,retrofit,20
+android sdk,retrofit + okhttp,1
+android sdk,room,6
+android sdk,rps,1
+android sdk,rx,1
+android sdk,rxjava,14
+android sdk,rxjava2,3
+android sdk,scrum,3
+android sdk,sdk,3
+android sdk,server driven ui,1
+android sdk,snapshot testing,1
+android sdk,soap,1
+android sdk,solid,6
+android sdk,sql,5
+android sdk,sqlite,13
+android sdk,swift,1
+android sdk,swift alliance,2
+android sdk,tcp/ip,1
+android sdk,ui,4
+android sdk,uikit,1
+android sdk,unit testing,6
+android sdk,unit-тесты,1
+android sdk,unity,1
+android sdk,viper,1
+android sdk,websocket,5
+android sdk,webview,3
+android sdk,wedding photography,1
+android sdk,xml,4
+android sdk,youtrack,2
+android sdk,аналитическое мышление,3
+android sdk,английский язык,9
+android sdk,база данных: oracle,3
+android sdk,базы данных,3
+android sdk,банковское по,1
+android sdk,быстрое обучение,1
+android sdk,корпоративная этика,1
+android sdk,линейное программирование,1
+android sdk,мобильные приложения,1
+android sdk,немецкий язык,2
+android sdk,онлайн касса,1
+android sdk,ооп,23
+android sdk,паттерны проектирования,2
+android sdk,работа в условиях многозадачности,1
+android sdk,работа с банками,1
+android sdk,разработка нового продукта,3
+android sdk,разработка по,9
+android sdk,рефакторинг кода,1
+android sdk,с#,1
+android sdk,сicerone,3
+android sdk,сoroutines,4
+android sdk,умение адаптироваться,1
+android studio,aosp,2
+android studio,c#,1
+android studio,c++,1
+android studio,c/c++,1
+android studio,clean architecture,3
+android studio,compose,1
+android studio,confluence,1
+android studio,coroutines,2
+android studio,dagger,2
+android studio,dagger 2,1
+android studio,dart,2
+android studio,developer,1
+android studio,development,2
+android studio,figma,1
+android studio,firebase,1
+android studio,flutter,2
+android studio,frontend,1
+android studio,gerrit,1
+android studio,git,9
+android studio,github,1
+android studio,gitlab,1
+android studio,google play console,1
+android studio,gradle,7
+android studio,hilt,1
+android studio,hms,1
+android studio,html5,2
+android studio,ios,1
+android studio,iphone,1
+android studio,java,13
+android studio,javascript,1
+android studio,jetpack compose,5
+android studio,jira,1
+android studio,jquery,1
+android studio,json,2
+android studio,json api,2
+android studio,koltin flow,1
+android studio,kotlin,20
+android studio,kotlin coroutines,1
+android studio,linux,1
+android studio,mvc,2
+android studio,mvi,2
+android studio,mvp,2
+android studio,mvvm,4
+android studio,mvvw,1
+android studio,objective-c,1
+android studio,postgresql,1
+android studio,react,1
+android studio,react native,1
+android studio,realm,1
+android studio,retrofit,2
+android studio,rxjava,3
+android studio,scrum,1
+android studio,solid,3
+android studio,sqlite,1
+android studio,swift,1
+android studio,uikit,1
+android studio,unit-тесты,1
+android studio,unity,1
+android studio,vue,1
+android studio,xcode,2
+android studio,xml,2
+android studio,английский язык,4
+android studio,мобильные приложения,1
+android studio,немецкий язык,2
+android studio,ооп,3
+android studio,паттерны проектирования,1
+android studio,приложения,1
+android studio,программирование,1
+android studio,программист,1
+android studio,работа в условиях многозадачности,1
+android studio,разработка,1
+android studio,разработка по,2
+android studio,разработчик,1
+android studio,тестирование android,1
+android ui,flutter,2
+android ui,gitlab ci/cd,2
+android ui,google analytics,1
+android ui,google play market,1
+android ui,java,2
+android ui,jetpack compose,2
+android ui,jira,1
+android ui,kotlin,3
+android ui,kotlin multiplatform,2
+android ui,material design,1
+android ui,rest,1
+android ui,rps,1
+android ui,youtrack,1
+androidx,cardview,1
+androidx,cicerone,1
+androidx,compose,1
+androidx,dagger,1
+androidx,firebase,1
+androidx,glide,1
+androidx,oracle,1
+androidx,room,1
+androidx,sql,1
+angular,electron,1
+angular,ionic,1
+angular,ios,1
+angular,react,1
+angular,react native,1
+angular,typescript,1
+angular,web sql,1
+angularjs,docker,1
+angularjs,php,1
+angularjs,react-native,1
+angularjs,rest,1
+ansi c++,dart,1
+ansi c++,flutter,1
+ansi c++,git,1
+ansi c++,java,1
+ansi c++,rest,1
+aosp,c++/c,1
+aosp,c/c++,1
+aosp,camera2,1
+aosp,camera3,1
+aosp,clean architecture,1
+aosp,confluence,1
+aosp,coroutines,1
+aosp,dagger,1
+aosp,driver,1
+aosp,gerrit,1
+aosp,git,2
+aosp,gradle,2
+aosp,hidl,1
+aosp,java,2
+aosp,jetpack compose,1
+aosp,jira,1
+aosp,koltin flow,1
+aosp,kotlin,4
+aosp,launcher,1
+aosp,linux,1
+aosp,mvi,1
+aosp,mvp,1
+aosp,mvvw,1
+aosp,scrum,1
+aosp,unit-тесты,1
+apache cassandra,java,1
+apache cassandra,kotlin,1
+apache cassandra,nosql,1
+apache cordova,css,1
+apache cordova,html,1
+apache cordova,java,1
+apache cordova,javascript,1
+apache cordova,saas,1
+apache cordova,swift,1
+apache cordova,vue.js,1
+apache cordova,мобильная разработка,1
+apache cordova,мобильные приложения,1
+apache cordova,работать в команде,1
+apache kafka,docker,4
+apache kafka,git,1
+apache kafka,grpc,2
+apache kafka,hibernate,1
+apache kafka,istio,2
+apache kafka,java,7
+apache kafka,json api,1
+apache kafka,jwt,2
+apache kafka,kafka,1
+apache kafka,keycloak,2
+apache kafka,kotlin,6
+apache kafka,kubernetes,4
+apache kafka,microservices,2
+apache kafka,mongodb,1
+apache kafka,mysql,1
+apache kafka,oracle,2
+apache kafka,postgresql,6
+apache kafka,postman,1
+apache kafka,redis,2
+apache kafka,rest,1
+apache kafka,rest api,1
+apache kafka,scala,1
+apache kafka,soap,2
+apache kafka,spring boot,3
+apache kafka,spring framework,3
+apache kafka,sql,1
+apache kafka,английский язык,1
+apache kafka,микросервисная архитектура,1
+apache maven,api,1
+apache maven,clickhouse,1
+apache maven,flyway,1
+apache maven,git,1
+apache maven,gradle,1
+apache maven,hibernate,1
+apache maven,java,3
+apache maven,kafka,1
+apache maven,kotlin,1
+apache maven,postgres,1
+apache maven,postgresql,2
+apache maven,redis,1
+apache maven,rest,1
+apache maven,solid,1
+apache maven,spring boot,1
+apache maven,spring framework,3
+apache maven,sql,3
+apache maven,unit testing,1
+apache maven,английский язык,1
+apache maven,микросервисы,1
+apache tomcat,cuba platform,2
+apache tomcat,gradle,2
+apache tomcat,hibernate,2
+apache tomcat,java,2
+apache tomcat,jmix,2
+apache tomcat,kotlin,2
+apache tomcat,postgresql,2
+apache tomcat,spring boot,2
+apache tomcat,spring framework,2
+apache tomcat,sql,2
+api,appstore,1
+api,atlassian jira,2
+api,bios,1
+api,boost,1
+api,c++,1
+api,c/c++,1
+api,canva,1
+api,clickhouse,1
+api,cmake,1
+api,dart,5
+api,django framework,1
+api,docker,3
+api,docker-compose,2
+api,fastapi,1
+api,figma,2
+api,flutter,9
+api,flyway,1
+api,git,14
+api,gitlab,1
+api,gradle,1
+api,hibernate,1
+api,html,1
+api,http,2
+api,https,1
+api,ios,10
+api,java,5
+api,javascript,2
+api,json api,3
+api,junior,1
+api,kafka,1
+api,kotlin,4
+api,linux,4
+api,middle,1
+api,mobile,2
+api,mobile developer,1
+api,ms sql,1
+api,mvc,2
+api,mysql,3
+api,node.js,1
+api,php,1
+api,postgres,1
+api,postgresql,1
+api,python,5
+api,react native,1
+api,redis,1
+api,rest,4
+api,rest api,5
+api,restapi,1
+api,scrum,2
+api,shell scripting,1
+api,solid,1
+api,spring boot,1
+api,spring framework,1
+api,sql,4
+api,sqlite,1
+api,swagger,2
+api,swift,2
+api,swiftui,1
+api,uefi,1
+api,uikit,1
+api,unit testing,1
+api,английский язык,3
+api,битрикс 24,2
+api,верстка,1
+api,деловая коммуникация,2
+api,знание английского языка,2
+api,линейное программирование,1
+api,микросервисы,1
+api,ооп,4
+api,оптимизация кода,2
+api,разработка по,2
+api для web приложений,compose,3
+api для web приложений,git,3
+api для web приложений,java,3
+api для web приложений,jetpack compose,3
+api для web приложений,kotlin,3
+api для web приложений,kotlin coroutines,3
+api для web приложений,mvvm,3
+api для web приложений,okhttp,3
+api для web приложений,rest api,3
+api для web приложений,retrofit,3
+api для web приложений,room,2
+api для web приложений,rxjava2,3
+api для web приложений,unit testing,3
+api для web приложений,websocket,2
+api для web приложений,ооп,3
+api: graphql,auto_route,1
+api: graphql,bloc,1
+api: graphql,freezed,1
+api: graphql,graphql_codegen,1
+apns,ci cd,1
+apns,git,1
+apns,github,1
+apns,ios,1
+apns,ios sdk,1
+apns,json api,1
+apns,mvc,1
+apns,mvp,1
+apns,mvvm,1
+apns,objective-c,1
+apns,rest-api,1
+apns,swift,1
+apns,ui,1
+apns,ооп,1
+apollo,clean architecture,1
+apollo,foundation,1
+apollo,git,1
+apollo,graphql,1
+apollo,ios 15+,1
+apollo,kingfisher,1
+apollo,mvvm,1
+apollo,swift,1
+apollo,swiftui,1
+apollo,view,1
+apollo,xcode,1
+appium,java,2
+appium,мобильное тестирование,2
+apple store,bloc,1
+apple store,clean architecture,1
+apple store,dart,1
+apple store,dio,1
+apple store,flutter,1
+apple store,frontend,1
+apple store,git,1
+apple store,google play,1
+apple store,grasp,1
+apple store,rest,1
+apple store,riverpod,1
+apple store,solid,1
+apple store,tdd,1
+apple store,ui,1
+apple store,мобильная разработка,1
+apple store,приложения,1
+apple store,рефакторинг кода,1
+appmetrica,appsflyer,1
+appmetrica,architecture components,1
+appmetrica,concurrency,1
+appmetrica,dart,1
+appmetrica,dio,1
+appmetrica,figma,1
+appmetrica,firebase,1
+appmetrica,flutter,1
+appmetrica,mvvm,1
+appmetrica,коммуникабельность,1
+appsflyer,architecture components,1
+appsflyer,concurrency,1
+appsflyer,firebase,1
+appsflyer,java,1
+appsflyer,kotlin,1
+appsflyer,mvvm,1
+appsflyer,react native,1
+appsflyer,webview,1
+appsflyer,коммуникабельность,1
+appstore,c#,1
+appstore,fastlane,1
+appstore,firebase,1
+appstore,flutter,1
+appstore,gambling industry,1
+appstore,git,1
+appstore,google play,1
+appstore,ios,2
+appstore,kotlin,1
+appstore,mobx,1
+appstore,node.js,1
+appstore,react,2
+appstore,react native,1
+appstore,react native gesture handler,1
+appstore,react native navigation,1
+appstore,react native reanimated,1
+appstore,swift,1
+appstore,ui,1
+appstore,unity,1
+appstore,webview,1
+appstore,wedding photography,1
+appstore,аккредитованная ит-компания,1
+appstore,быстрое обучение,1
+appstore,мобильные приложения,1
+appstore,удаленная работа,1
+appstore,фитнес,1
+appstorespy,aso,1
+appstorespy,asomobile,1
+appstorespy,firebase,1
+appstorespy,sensortower,1
+appstorespy,аналитическое мышление,1
+appstorespy,организаторские навыки,1
+aptio,assembler,1
+aptio,c/c++,1
+aptio,coreboot,1
+aptio,edk2,1
+aptio,insyde h2o,1
+aptio,uefi,1
+aptio,x86_x64,1
+ar,arkit,1
+ar,git,1
+ar,ios,1
+ar,swift,1
+ar,swiftui,1
+arc,c++,1
+arc,cfnetwork,1
+arc,core animation,1
+arc,foundation,1
+arc,gcd,1
+arc,ios,1
+arc,mac os,1
+arc,mrc,1
+arc,objective-c,1
+arc,opengl es,1
+arc,tcp,1
+arc,uikit,1
+arc,xcode,1
+architecture components,concurrency,1
+architecture components,mvvm,1
+architecture components,коммуникабельность,1
+arkit,cocoapods,1
+arkit,cordova,1
+arkit,coredata,1
+arkit,figma,1
+arkit,firebase,1
+arkit,flutter,1
+arkit,git,2
+arkit,ionic,1
+arkit,ios,3
+arkit,react native,1
+arkit,realitykit,2
+arkit,realm,1
+arkit,scenekit,1
+arkit,spm,1
+arkit,swift,3
+arkit,swift package manage,1
+arkit,swiftui,2
+arkit,uikit,1
+arkit,urlsession,1
+arkit,vision pro,1
+arkit,vr,1
+arkit,xamarin,1
+arkit,xr,1
+aso,asomobile,1
+aso,firebase,1
+aso,git,1
+aso,ios,1
+aso,sensortower,1
+aso,swift,1
+aso,webview,1
+aso,аналитическое мышление,1
+aso,организаторские навыки,1
+asomobile,firebase,1
+asomobile,sensortower,1
+asomobile,аналитическое мышление,1
+asomobile,организаторские навыки,1
+asp.net,c#,1
+asp.net,ios,1
+asp.net,maui,1
+asp.net,oracle pl/sql,1
+asp.net,xamarin,1
+asp.net core,asp.net mvc,1
+asp.net core,atlassian confluence,1
+asp.net core,atlassian jira,1
+asp.net core,c#,1
+asp.net core,gitlab,1
+asp.net core,jquery,1
+asp.net core,kotlin,1
+asp.net core,ms visual studio,1
+asp.net core,oracle,1
+asp.net core,rabbitmq,1
+asp.net core,react,1
+asp.net core,react native,1
+asp.net core,redis,1
+asp.net core,sql,1
+asp.net core,typescript,1
+asp.net core,vue.js,1
+asp.net core,веб-программирование,1
+asp.net mvc,c#,1
+asp.net mvc,jquery,1
+asp.net mvc,kotlin,1
+asp.net mvc,ms visual studio,1
+asp.net mvc,oracle,1
+asp.net mvc,react native,1
+asp.net mvc,sql,1
+asp.net mvc,vue.js,1
+asp.net mvc,веб-программирование,1
+assembler,c/c++,1
+assembler,coreboot,1
+assembler,edk2,1
+assembler,insyde h2o,1
+assembler,uefi,1
+assembler,x86_x64,1
+async,await,2
+async,cocoapods,1
+async,combine,1
+async,git,1
+async,ios,1
+async,ios sdk,1
+async,moya,1
+async,swift,2
+async,swiftui,2
+async,the elm architecture,1
+async,uikit,1
+async,unidirectional data flow,1
+async,ооп,1
+async/await,combine,1
+async/await,ios,1
+async/await,swift,1
+async/await,swiftui,1
+async/await,uikit,1
+atlassian confluence,atlassian jira,5
+atlassian confluence,code review,1
+atlassian confluence,css,1
+atlassian confluence,entity framework,2
+atlassian confluence,git,3
+atlassian confluence,gitlab,1
+atlassian confluence,ios,1
+atlassian confluence,java,1
+atlassian confluence,java se,1
+atlassian confluence,javascript,1
+atlassian confluence,jira,1
+atlassian confluence,js,1
+atlassian confluence,kotlin,2
+atlassian confluence,mongodb,1
+atlassian confluence,mvvm,1
+atlassian confluence,nosql,1
+atlassian confluence,postgresql,3
+atlassian confluence,rabbitmq,1
+atlassian confluence,react,2
+atlassian confluence,react native,2
+atlassian confluence,react.js,1
+atlassian confluence,reactjs,1
+atlassian confluence,redis,1
+atlassian confluence,redux,1
+atlassian confluence,rest,2
+atlassian confluence,sql,2
+atlassian confluence,swift,1
+atlassian confluence,typescript,3
+atlassian confluence,xcode,1
+atlassian confluence,активные продажи,2
+atlassian confluence,английский язык,1
+atlassian confluence,бизнес-анализ,2
+atlassian confluence,информационные технологии,2
+atlassian confluence,обновление конфигурации 1с,2
+atlassian confluence,обучение и развитие,2
+atlassian confluence,разработка по,2
+atlassian confluence,разработка технических заданий,2
+atlassian jira,canva,1
+atlassian jira,compose,1
+atlassian jira,coredata,1
+atlassian jira,coroutines,1
+atlassian jira,css,1
+atlassian jira,design patterns,2
+atlassian jira,docker,1
+atlassian jira,entity framework,2
+atlassian jira,flutter,1
+atlassian jira,git,9
+atlassian jira,gitlab,2
+atlassian jira,ios,6
+atlassian jira,java,4
+atlassian jira,javascript,2
+atlassian jira,js,1
+atlassian jira,json,2
+atlassian jira,json api,1
+atlassian jira,kmm,1
+atlassian jira,kotlin,5
+atlassian jira,kotlin multiplatform mobile,1
+atlassian jira,linux,1
+atlassian jira,mongodb,1
+atlassian jira,ms sql,1
+atlassian jira,nosql,1
+atlassian jira,postgresql,4
+atlassian jira,rabbitmq,1
+atlassian jira,react,2
+atlassian jira,react native,3
+atlassian jira,react.js,1
+atlassian jira,reactjs,1
+atlassian jira,redis,1
+atlassian jira,redux,1
+atlassian jira,rest,3
+atlassian jira,rest api,1
+atlassian jira,rxswift,2
+atlassian jira,solid,1
+atlassian jira,sql,3
+atlassian jira,swift,4
+atlassian jira,typescript,3
+atlassian jira,xcode,1
+atlassian jira,xml,1
+atlassian jira,активные продажи,2
+atlassian jira,английский язык,2
+atlassian jira,бизнес-анализ,2
+atlassian jira,информационные технологии,2
+atlassian jira,обновление конфигурации 1с,2
+atlassian jira,обучение и развитие,2
+atlassian jira,ооп,4
+atlassian jira,разработка по,2
+atlassian jira,разработка технических заданий,2
+auto_route,bloc,1
+auto_route,freezed,1
+auto_route,graphql_codegen,1
+autolayout,carthage,1
+autolayout,cocoapods,2
+autolayout,combine,1
+autolayout,coredata,1
+autolayout,foundation,1
+autolayout,git,1
+autolayout,graphgl,1
+autolayout,ios,3
+autolayout,moya,1
+autolayout,mvc,1
+autolayout,mvi,1
+autolayout,mvp,1
+autolayout,mvvm,2
+autolayout,realm,2
+autolayout,rest,1
+autolayout,rxswift,1
+autolayout,solid,1
+autolayout,spm,1
+autolayout,swift,5
+autolayout,swift concurrency,1
+autolayout,swiftui,1
+autolayout,uikit,5
+autolayout,unit testing,1
+autolayout,unit-тестами,1
+autolayout,urlsession,1
+autolayout,viper,3
+autolayout,websocket,1
+autolayout,xcode,2
+autolayout,ооп,1
+autolayout,работа в команде,1
+autolayout,управление командой,1
+avfoundation,cocoapods,1
+avfoundation,core data,1
+avfoundation,grand central dispatch,1
+avfoundation,swift,1
+avfoundation,swiftpm,1
+avfoundation,uikit,1
+await,cocoapods,1
+await,combine,1
+await,git,1
+await,ios,1
+await,ios sdk,1
+await,moya,1
+await,swift,2
+await,swiftui,2
+await,the elm architecture,1
+await,uikit,1
+await,unidirectional data flow,1
+await,ооп,1
+baremetal,bios,1
+baremetal,c,1
+baremetal,linux,1
+baremetal,uefi,1
+baremetal,x86,1
+bash,c++,2
+bash,c/c++,2
+bash,linux,2
+bash,open source,2
+bash,python,2
+bash,qt,2
+bash,sailfish os,2
+bdui,ios,1
+bdui,kotlin,1
+bdui,spring framework,1
+bdui,swift,1
+beta-тестирования,cocoapods,1
+beta-тестирования,foundation,1
+beta-тестирования,ios,1
+beta-тестирования,macos,1
+beta-тестирования,mvvm,1
+beta-тестирования,objective-c,1
+beta-тестирования,office,1
+beta-тестирования,pr-консультирование,1
+beta-тестирования,swift,1
+beta-тестирования,xcode,1
+beta-тестирования,мобильные приложения,1
+beta-тестирования,модульное тестирование,1
+beta-тестирования,навыки разрешения спорных ситуаций,1
+beta-тестирования,оптимизация кода,1
+beta-тестирования,"опытный пользователь пк, знание ms office",1
+beta-тестирования,организационная осведомленность,1
+beta-тестирования,удаленная работа,1
+beta-тестирования,улаживание конфликтов,1
+beta-тестирования,эффективное принятие решений,1
+bios,boost,1
+bios,c,1
+bios,c++,1
+bios,cmake,1
+bios,git,1
+bios,linux,2
+bios,python,1
+bios,shell scripting,1
+bios,uefi,2
+bios,x86,1
+ble,dart,1
+ble,flutter,2
+ble,git,1
+ble,ios,2
+ble,iot,1
+ble,meteorjs,1
+bloc,clean architecture,2
+bloc,dart,11
+bloc,dio,3
+bloc,docker,3
+bloc,figma,1
+bloc,firebase,1
+bloc,flutter,11
+bloc,flutter async,1
+bloc,flutter_bloc,1
+bloc,freezed,2
+bloc,frontend,1
+bloc,git,6
+bloc,go_router,1
+bloc,google play,1
+bloc,graphql_codegen,1
+bloc,grasp,1
+bloc,ios,4
+bloc,json api,4
+bloc,kotlin,1
+bloc,mac os,3
+bloc,mvvm,1
+bloc,odata,1
+bloc,provider,3
+bloc,rest,1
+bloc,rest api,4
+bloc,restapi,1
+bloc,riverpod,1
+bloc,scrum,1
+bloc,solid,3
+bloc,tdd,1
+bloc,ui,1
+bloc,websocket,1
+bloc,yandex map kit,1
+bloc,английский язык,3
+bloc,мобильная разработка,1
+bloc,ооп,2
+bloc,приложения,1
+bloc,рефакторинг кода,1
+bloc / provider,dart,2
+bloc / provider,flutter,2
+bloc / provider,желание быть наставником,2
+blockchain,crypto,1
+blockchain,css,1
+blockchain,es6,1
+blockchain,git,1
+blockchain,javascript,1
+blockchain,less,1
+blockchain,mobx,1
+blockchain,react,1
+blockchain,react native,2
+blockchain,react navigation,1
+blockchain,redux,1
+blockchain,rest api,1
+blockchain,rxjs,1
+blockchain,scss,1
+blockchain,typescript,2
+blockchain,web3,1
+boost,c++,1
+boost,cmake,1
+boost,git,1
+boost,linux,1
+boost,python,1
+boost,shell scripting,1
+boost,uefi,1
+bug tracking systems,kotlin,1
+bug tracking systems,mvvm,1
+bug tracking systems,swift,1
+bug tracking systems,version control system,1
+buildroot,device tree source,1
+buildroot,pci,1
+buildroot,uefi,1
+buildroot,uefi bios,1
+buildroot,программист,1
+c,linux,1
+c,uefi,1
+c,x86,1
+c#,dart,1
+c#,developer,1
+c#,ef,1
+c#,ef core,1
+c#,flutter,2
+c#,frontend,1
+c#,gambling industry,1
+c#,game programming,1
+c#,gamedev,1
+c#,git,4
+c#,ios,4
+c#,iphone,1
+c#,java,1
+c#,javascript,1
+c#,jquery,2
+c#,kotlin,3
+c#,maui,2
+c#,ms sql,1
+c#,ms visual studio,1
+c#,mvc,1
+c#,objective-c,1
+c#,openapi,1
+c#,oracle,1
+c#,oracle pl/sql,1
+c#,postgresql,1
+c#,react,2
+c#,react native,2
+c#,sql,1
+c#,swift,1
+c#,ui,1
+c#,unity,2
+c#,vue,1
+c#,vue.js,1
+c#,webview,1
+c#,wedding photography,1
+c#,wpf,2
+c#,xamarin,2
+c#,xcode,1
+c#,быстрое обучение,1
+c#,веб-программирование,1
+c#,мобильные приложения,2
+c#,ооп,2
+c#,приложения,1
+c#,программирование,1
+c#,программист,1
+c#,работа в графических редакторах,1
+c#,разработка,1
+c#,разработчик,1
+c++,c/c++,2
+c++,cfnetwork,1
+c++,cmake,5
+c++,combine,1
+c++,compose,1
+c++,core animation,1
+c++,core data,1
+c++,dagger 2,1
+c++,flutter,1
+c++,foundation,1
+c++,gcd,1
+c++,git,4
+c++,gradle,2
+c++,gtest,2
+c++,ios,1
+c++,java,2
+c++,jetpack,1
+c++,jetpack compose,1
+c++,kotlin,4
+c++,linux,7
+c++,mac os,1
+c++,mrc,1
+c++,objective-c,1
+c++,open source,2
+c++,opengl es,1
+c++,postgresql,2
+c++,python,3
+c++,qml,2
+c++,qt,4
+c++,realm,1
+c++,rest api,1
+c++,sailfish os,2
+c++,shell scripting,1
+c++,sqlite,2
+c++,stl,2
+c++,swift,4
+c++,tcp,1
+c++,tcp/ip,2
+c++,uefi,1
+c++,ui,1
+c++,uikit,2
+c++,xcode,1
+c++,кроссплатформенная разработка,2
+c++,многопоточность,2
+c++/c,camera2,1
+c++/c,camera3,1
+c++/c,driver,1
+c++/c,hidl,1
+c++/c,linux,1
+c/c++,coreboot,1
+c/c++,coroutines,1
+c/c++,edk2,1
+c/c++,git,1
+c/c++,gradle,1
+c/c++,http,1
+c/c++,insyde h2o,1
+c/c++,ios,2
+c/c++,java,2
+c/c++,kotlin,1
+c/c++,linux,2
+c/c++,mac os,1
+c/c++,node.js,1
+c/c++,objective-c,1
+c/c++,open source,2
+c/c++,php,1
+c/c++,python,3
+c/c++,qt,2
+c/c++,react native,1
+c/c++,sailfish os,2
+c/c++,swift,1
+c/c++,uefi,1
+c/c++,windows 7,1
+c/c++,x86_x64,1
+camera2,camera3,1
+camera2,driver,1
+camera2,hidl,1
+camera2,linux,1
+camera3,driver,1
+camera3,hidl,1
+camera3,linux,1
+camunda,java,1
+camunda,postgresql,1
+camunda,spring framework,1
+canva,flutter,1
+canva,git,1
+canva,ios,1
+canva,rest,1
+canva,rest api,1
+canva,ооп,1
+cardview,cicerone,1
+cardview,compose,1
+cardview,dagger,1
+cardview,firebase,1
+cardview,glide,1
+cardview,oracle,1
+cardview,room,1
+cardview,sql,1
+carthage,cocoapods,1
+carthage,coredata,1
+carthage,foundation,1
+carthage,graphgl,1
+carthage,realm,1
+carthage,rest,1
+carthage,spm,1
+carthage,uikit,1
+carthage,urlsession,1
+carthage,websocket,1
+carthage,xcode,1
+carthage,ооп,1
+centrifugo,coroutines,1
+centrifugo,dagger2,1
+centrifugo,exoplayer,1
+centrifugo,jetpack compose,1
+centrifugo,kotlin,1
+centrifugo,mvi/mvvm,1
+centrifugo,okhttp3,1
+centrifugo,retrofit2,1
+centrifugo,room,1
+centrifugo,rxjava3,1
+centrifugo,services,1
+centrifugo,websockets,1
+centrifugo,workmanager,1
+cfnetwork,core animation,1
+cfnetwork,foundation,1
+cfnetwork,gcd,1
+cfnetwork,ios,1
+cfnetwork,mac os,1
+cfnetwork,mrc,1
+cfnetwork,objective-c,1
+cfnetwork,opengl es,1
+cfnetwork,tcp,1
+cfnetwork,uikit,1
+cfnetwork,xcode,1
+charts,git,1
+charts,ios,1
+charts,java,1
+charts,javascript,1
+charts,php,1
+charts,scicharts,1
+charts,swift,1
+charts,websockets,1
+charts,xib,1
+charts,английский язык,1
+charts,обучение и развитие,1
+ci cd,git,1
+ci cd,github,1
+ci cd,ios,1
+ci cd,ios sdk,1
+ci cd,json api,1
+ci cd,mvc,1
+ci cd,mvp,1
+ci cd,mvvm,1
+ci cd,objective-c,1
+ci cd,rest-api,1
+ci cd,swift,1
+ci cd,ui,1
+ci cd,ооп,1
+ci/cd,clean architecture,1
+ci/cd,coredata,2
+ci/cd,coroutines,2
+ci/cd,dagger 2,1
+ci/cd,dagger2,2
+ci/cd,dart,4
+ci/cd,docker,4
+ci/cd,fastapi,1
+ci/cd,feign,1
+ci/cd,firebase,1
+ci/cd,flow,1
+ci/cd,flutter,4
+ci/cd,git,10
+ci/cd,github,2
+ci/cd,gradle,1
+ci/cd,graphql,2
+ci/cd,hibernate,2
+ci/cd,hilt,2
+ci/cd,ios,11
+ci/cd,java,7
+ci/cd,java core,1
+ci/cd,java servlets,1
+ci/cd,javascript,2
+ci/cd,jenkins,1
+ci/cd,json api,2
+ci/cd,junit,1
+ci/cd,kafka,3
+ci/cd,keycloak,1
+ci/cd,koin,1
+ci/cd,kotlin,12
+ci/cd,ktor,1
+ci/cd,kubernetes,2
+ci/cd,linux,2
+ci/cd,liquibase,1
+ci/cd,mvc,1
+ci/cd,mvi,2
+ci/cd,mvvm,2
+ci/cd,nosql,2
+ci/cd,performance,1
+ci/cd,postgresql,2
+ci/cd,python,2
+ci/cd,rabbitmq,2
+ci/cd,react native,2
+ci/cd,realm,2
+ci/cd,redis,1
+ci/cd,redux,2
+ci/cd,rest,4
+ci/cd,rest api,3
+ci/cd,retrofit,1
+ci/cd,room,1
+ci/cd,rxjava,2
+ci/cd,server driven ui,1
+ci/cd,snapshot testing,1
+ci/cd,soap,1
+ci/cd,solid,5
+ci/cd,spring,1
+ci/cd,spring batch,1
+ci/cd,spring boot,1
+ci/cd,spring framework,4
+ci/cd,sql,2
+ci/cd,storekit,2
+ci/cd,swift,2
+ci/cd,swift alliance,2
+ci/cd,swiftui,2
+ci/cd,tcp/ip,1
+ci/cd,ui,1
+ci/cd,ui/ux,1
+ci/cd,unit testing,2
+ci/cd,websocket,2
+ci/cd,xcode,3
+ci/cd,английский язык,1
+ci/cd,базы данных,1
+ci/cd,ооп,3
+ci/cd,сicerone,1
+ci/cd,сoroutines,1
+cicerone,compose,1
+cicerone,dagger,1
+cicerone,firebase,1
+cicerone,glide,1
+cicerone,oracle,1
+cicerone,room,1
+cicerone,sql,1
+clean,compose,1
+clean,coroutines,1
+clean,dagger,1
+clean,kotlin,1
+clean,mvvm,1
+clean,room,1
+clean,ооп,1
+clean architecture,confluence,1
+clean architecture,coroutines,1
+clean architecture,dager,2
+clean architecture,dagger,1
+clean architecture,dagger2,2
+clean architecture,dart,2
+clean architecture,dio,2
+clean architecture,figma,1
+clean architecture,firebase,1
+clean architecture,flutter,3
+clean architecture,flutter_bloc,1
+clean architecture,foundation,1
+clean architecture,freezed,1
+clean architecture,frontend,1
+clean architecture,gcd,1
+clean architecture,gerrit,1
+clean architecture,git,5
+clean architecture,go_router,1
+clean architecture,google play,1
+clean architecture,gradle,2
+clean architecture,graphql,1
+clean architecture,grasp,1
+clean architecture,ios,2
+clean architecture,ios 15+,1
+clean architecture,ios sdk,1
+clean architecture,java,4
+clean architecture,jetpack compose,2
+clean architecture,jira,1
+clean architecture,kanban,1
+clean architecture,kingfisher,1
+clean architecture,koltin flow,1
+clean architecture,kotlin,9
+clean architecture,kotlin coroutines,1
+clean architecture,leadership skills,1
+clean architecture,material design,1
+clean architecture,mvi,1
+clean architecture,mvp,3
+clean architecture,mvvm,7
+clean architecture,mvvw,1
+clean architecture,objective-c,1
+clean architecture,provider,1
+clean architecture,rest,1
+clean architecture,rest api,1
+clean architecture,restapi,1
+clean architecture,retrofit,4
+clean architecture,riverpod,1
+clean architecture,rxjava,5
+clean architecture,rxjava2,1
+clean architecture,scrum,2
+clean architecture,server driven ui,1
+clean architecture,snapshot testing,1
+clean architecture,solid,7
+clean architecture,swift,4
+clean architecture,swiftui,1
+clean architecture,tdd,1
+clean architecture,team management,1
+clean architecture,ui,2
+clean architecture,unit testing,2
+clean architecture,unit-тесты,1
+clean architecture,view,1
+clean architecture,websocket,2
+clean architecture,xcode,1
+clean architecture,yandex map kit,1
+clean architecture,мобильная разработка,1
+clean architecture,обучение сотрудников,1
+clean architecture,ооп,1
+clean architecture,оптимизация кода,1
+clean architecture,приложения,1
+clean architecture,рефакторинг кода,1
+clean architecture,тайм-менеджмент,1
+cleanswift,git,1
+cleanswift,ios,2
+cleanswift,it,1
+cleanswift,nimble,1
+cleanswift,pinlayout,1
+cleanswift,quick,1
+cleanswift,swift,2
+cleanswift,swiftui,1
+cleanswift,uikit,1
+cleanswift,ооп,1
+cleanswift,торговая площадка,1
+cli,docker,1
+cli,git,1
+cli,ios,1
+cli,postgresql,1
+cli,react,1
+cli,react native,1
+clickhouse,flyway,1
+clickhouse,git,1
+clickhouse,gradle,1
+clickhouse,hibernate,1
+clickhouse,java,2
+clickhouse,kafka,1
+clickhouse,kotlin,2
+clickhouse,postgres,1
+clickhouse,postgresql,1
+clickhouse,redis,1
+clickhouse,rest,1
+clickhouse,solid,1
+clickhouse,spring boot,2
+clickhouse,spring framework,1
+clickhouse,sql,1
+clickhouse,unit testing,1
+clickhouse,английский язык,1
+clickhouse,микросервисы,1
+cloud,iaas,2
+cloud,java,2
+cloud,kafka,2
+cloud,kotlin,2
+cloud,kubernetes,1
+cloud,oss,1
+cloud,paas,2
+cloud,postgresql,2
+cloud,saas,2
+cloud,spring,1
+cloud,spring framework,1
+cmake,git,3
+cmake,gtest,2
+cmake,kotlin,2
+cmake,linux,3
+cmake,python,1
+cmake,shell scripting,1
+cmake,stl,2
+cmake,swift,2
+cmake,tcp/ip,2
+cmake,uefi,1
+cmake,кроссплатформенная разработка,2
+cmake,многопоточность,2
+cocoa,ios,1
+cocoa,kotlin,1
+cocoa,objective-c,2
+cocoa,swift,1
+cocoa,uikit,1
+cocoa touch,core data,1
+cocoa touch,core text,1
+cocoa touch,git,1
+cocoa touch,ios,2
+cocoa touch,objective-c,1
+cocoa touch,sqlite,1
+cocoa touch,swift,2
+cocoa touch,ui,1
+cocoa touch,uikit,1
+cocoa touch,xcode,1
+cocoa touch,английский язык,1
+cocoa touch,немецкий язык,1
+cocoa touch,ооп,1
+cocoapods,cordova,1
+cocoapods,core data,1
+cocoapods,coredata,2
+cocoapods,figma,2
+cocoapods,firebase,1
+cocoapods,flutter,1
+cocoapods,foundation,2
+cocoapods,fvm,1
+cocoapods,git,5
+cocoapods,grand central dispatch,1
+cocoapods,graphgl,1
+cocoapods,html,1
+cocoapods,html5,1
+cocoapods,ionic,1
+cocoapods,ios,9
+cocoapods,ios sdk,2
+cocoapods,json,1
+cocoapods,mac os,1
+cocoapods,macos,1
+cocoapods,mvp,1
+cocoapods,mvvm,2
+cocoapods,mysql,1
+cocoapods,objective-c,1
+cocoapods,office,1
+cocoapods,pr-консультирование,1
+cocoapods,react native,1
+cocoapods,realitykit,1
+cocoapods,realm,2
+cocoapods,rest,1
+cocoapods,restful,1
+cocoapods,scenekit,1
+cocoapods,solid,1
+cocoapods,spm,2
+cocoapods,sql,1
+cocoapods,storyboard/xib,2
+cocoapods,storyboards,1
+cocoapods,swift,11
+cocoapods,swift package manage,1
+cocoapods,swiftpm,1
+cocoapods,swiftui,2
+cocoapods,uikit,6
+cocoapods,urlsession,2
+cocoapods,web,1
+cocoapods,websocket,1
+cocoapods,xamarin,1
+cocoapods,xcode,7
+cocoapods,xib,1
+cocoapods,мобильные приложения,1
+cocoapods,модульное тестирование,1
+cocoapods,навыки разрешения спорных ситуаций,1
+cocoapods,ооп,1
+cocoapods,оптимизация кода,1
+cocoapods,"опытный пользователь пк, знание ms office",1
+cocoapods,организационная осведомленность,1
+cocoapods,удаленная работа,1
+cocoapods,улаживание конфликтов,1
+cocoapods,управление проектами,1
+cocoapods,эффективное принятие решений,1
+code review,git,4
+code review,ios,1
+code review,java,2
+code review,java se,1
+code review,jetpack compose,1
+code review,jira,2
+code review,kanban,1
+code review,kotlin,2
+code review,mvi,1
+code review,mvvm,2
+code review,react,1
+code review,react native,1
+code review,rest,1
+code review,rest api,2
+code review,rx,1
+code review,scrum,1
+code review,solid,1
+code review,sqlite,1
+code review,swift,1
+code review,typescript,1
+code review,ооп,1
+code review,рефакторинг кода,1
+codepush,graphql,1
+codepush,react native,1
+combine,core data,1
+combine,firebase,2
+combine,git,2
+combine,ios,7
+combine,ios sdk,1
+combine,keychain,1
+combine,moya,2
+combine,mvi,1
+combine,mvp,1
+combine,mvvm,5
+combine,realm,1
+combine,rest api,1
+combine,rxswift,3
+combine,snapkit,1
+combine,starscream,1
+combine,swift,9
+combine,swift concurrency,1
+combine,swiftui,5
+combine,the elm architecture,1
+combine,uikit,6
+combine,unidirectional data flow,1
+combine,unit testing,1
+combine,unit-тестами,1
+combine,viper,1
+combine,xcode,2
+combine,ооп,2
+combine,работа в команде,1
+combine,управление командой,1
+compose,coroutine,1
+compose,coroutines,7
+compose,dagger,4
+compose,dagger2,1
+compose,espresso,1
+compose,exoplayer,1
+compose,firebase,1
+compose,flow,1
+compose,flutter,1
+compose,git,3
+compose,github,1
+compose,glide,1
+compose,hilt,1
+compose,hms,1
+compose,it,2
+compose,java,8
+compose,jetpack,1
+compose,jetpack compose,3
+compose,kaspresso,1
+compose,kotlin,16
+compose,kotlin coroutines,3
+compose,mvi,1
+compose,mvvm,6
+compose,okhttp,4
+compose,oracle,1
+compose,rest api,3
+compose,retrofit,4
+compose,room,4
+compose,room views,1
+compose,rxjava 2,1
+compose,rxjava2,3
+compose,sdk,3
+compose,solid,1
+compose,sql,1
+compose,swift,1
+compose,ui,1
+compose,unit testing,3
+compose,unit-test,1
+compose,websocket,2
+compose,логистика,1
+compose,ооп,4
+compose,разработка логистики,1
+compose,торговая площадка,1
+compose multiplatform,firebase,1
+compose multiplatform,git,1
+compose multiplatform,gradle,1
+compose multiplatform,kotlin,4
+compose multiplatform,kotlin coroutines,3
+compose multiplatform,kotlin multiplatform,1
+compose multiplatform,rest,1
+compose multiplatform,rest api,1
+compose multiplatform,solid,1
+concurrency,mvvm,1
+concurrency,коммуникабельность,1
+confluence,dagger,1
+confluence,gerrit,1
+confluence,gradle,1
+confluence,java,1
+confluence,jetpack compose,1
+confluence,jira,1
+confluence,koltin flow,1
+confluence,kotlin,1
+confluence,mvi,1
+confluence,mvp,1
+confluence,mvvw,1
+confluence,scrum,1
+confluence,unit-тесты,1
+cordova,coredata,1
+cordova,css,1
+cordova,e2e,1
+cordova,figma,1
+cordova,firebase,2
+cordova,flutter,1
+cordova,git,1
+cordova,google cloud,1
+cordova,html,1
+cordova,ionic,1
+cordova,ios,1
+cordova,javascript,1
+cordova,js,1
+cordova,mysql,1
+cordova,node.js,1
+cordova,react native,1
+cordova,realitykit,1
+cordova,realm,1
+cordova,scenekit,1
+cordova,spm,1
+cordova,swift,1
+cordova,swift package manage,1
+cordova,swiftui,1
+cordova,typescript,1
+cordova,uikit,1
+cordova,unit тесты,1
+cordova,urlsession,1
+cordova,vue.js,1
+cordova,webpack,1
+cordova,xamarin,1
+cordova,мобильные приложения,1
+cordova,разработка компьютерных игр,1
+cordova,удаленная работа,1
+core animation,foundation,1
+core animation,gcd,1
+core animation,ios,1
+core animation,mac os,1
+core animation,mrc,1
+core animation,objective-c,1
+core animation,opengl es,1
+core animation,tcp,1
+core animation,uikit,1
+core animation,xcode,1
+core data,git,2
+core data,grand central dispatch,1
+core data,ios,1
+core data,realm,1
+core data,rest api,1
+core data,swift,3
+core data,swiftpm,1
+core data,uikit,3
+core data,xcode,1
+core data,английский язык,1
+core data,немецкий язык,1
+core text,ios,1
+core text,objective-c,1
+core text,sqlite,1
+core text,swift,1
+core text,ui,1
+core text,ооп,1
+coreboot,edk2,1
+coreboot,insyde h2o,1
+coreboot,uefi,1
+coreboot,x86_x64,1
+coredata,development,1
+coredata,figma,1
+coredata,firebase,1
+coredata,flutter,1
+coredata,foundation,1
+coredata,git,4
+coredata,graphgl,1
+coredata,ionic,1
+coredata,ios,8
+coredata,kmm,1
+coredata,kotlin,2
+coredata,kotlin multiplatform mobile,1
+coredata,mvc,1
+coredata,mvvm,1
+coredata,objective-c,3
+coredata,react native,1
+coredata,realitykit,1
+coredata,realm,4
+coredata,rest,3
+coredata,scenekit,1
+coredata,solid,3
+coredata,spm,2
+coredata,storekit,2
+coredata,swift,6
+coredata,swift package manage,1
+coredata,swiftui,4
+coredata,uikit,3
+coredata,urlsession,2
+coredata,userdefaults,1
+coredata,websocket,1
+coredata,xamarin,1
+coredata,xcode,5
+coredata,мобильные приложения,1
+coredata,ооп,3
+coredata,разработка cms,1
+coroutine,dagger2,1
+coroutine,espresso,1
+coroutine,exoplayer,1
+coroutine,flow,1
+coroutine,java,3
+coroutine,kaspresso,1
+coroutine,kotlin,4
+coroutine,okhttp,1
+coroutine,rxjava,3
+coroutines,dagger,6
+coroutines,dagger 2,2
+coroutines,dagger2,3
+coroutines,exoplayer,2
+coroutines,flow,2
+coroutines,git,3
+coroutines,github,1
+coroutines,gitlab,1
+coroutines,gradle,2
+coroutines,hilt,3
+coroutines,hms,1
+coroutines,imageloader,1
+coroutines,it,2
+coroutines,java,8
+coroutines,jetpack,1
+coroutines,jetpack compose,6
+coroutines,json api,1
+coroutines,junit,2
+coroutines,kmm,1
+coroutines,kmp,2
+coroutines,kotlin,30
+coroutines,kotlin multiplatform,1
+coroutines,ktor,2
+coroutines,mvi,3
+coroutines,mvi/mvvm,1
+coroutines,mvp,2
+coroutines,mvvm,11
+coroutines,okhttp,1
+coroutines,okhttp3,1
+coroutines,rest,1
+coroutines,retrofit,7
+coroutines,retrofit2,1
+coroutines,room,4
+coroutines,room views,1
+coroutines,rxjava,4
+coroutines,rxjava 2,1
+coroutines,rxjava3,1
+coroutines,scrum,2
+coroutines,server driven ui,1
+coroutines,services,1
+coroutines,snapshot testing,1
+coroutines,solid,2
+coroutines,sqlite,2
+coroutines,ui,1
+coroutines,unit testing,3
+coroutines,unit-test,1
+coroutines,websockets,1
+coroutines,workmanager,1
+coroutines,английский язык,1
+coroutines,ооп,1
+coroutines,паттерны проектирования,1
+coroutines,разработка логистики,1
+coroutines,торговая площадка,1
+crypto,react native,1
+crypto,react navigation,1
+crypto,rxjs,1
+crypto,typescript,1
+css,css3,1
+css,dart,1
+css,e2e,1
+css,es6,1
+css,firebase,1
+css,flexbox,1
+css,flutter,1
+css,git,5
+css,google cloud,1
+css,graphql,1
+css,html,6
+css,html5,1
+css,http,1
+css,java,1
+css,javascript,8
+css,js,1
+css,less,1
+css,mobx,2
+css,mysql,1
+css,nextjs,1
+css,node.js,2
+css,postgresql,1
+css,react,4
+css,react native,6
+css,redux,2
+css,rest api,1
+css,scss,1
+css,swift,1
+css,typescript,6
+css,ui,1
+css,unit тесты,1
+css,ux,1
+css,vue.js,1
+css,web3,1
+css,webpack,1
+css,webrtc,1
+css,websockets,1
+css,английский,1
+css,мобильная разработка,1
+css,мобильные приложения,2
+css,разработка компьютерных игр,1
+css,удаленная работа,1
+css3,git,1
+css3,html5,2
+css3,http,1
+css3,javascript,2
+css3,mobx,1
+css3,mui,1
+css3,nextjs,1
+css3,node.js,1
+css3,react,2
+css3,react native,2
+css3,redux,2
+css3,typescript,1
+css3,web,1
+css3,английский,1
+css3,верстка,1
+cuba platform,gradle,2
+cuba platform,hibernate,2
+cuba platform,java,2
+cuba platform,jmix,2
+cuba platform,kotlin,2
+cuba platform,postgresql,2
+cuba platform,spring boot,2
+cuba platform,spring framework,2
+cuba platform,sql,2
+customview,fragmentmanager,1
+customview,glide,1
+customview,gson,1
+customview,java,1
+customview,kotlin,1
+customview,mvvm,1
+customview,okhttp,1
+customview,retrofit,1
+customview,room,1
+customview,xml,1
+dager,java,2
+dager,kotlin,2
+dager,mvp,2
+dager,mvvm,2
+dager,retrofit,2
+dager,rxjava,2
+dager,solid,2
+dagger,firebase,1
+dagger,gerrit,1
+dagger,git,2
+dagger,github,1
+dagger,glide,1
+dagger,gradle,1
+dagger,hilt,3
+dagger,hms,1
+dagger,java,3
+dagger,jetpack compose,3
+dagger,jira,2
+dagger,koin,1
+dagger,koltin flow,1
+dagger,kotlin,14
+dagger,mvi,3
+dagger,mvp,2
+dagger,mvvm,4
+dagger,mvvw,1
+dagger,oracle,1
+dagger,retrofit,7
+dagger,room,2
+dagger,room views,1
+dagger,rxjava,2
+dagger,rxjava 2,1
+dagger,rxjava2,1
+dagger,scrum,1
+dagger,solid,1
+dagger,sql,1
+dagger,sqlite,1
+dagger,unit testing,3
+dagger,unit-test,1
+dagger,unit-тесты,1
+dagger,ооп,1
+dagger,сicerone,1
+dagger,сoroutines,1
+dagger 2,dart,1
+dagger 2,flutter,1
+dagger 2,git,6
+dagger 2,gradle,1
+dagger 2,graphql,1
+dagger 2,hilt,4
+dagger 2,ios,1
+dagger 2,java,6
+dagger 2,jetpack compose,1
+dagger 2,jetpack navigation,1
+dagger 2,koin,2
+dagger 2,kotlin,20
+dagger 2,linux,1
+dagger 2,mpv,2
+dagger 2,mvi,3
+dagger 2,mvp,2
+dagger 2,mvvm,6
+dagger 2,mysql,1
+dagger 2,postgresql,1
+dagger 2,retrofit,8
+dagger 2,retrofit 2,1
+dagger 2,room,4
+dagger 2,rxjava,2
+dagger 2,rxjava 2,3
+dagger 2,sql,1
+dagger 2,sqlite,1
+dagger 2,swift,1
+dagger 2,ui-тесты,1
+dagger 2,unit-тестирование,1
+dagger 2,многопоточность,1
+dagger 2,ооп,3
+dagger 2,паттерны проектирования,1
+dagger 2,сicerone,2
+dagger 2,сoroutines,2
+dagger2,espresso,1
+dagger2,exoplayer,2
+dagger2,flow,1
+dagger2,git,1
+dagger2,imageloader,1
+dagger2,jetpack compose,2
+dagger2,kaspresso,1
+dagger2,kmm,1
+dagger2,kmp,1
+dagger2,kotlin,6
+dagger2,kotlin coroutines,1
+dagger2,ktor,1
+dagger2,mvi/mvvm,1
+dagger2,mvvm,1
+dagger2,okhttp,1
+dagger2,okhttp3,1
+dagger2,retrofit,1
+dagger2,retrofit2,1
+dagger2,room,1
+dagger2,rxjava,1
+dagger2,rxjava2,1
+dagger2,rxjava3,1
+dagger2,server driven ui,1
+dagger2,services,1
+dagger2,snapshot testing,1
+dagger2,solid,1
+dagger2,ui,1
+dagger2,unit testing,1
+dagger2,websockets,1
+dagger2,workmanager,1
+dart,ddd,1
+dart,developer,1
+dart,dio,4
+dart,docker,4
+dart,figma,6
+dart,firebase,6
+dart,flame,1
+dart,flutter,80
+dart,flutter async,1
+dart,flutter sdk,1
+dart,flutter_bloc,1
+dart,flutterflow,1
+dart,fluttersdk,1
+dart,freezed,1
+dart,frontend,2
+dart,git,31
+dart,gitlab,2
+dart,go_router,1
+dart,google maps api,1
+dart,google play,1
+dart,graphql,1
+dart,grasp,1
+dart,html,1
+dart,http,1
+dart,ios,35
+dart,iphone,1
+dart,java,3
+dart,javascript,2
+dart,jquery,1
+dart,json,2
+dart,json api,11
+dart,kotlin,7
+dart,linux,1
+dart,mac os,3
+dart,mobile,2
+dart,mobile developer,1
+dart,mvc,1
+dart,mvvm,3
+dart,mysql,1
+dart,nosql,2
+dart,objective-c,1
+dart,odata,1
+dart,postman,1
+dart,provider,3
+dart,"provider, flutter_bloc, go_router, dio, firebase, shared preferences",1
+dart,pwa,1
+dart,react,1
+dart,react native,1
+dart,realm,1
+dart,rest,7
+dart,rest api,12
+dart,restapi,1
+dart,retrofit,1
+dart,riverpod,1
+dart,scrum,6
+dart,solid,8
+dart,sql,2
+dart,sql-субд,1
+dart,swagger,2
+dart,swift,10
+dart,tdd,1
+dart,typescript,1
+dart,ui,1
+dart,ui/ux,1
+dart,unit testing,1
+dart,vue,1
+dart,web,5
+dart,websocket,1
+dart,xcode,2
+dart,yandex map kit,1
+dart,английский язык,3
+dart,битрикс 24,2
+dart,верстка,1
+dart,желание быть наставником,2
+dart,желание обучаться,3
+dart,мобильная разработка,1
+dart,мобильные приложения,5
+dart,ооп,10
+dart,оптимизация кода,1
+dart,приложения,2
+dart,программирование,1
+dart,программист,2
+dart,работа в команде,2
+dart,разработка,1
+dart,разработка по,1
+dart,разработчик,1
+dart,рефакторинг кода,1
+dart,удаленная работа,3
+dart,управление проектами,1
+data science,flutter,1
+data science,git,1
+data science,python,1
+data science,программный код,1
+ddd,firebase,1
+ddd,flutter,1
+ddd,git,1
+ddd,nosql,1
+design patterns,git,3
+design patterns,ios,3
+design patterns,json,2
+design patterns,rxswift,2
+design patterns,scrum,1
+design patterns,swift,2
+design patterns,ооп,2
+desktop,ios,2
+desktop,json api,2
+desktop,rest,2
+desktop,solid edge,2
+desktop,ооп,2
+desktop,работа в команде,2
+developer,flutter,1
+developer,frontend,1
+developer,git,1
+developer,ios,1
+developer,iphone,1
+developer,java,1
+developer,javascript,1
+developer,jquery,1
+developer,kotlin,1
+developer,mvc,1
+developer,objective-c,1
+developer,react,1
+developer,react native,1
+developer,swift,1
+developer,vue,1
+developer,xcode,1
+developer,мобильные приложения,1
+developer,ооп,1
+developer,приложения,1
+developer,программирование,1
+developer,программист,1
+developer,разработка,1
+developer,разработчик,1
+development,git,2
+development,html5,2
+development,ios,1
+development,json,2
+development,json api,2
+development,kotlin,2
+development,mvc,1
+development,objective-c,1
+development,swift,1
+development,xcode,1
+development,xml,2
+development,английский язык,2
+development,мобильные приложения,1
+development,разработка cms,1
+development,разработка по,2
+device tree source,pci,1
+device tree source,uefi,1
+device tree source,uefi bios,1
+device tree source,программист,1
+dio,figma,2
+dio,firebase,2
+dio,flutter,4
+dio,flutter_bloc,1
+dio,freezed,1
+dio,frontend,1
+dio,git,2
+dio,go_router,1
+dio,google play,1
+dio,grasp,1
+dio,mvvm,1
+dio,provider,1
+dio,rest,1
+dio,restapi,1
+dio,riverpod,1
+dio,solid,2
+dio,tdd,1
+dio,ui,1
+dio,websocket,1
+dio,yandex map kit,1
+dio,мобильная разработка,1
+dio,ооп,1
+dio,приложения,1
+dio,рефакторинг кода,1
+django framework,docker,2
+django framework,docker-compose,1
+django framework,fastapi,2
+django framework,git,2
+django framework,linux,1
+django framework,mvc,1
+django framework,mysql,1
+django framework,postgresql,1
+django framework,python,2
+django framework,sql,2
+django framework,деловая коммуникация,1
+django framework,знание английского языка,1
+django framework,ооп,1
+dns,itsm,1
+dns,java,1
+dns,jenkins,1
+dns,kotlin,1
+dns,linux,1
+dns,maven,1
+dns,nginx,1
+dns,postgresql,1
+dns,service desk,1
+dns,svn,1
+dns,tcp/ip,1
+dns,vue2,1
+docker,docker-compose,2
+docker,fastapi,2
+docker,feign,1
+docker,flutter,4
+docker,git,18
+docker,gitlab,2
+docker,go,1
+docker,gradle,2
+docker,graphql,1
+docker,grpc,2
+docker,hibernate,3
+docker,hibernate orm,1
+docker,http,1
+docker,ios,4
+docker,java,13
+docker,java core,1
+docker,java servlets,1
+docker,javascript,2
+docker,jetpack compose,1
+docker,json api,4
+docker,junit,1
+docker,jvm,1
+docker,jwt,2
+docker,kafka,7
+docker,keycloak,1
+docker,kotlin,17
+docker,ktor,4
+docker,kubernetes,5
+docker,ldap,1
+docker,linux,7
+docker,liquibase,1
+docker,mac os,3
+docker,mongodb,2
+docker,ms sql,1
+docker,multithread programming,1
+docker,mvc,2
+docker,mysql,4
+docker,net core,1
+docker,node.js,1
+docker,nodejs,1
+docker,nosql,2
+docker,objective-c,1
+docker,openapi,1
+docker,oracle,1
+docker,php,1
+docker,postgresql,12
+docker,python,3
+docker,rabbitmq,3
+docker,react,2
+docker,react native,3
+docker,react-native,1
+docker,redis,4
+docker,rest,2
+docker,rest api,4
+docker,room,1
+docker,scrum,2
+docker,soap,2
+docker,solid,3
+docker,spring,1
+docker,spring batch,1
+docker,spring boot,2
+docker,spring framework,10
+docker,sql,9
+docker,swagger,2
+docker,swift,2
+docker,tcp/ip,1
+docker,typescript,2
+docker,windows forms,1
+docker,xamarin,1
+docker,youtrack,1
+docker,английский язык,8
+docker,базы данных,1
+docker,деловая коммуникация,2
+docker,знание английского языка,2
+docker,ооп,4
+docker,разработка по,1
+docker,сoroutines,1
+docker-compose,fastapi,1
+docker-compose,git,2
+docker-compose,linux,2
+docker-compose,mvc,2
+docker-compose,mysql,2
+docker-compose,python,2
+docker-compose,sql,2
+docker-compose,деловая коммуникация,2
+docker-compose,знание английского языка,2
+docker-compose,ооп,2
+driver,hidl,1
+driver,linux,1
+dry,flutter,2
+dry,git,4
+dry,gitlab,1
+dry,http,1
+dry,ios,2
+dry,java,1
+dry,kiss,4
+dry,kotlin,2
+dry,mvc,1
+dry,mvvm,1
+dry,rest,1
+dry,rest api,3
+dry,solid,4
+dry,swift,3
+dry,ux / ui,2
+dry,viper,1
+dry,websocket,2
+e2e,firebase,1
+e2e,google cloud,1
+e2e,html,1
+e2e,javascript,1
+e2e,js,1
+e2e,mysql,1
+e2e,node.js,1
+e2e,typescript,1
+e2e,unit тесты,1
+e2e,vue.js,1
+e2e,webpack,1
+e2e,мобильные приложения,1
+e2e,разработка компьютерных игр,1
+e2e,удаленная работа,1
+edk2,insyde h2o,1
+edk2,uefi,1
+edk2,x86_x64,1
+ef,ef core,1
+ef,git,1
+ef,ms sql,1
+ef,openapi,1
+ef,postgresql,1
+ef,wpf,1
+ef core,git,1
+ef core,ms sql,1
+ef core,openapi,1
+ef core,postgresql,1
+ef core,wpf,1
+electron,ionic,1
+electron,ios,1
+electron,typescript,1
+electron,web sql,1
+electronjs,git,1
+electronjs,javascript,1
+electronjs,react,1
+electronjs,react native,1
+electronjs,reactjs,1
+electronjs,redux,1
+electronjs,typescript,1
+electronjs,мобильные приложения,1
+entity framework,postgresql,2
+entity framework,rest,2
+entity framework,sql,2
+entity framework,активные продажи,2
+entity framework,бизнес-анализ,2
+entity framework,информационные технологии,2
+entity framework,обновление конфигурации 1с,2
+entity framework,обучение и развитие,2
+entity framework,разработка по,2
+entity framework,разработка технических заданий,2
+es5,es6,1
+es5,git,1
+es5,javascript,1
+es5,next.js,1
+es5,react native,1
+es5,react.js,1
+es5,scrum,1
+es5,ssr,1
+es6,git,2
+es6,javascript,2
+es6,less,1
+es6,mobx,1
+es6,next.js,1
+es6,react,1
+es6,react native,2
+es6,react.js,1
+es6,redux,1
+es6,rest api,1
+es6,scrum,1
+es6,scss,1
+es6,ssr,1
+es6,typescript,1
+es6,web3,1
+espresso,exoplayer,1
+espresso,flow,1
+espresso,kaspresso,1
+espresso,kotlin,1
+espresso,okhttp,1
+exoplayer,flow,1
+exoplayer,jetpack compose,2
+exoplayer,kaspresso,1
+exoplayer,kotlin,2
+exoplayer,mvi,1
+exoplayer,mvi/mvvm,1
+exoplayer,mvvm,1
+exoplayer,okhttp,1
+exoplayer,okhttp3,1
+exoplayer,retrofit2,1
+exoplayer,room,1
+exoplayer,rxjava3,1
+exoplayer,services,1
+exoplayer,websockets,1
+exoplayer,workmanager,1
+fastapi,git,2
+fastapi,java,1
+fastapi,kotlin,1
+fastapi,linux,1
+fastapi,mvc,1
+fastapi,mysql,1
+fastapi,postgresql,1
+fastapi,python,2
+fastapi,sql,2
+fastapi,деловая коммуникация,1
+fastapi,знание английского языка,1
+fastapi,ооп,1
+fastlane,firebase,1
+fastlane,git,1
+fastlane,google play,1
+fastlane,ios,1
+fastlane,mobx,1
+fastlane,node.js,1
+fastlane,objective-c,1
+fastlane,react,1
+fastlane,react native,1
+fastlane,react native gesture handler,1
+fastlane,react native navigation,1
+fastlane,react native reanimated,1
+fastlane,snapkit,1
+fastlane,sql,1
+fastlane,teamcity,1
+fastlane,аккредитованная ит-компания,1
+fastlane,удаленная работа,1
+fastlane,фитнес,1
+feign,git,1
+feign,hibernate,1
+feign,java,1
+feign,kafka,1
+feign,keycloak,1
+feign,kotlin,1
+feign,liquibase,1
+feign,postgresql,1
+feign,rabbitmq,1
+feign,redis,1
+feign,spring framework,1
+feign,английский язык,1
+figma,firebase,3
+figma,flutter,7
+figma,flutter_bloc,1
+figma,freezed,1
+figma,fvm,1
+figma,git,7
+figma,gitlab,1
+figma,go_router,1
+figma,ionic,1
+figma,ios,5
+figma,kotlin,1
+figma,mobile,2
+figma,mvvm,1
+figma,provider,1
+figma,"provider, flutter_bloc, go_router, dio, firebase, shared preferences",1
+figma,react native,1
+figma,realitykit,1
+figma,realm,1
+figma,rest api,2
+figma,restapi,1
+figma,restful,1
+figma,rxjava,1
+figma,scenekit,1
+figma,scrum,3
+figma,solid,2
+figma,spm,1
+figma,swagger,2
+figma,swift,1
+figma,swift package manage,1
+figma,swiftui,1
+figma,uikit,1
+figma,urlsession,1
+figma,web,1
+figma,websocket,1
+figma,xamarin,1
+figma,yandex map kit,1
+figma,битрикс 24,2
+figma,ооп,2
+firebase,flutter,7
+firebase,flutter_bloc,1
+firebase,freezed,1
+firebase,git,7
+firebase,glide,1
+firebase,go_router,1
+firebase,google analytics,1
+firebase,google cloud,1
+firebase,google maps api,1
+firebase,google play,1
+firebase,gradle,1
+firebase,graphql,1
+firebase,hilt,1
+firebase,html,1
+firebase,ionic,1
+firebase,ios,4
+firebase,java,4
+firebase,javascript,2
+firebase,jenkins,1
+firebase,js,1
+firebase,keychain,1
+firebase,kotlin,4
+firebase,kotlin multiplatform,1
+firebase,mac os,1
+firebase,mobx,1
+firebase,mvc,1
+firebase,mvi,1
+firebase,mvvm,3
+firebase,mysql,1
+firebase,node.js,2
+firebase,nosql,1
+firebase,oracle,1
+firebase,provider,1
+firebase,react,2
+firebase,react native,4
+firebase,react native gesture handler,1
+firebase,react native navigation,1
+firebase,react native reanimated,1
+firebase,realitykit,1
+firebase,realm,3
+firebase,rest,1
+firebase,rest api,4
+firebase,restapi,1
+firebase,retrofit,1
+firebase,room,1
+firebase,rxjava,2
+firebase,rxswift,1
+firebase,scenekit,1
+firebase,sensortower,1
+firebase,solid,3
+firebase,spm,1
+firebase,sql,1
+firebase,starscream,1
+firebase,swift,4
+firebase,swift package manage,1
+firebase,swiftui,2
+firebase,typescript,2
+firebase,uikit,5
+firebase,unit тесты,1
+firebase,urlsession,1
+firebase,viper,1
+firebase,vue.js,1
+firebase,webpack,1
+firebase,websocket,1
+firebase,xamarin,1
+firebase,yandex map kit,1
+firebase,yandex сервис,1
+firebase,аккредитованная ит-компания,1
+firebase,аналитическое мышление,1
+firebase,английский язык,1
+firebase,мобильные приложения,1
+firebase,ооп,4
+firebase,организаторские навыки,1
+firebase,разработка компьютерных игр,1
+firebase,разработка по,1
+firebase,удаленная работа,2
+firebase,фитнес,1
+flame,flutter,1
+flexbox,javascript,1
+flexbox,react native,1
+flexbox,typescript,1
+flow,jetpack compose,1
+flow,kaspresso,1
+flow,kmp,1
+flow,kotlin,3
+flow,ktor,1
+flow,okhttp,2
+flutter,flutter async,1
+flutter,flutter_bloc,1
+flutter,flutterflow,1
+flutter,freezed,1
+flutter,frontend,2
+flutter,gambling industry,1
+flutter,git,50
+flutter,gitlab,2
+flutter,gitlab ci/cd,2
+flutter,go_router,1
+flutter,google maps api,1
+flutter,google play,1
+flutter,graphql,1
+flutter,grasp,1
+flutter,html,2
+flutter,http,1
+flutter,https,1
+flutter,ionic,1
+flutter,ios,53
+flutter,iot,1
+flutter,iphone,1
+flutter,java,7
+flutter,javascript,3
+flutter,jetpack,1
+flutter,jetpack compose,2
+flutter,jquery,1
+flutter,json,2
+flutter,json api,13
+flutter,kiss,2
+flutter,kotlin,17
+flutter,kotlin multiplatform,2
+flutter,leadership skills,1
+flutter,linux,2
+flutter,mac os,3
+flutter,meteorjs,1
+flutter,mobile,2
+flutter,mobile developer,1
+flutter,mvc,1
+flutter,mvp,1
+flutter,mvvm,4
+flutter,mysql,2
+flutter,nosql,2
+flutter,objective-c,1
+flutter,odata,1
+flutter,postgresql,1
+flutter,postman,1
+flutter,provider,3
+flutter,"provider, flutter_bloc, go_router, dio, firebase, shared preferences",1
+flutter,pwa,1
+flutter,python,1
+flutter,react,3
+flutter,react native,5
+flutter,realitykit,1
+flutter,realm,2
+flutter,rest,12
+flutter,rest api,18
+flutter,restapi,1
+flutter,retrofit,1
+flutter,riverpod,1
+flutter,rxjava,1
+flutter,scenekit,1
+flutter,scrum,8
+flutter,solid,10
+flutter,spm,1
+flutter,sql,3
+flutter,sql-субд,1
+flutter,sqlite,2
+flutter,swagger,2
+flutter,swift,15
+flutter,swift alliance,1
+flutter,swift package manage,1
+flutter,swiftui,1
+flutter,tdd,1
+flutter,team management,1
+flutter,typescript,1
+flutter,ui,3
+flutter,ui/ux,1
+flutter,uikit,1
+flutter,unit testing,1
+flutter,unity,3
+flutter,urlsession,1
+flutter,ux / ui,2
+flutter,vue,1
+flutter,web,5
+flutter,websocket,3
+flutter,webview,1
+flutter,wedding photography,1
+flutter,xamarin,1
+flutter,xcode,2
+flutter,yandex map kit,1
+flutter,английский язык,4
+flutter,базы данных,1
+flutter,битрикс 24,2
+flutter,быстрое обучение,1
+flutter,верстка,1
+flutter,желание быть наставником,2
+flutter,желание обучаться,3
+flutter,мобильная разработка,1
+flutter,мобильные приложения,6
+flutter,ооп,12
+flutter,оптимизация кода,3
+flutter,приложения,2
+flutter,программирование,1
+flutter,программист,3
+flutter,программист мобильных приложений,1
+flutter,программный код,1
+flutter,работа в команде,2
+flutter,разработка,2
+flutter,разработка по,3
+flutter,разработчик,1
+flutter,рефакторинг кода,1
+flutter,тайм-менеджмент,3
+flutter,удаленная работа,3
+flutter,управление проектами,1
+flutter async,odata,1
+flutter async,provider,1
+flutter async,rest api,1
+flutter async,solid,1
+flutter async,ооп,1
+flutter dart,javascript,1
+flutter dart,работа в команде,1
+flutter_bloc,freezed,1
+flutter_bloc,git,1
+flutter_bloc,go_router,1
+flutter_bloc,mvvm,1
+flutter_bloc,provider,1
+flutter_bloc,restapi,1
+flutter_bloc,solid,1
+flutter_bloc,websocket,1
+flutter_bloc,yandex map kit,1
+flutter_bloc,ооп,1
+flutterflow,ios,1
+flutterflow,json,1
+flutterflow,rest api,1
+flutterflow,мобильные приложения,1
+flutterflow,оптимизация кода,1
+fluttersdk,kotlin,1
+fluttersdk,swift,1
+flyway,git,1
+flyway,gradle,1
+flyway,hibernate,1
+flyway,java,1
+flyway,kafka,1
+flyway,kotlin,1
+flyway,postgres,1
+flyway,redis,1
+flyway,rest,1
+flyway,solid,1
+flyway,spring boot,1
+flyway,spring framework,1
+flyway,sql,1
+flyway,unit testing,1
+flyway,английский язык,1
+flyway,микросервисы,1
+foundation,gcd,1
+foundation,git,1
+foundation,graphgl,1
+foundation,graphql,1
+foundation,ios,3
+foundation,ios 15+,1
+foundation,kingfisher,1
+foundation,mac os,1
+foundation,macos,1
+foundation,mrc,1
+foundation,mvvm,2
+foundation,objective-c,2
+foundation,office,1
+foundation,opengl es,1
+foundation,pr-консультирование,1
+foundation,realm,1
+foundation,rest,1
+foundation,rest api,1
+foundation,rxcocoa,1
+foundation,rxswift,1
+foundation,spm,1
+foundation,swift,5
+foundation,swiftui,1
+foundation,tcp,1
+foundation,uikit,5
+foundation,urlsession,1
+foundation,view,1
+foundation,websocket,1
+foundation,xcode,4
+foundation,мобильные приложения,1
+foundation,модульное тестирование,1
+foundation,навыки разрешения спорных ситуаций,1
+foundation,ооп,1
+foundation,оптимизация кода,1
+foundation,"опытный пользователь пк, знание ms office",1
+foundation,организационная осведомленность,1
+foundation,удаленная работа,1
+foundation,улаживание конфликтов,1
+foundation,эффективное принятие решений,1
+fragmentmanager,glide,1
+fragmentmanager,gson,1
+fragmentmanager,java,1
+fragmentmanager,kotlin,1
+fragmentmanager,mvvm,1
+fragmentmanager,okhttp,1
+fragmentmanager,retrofit,1
+fragmentmanager,room,1
+fragmentmanager,xml,1
+freezed,git,1
+freezed,go_router,1
+freezed,graphql_codegen,1
+freezed,mvvm,1
+freezed,provider,1
+freezed,restapi,1
+freezed,solid,1
+freezed,websocket,1
+freezed,yandex map kit,1
+freezed,ооп,1
+frontend,git,2
+frontend,google play,1
+frontend,grasp,1
+frontend,ios,1
+frontend,iphone,1
+frontend,java,1
+frontend,javascript,1
+frontend,jquery,1
+frontend,kotlin,1
+frontend,mvc,1
+frontend,objective-c,1
+frontend,react,1
+frontend,react native,1
+frontend,rest,1
+frontend,riverpod,1
+frontend,solid,1
+frontend,swift,1
+frontend,tdd,1
+frontend,ui,1
+frontend,vue,1
+frontend,xcode,1
+frontend,мобильная разработка,1
+frontend,мобильные приложения,1
+frontend,ооп,1
+frontend,приложения,2
+frontend,программирование,1
+frontend,программист,1
+frontend,разработка,1
+frontend,разработчик,1
+frontend,рефакторинг кода,1
+futter,javascript,1
+futter,kotlin,1
+futter,node.js,1
+futter,react native,1
+futter,redux,1
+futter,swift,1
+futter,typescript,1
+fvm,git,1
+fvm,ios,1
+fvm,restful,1
+fvm,web,1
+"fw: ktor, spring, compose, kotlin multiplatform, jooq, exposed","inf: docker, git, gitlab, gra",1
+gambling industry,ios,1
+gambling industry,kotlin,1
+gambling industry,react,1
+gambling industry,ui,1
+gambling industry,unity,1
+gambling industry,webview,1
+gambling industry,wedding photography,1
+gambling industry,быстрое обучение,1
+gambling industry,мобильные приложения,1
+game programming,gamedev,1
+game programming,git,1
+game programming,ios,1
+game programming,unity,1
+game programming,ооп,1
+gamedev,git,1
+gamedev,ios,1
+gamedev,unity,1
+gamedev,ооп,1
+gcd,ios,2
+gcd,mac os,1
+gcd,mrc,1
+gcd,mvp,1
+gcd,mvvm,2
+gcd,objective-c,1
+gcd,opengl es,1
+gcd,swift,2
+gcd,tcp,1
+gcd,uikit,1
+gcd,xcode,1
+gcd,xсode,1
+gcd,обучение сотрудников,1
+gcd,ооп,1
+gerrit,gradle,1
+gerrit,java,1
+gerrit,jetpack compose,1
+gerrit,jira,1
+gerrit,koltin flow,1
+gerrit,kotlin,1
+gerrit,mvi,1
+gerrit,mvp,1
+gerrit,mvvw,1
+gerrit,scrum,1
+gerrit,unit-тесты,1
+git,gitflow,1
+git,github,3
+git,gitlab,4
+git,go_router,1
+git,google maps api,1
+git,google play,2
+git,gradle,9
+git,graphql,4
+git,grasp,1
+git,gtest,2
+git,hibernate,3
+git,hibernate orm,1
+git,hilt,1
+git,html,4
+git,html5,4
+git,http,5
+git,https,1
+git,ionic,1
+git,ios,74
+git,ios 15+,1
+git,ios sdk,5
+git,iphone,1
+git,it,1
+git,java,61
+git,java core,1
+git,java se,4
+git,java servlets,1
+git,javascript,23
+git,jetpack,1
+git,jetpack compose,6
+git,jira,3
+git,jpa,1
+git,jquery,1
+git,js,1
+git,json,8
+git,json api,15
+git,junior,1
+git,junit,1
+git,kafka,5
+git,kanban,1
+git,keycloak,1
+git,kingfisher,1
+git,kiss,4
+git,kmm,1
+git,kotlin,82
+git,kotlin coroutines,3
+git,kotlin multiplatform,1
+git,kotlin multiplatform mobile,1
+git,ktor,4
+git,ktor framework,1
+git,kubernetes,1
+git,launcher,1
+git,leadership skills,1
+git,less,1
+git,linux,11
+git,liquibase,2
+git,livedata,1
+git,mac os,5
+git,maui,1
+git,maven,1
+git,middle,1
+git,middle+,1
+git,mobile,2
+git,mobile developer,1
+git,mobx,3
+git,mongodb,3
+git,moya,1
+git,mpv,2
+git,ms sql,2
+git,mvc,10
+git,mvi,2
+git,mvi coroutines,1
+git,mvp,4
+git,mvvm,24
+git,mysql,6
+git,net core,1
+git,next.js,1
+git,nextjs,1
+git,node.js,5
+git,nosql,5
+git,objc,2
+git,objective-c,9
+git,okhttp,3
+git,openapi,2
+git,oracle,1
+git,php,1
+git,pinlayout,1
+git,postgres,1
+git,postgresql,18
+git,postman,1
+git,provider,1
+git,"provider, flutter_bloc, go_router, dio, firebase, shared preferences",1
+git,python,8
+git,rabbitmq,3
+git,react,13
+git,react native,28
+git,react native gesture handler,1
+git,react native navigation,1
+git,react native reanimated,1
+git,react navigation,1
+git,react.js,2
+git,reactjs,2
+git,realitykit,1
+git,realm,4
+git,reanimated,1
+git,redis,2
+git,redux,8
+git,rest,24
+git,rest api,34
+git,rest-api,1
+git,restapi,2
+git,restful,1
+git,retrofit,10
+git,retrofit + okhttp,1
+git,riverpod,1
+git,room,3
+git,room service,1
+git,rx,1
+git,rxjava,6
+git,rxjava2,3
+git,rxswift,2
+git,scenekit,1
+git,scicharts,1
+git,scrum,17
+git,scss,1
+git,shell scripting,1
+git,soap,5
+git,solid,22
+git,spm,1
+git,spring,1
+git,spring batch,1
+git,spring boot,3
+git,spring data,1
+git,spring framework,13
+git,sql,17
+git,sql-субд,1
+git,sqlite,6
+git,ssr,1
+git,stl,2
+git,storekit,2
+git,storyboard/xib,2
+git,swagger,4
+git,swift,50
+git,swift alliance,4
+git,swift package manage,1
+git,swiftui,8
+git,tarantool,1
+git,tcp/ip,3
+git,tdd,1
+git,team management,1
+git,the elm architecture,1
+git,typescript,17
+git,uefi,1
+git,ui,5
+git,ui kit,2
+git,uikit,8
+git,unidirectional data flow,1
+git,unit testing,9
+git,unity,2
+git,urlsession,1
+git,ux,1
+git,ux / ui,2
+git,view,1
+git,viper,5
+git,vue,1
+git,web,1
+git,web3,1
+git,websocket,7
+git,websockets,1
+git,webview,1
+git,windows forms,1
+git,wpf,2
+git,xamarin,3
+git,xcode,9
+git,xib,1
+git,xml,6
+git,yandex map kit,1
+git,аккредитованная ит-компания,1
+git,английский,1
+git,английский язык,21
+git,базы данных,2
+git,битрикс 24,2
+git,верстка,1
+git,деловая коммуникация,2
+git,знание английского языка,2
+git,криптовалюта,1
+git,линейное программирование,1
+git,микросервисы,1
+git,многопоточность,2
+git,мобильная разработка,1
+git,мобильные приложения,2
+git,немецкий язык,3
+git,обучение и развитие,1
+git,ооп,39
+git,опп,1
+git,оптимизация кода,2
+git,паттерны,1
+git,приложения,2
+git,программирование,1
+git,программист,1
+git,программный код,1
+git,работа в графических редакторах,1
+git,работа в команде,1
+git,разработка,2
+git,разработка мобильных приложений ios/android,1
+git,разработка по,4
+git,разработка под android,1
+git,разработчик,1
+git,рефакторинг кода,2
+git,тайм-менеджмент,3
+git,торговая площадка,1
+git,удаленная работа,1
+git,умение адаптироваться,1
+git,управление проектами,2
+git,фитнес,1
+gitflow,java,1
+gitflow,kotlin,1
+gitflow,ktor framework,1
+gitflow,linux,1
+gitflow,rest,1
+gitflow,rest api,1
+gitflow,soap,1
+gitflow,solid,1
+gitflow,tarantool,1
+github,hilt,1
+github,hms,1
+github,ios,3
+github,ios sdk,1
+github,java,2
+github,javascript,2
+github,json api,3
+github,kotlin,1
+github,mvc,1
+github,mvp,1
+github,mvvm,2
+github,objective-c,1
+github,python,2
+github,react native,2
+github,redux,2
+github,rest,2
+github,rest api,2
+github,rest-api,1
+github,retrofit,1
+github,solid,1
+github,swift,1
+github,swift alliance,2
+github,ui,1
+github,websocket,2
+github,ооп,1
+gitlab,gradle,1
+gitlab,http,1
+gitlab,java,3
+gitlab,jetpack,1
+gitlab,jetpack compose,1
+gitlab,json api,1
+gitlab,junit,1
+gitlab,kiss,1
+gitlab,kotlin,7
+gitlab,linux,1
+gitlab,ms sql,1
+gitlab,mvvm,1
+gitlab,postgresql,1
+gitlab,rabbitmq,1
+gitlab,react,1
+gitlab,react native,1
+gitlab,redis,1
+gitlab,rest,2
+gitlab,rest api,1
+gitlab,room,1
+gitlab,rxjava,1
+gitlab,solid,2
+gitlab,sql,1
+gitlab,swift,1
+gitlab,typescript,1
+gitlab,youtrack,1
+gitlab,английский язык,1
+gitlab,работа в команде,1
+gitlab,разработка по,1
+gitlab,сoroutines,1
+gitlab,удаленная работа,1
+gitlab,управление командой,1
+gitlab ci,java,1
+gitlab ci,kotlin,1
+gitlab ci,верстка на xml,1
+gitlab ci,сustomview,1
+gitlab ci/cd,java,2
+gitlab ci/cd,jetpack compose,2
+gitlab ci/cd,kotlin,2
+gitlab ci/cd,kotlin multiplatform,2
+glide,gson,1
+glide,java,1
+glide,kotlin,1
+glide,mvvm,1
+glide,okhttp,1
+glide,oracle,1
+glide,retrofit,1
+glide,room,2
+glide,sql,1
+glide,xml,1
+gms + hms,java,1
+gms + hms,kotlin,1
+gms + hms,retrofit2,1
+go,golang,2
+go,http,1
+go,it,1
+go,kotlin,1
+go,nodejs,1
+go,nosql,1
+go,objective-c,1
+go,php,1
+go,postgresql,1
+go,react native,1
+go,swift,1
+go,разработка логистики,1
+go_router,mvvm,1
+go_router,provider,1
+go_router,restapi,1
+go_router,solid,1
+go_router,websocket,1
+go_router,yandex map kit,1
+go_router,ооп,1
+golang,it,1
+golang,java,1
+golang,kotlin,1
+golang,nosql,1
+golang,php,1
+golang,postgresql,1
+golang,разработка логистики,1
+google analytics,google maps api,1
+google analytics,google play market,1
+google analytics,java,1
+google analytics,jira,1
+google analytics,kotlin,1
+google analytics,material design,1
+google analytics,rest,1
+google analytics,rps,1
+google analytics,yandex сервис,1
+google analytics,youtrack,1
+google analytics,разработка по,1
+google cloud,html,1
+google cloud,javascript,1
+google cloud,js,1
+google cloud,mysql,1
+google cloud,node.js,1
+google cloud,typescript,1
+google cloud,unit тесты,1
+google cloud,vue.js,1
+google cloud,webpack,1
+google cloud,мобильные приложения,1
+google cloud,разработка компьютерных игр,1
+google cloud,удаленная работа,1
+google maps api,graphql,1
+google maps api,ios,1
+google maps api,java,1
+google maps api,rest,1
+google maps api,scrum,1
+google maps api,yandex сервис,1
+google maps api,разработка по,1
+google maps api,управление проектами,1
+google play,grasp,1
+google play,mobx,1
+google play,node.js,1
+google play,react,1
+google play,react native,1
+google play,react native gesture handler,1
+google play,react native navigation,1
+google play,react native reanimated,1
+google play,rest,1
+google play,riverpod,1
+google play,solid,1
+google play,tdd,1
+google play,ui,1
+google play,webview,1
+google play,аккредитованная ит-компания,1
+google play,мобильная разработка,1
+google play,приложения,1
+google play,рефакторинг кода,1
+google play,удаленная работа,1
+google play,фитнес,1
+google play console,kotlin,1
+google play console,unity,1
+google play console,тестирование android,1
+google play market,jira,1
+google play market,kotlin,1
+google play market,material design,1
+google play market,rest,1
+google play market,rps,1
+google play market,youtrack,1
+gradle,hibernate,4
+gradle,http,1
+gradle,java,19
+gradle,jetpack,1
+gradle,jetpack compose,4
+gradle,jira,1
+gradle,jmix,2
+gradle,junit,2
+gradle,kafka,2
+gradle,koltin flow,1
+gradle,kotlin,21
+gradle,kotlin multiplatform,1
+gradle,ktor,1
+gradle,kubernetes,1
+gradle,linux,3
+gradle,mongodb,2
+gradle,mvi,1
+gradle,mvp,1
+gradle,mvvm,1
+gradle,mvvw,1
+gradle,node.js,1
+gradle,postgres,1
+gradle,postgresql,5
+gradle,rabbitmq,1
+gradle,redis,1
+gradle,rest,2
+gradle,rest api,1
+gradle,rxjava,1
+gradle,scrum,1
+gradle,solid,5
+gradle,spring boot,4
+gradle,spring framework,5
+gradle,sql,3
+gradle,sqlite,2
+gradle,unit testing,1
+gradle,unit-тесты,1
+gradle,английский язык,3
+gradle,микросервисы,1
+gradle,немецкий язык,2
+gradle,ооп,1
+grand central dispatch,swift,1
+grand central dispatch,swiftpm,1
+grand central dispatch,uikit,1
+graphgl,realm,1
+graphgl,rest,1
+graphgl,spm,1
+graphgl,uikit,1
+graphgl,urlsession,1
+graphgl,websocket,1
+graphgl,xcode,1
+graphgl,ооп,1
+graphql,hilt,1
+graphql,html,1
+graphql,ios,2
+graphql,ios 15+,1
+graphql,java,1
+graphql,kafka,1
+graphql,kingfisher,1
+graphql,koin,1
+graphql,kotlin,2
+graphql,ktor,1
+graphql,linux,1
+graphql,mac os,1
+graphql,mvi,1
+graphql,mvvm,2
+graphql,nosql,1
+graphql,postgresql,1
+graphql,rabbitmq,1
+graphql,react,1
+graphql,react native,2
+graphql,rest,1
+graphql,rest api,2
+graphql,room,1
+graphql,scrum,1
+graphql,soap,1
+graphql,solid,1
+graphql,spring batch,1
+graphql,spring boot,1
+graphql,spring framework,1
+graphql,sql,1
+graphql,swift,2
+graphql,swiftui,1
+graphql,tcp/ip,1
+graphql,uikit,1
+graphql,view,1
+graphql,viper,1
+graphql,webrtc,1
+graphql,websockets,1
+graphql,xcode,1
+graphql,английский язык,1
+graphql,ооп,2
+graphql,сicerone,1
+graphql,сoroutines,1
+graphql,управление проектами,1
+grasp,rest,1
+grasp,riverpod,1
+grasp,solid,1
+grasp,tdd,1
+grasp,ui,1
+grasp,мобильная разработка,1
+grasp,приложения,1
+grasp,рефакторинг кода,1
+grpc,jwt,2
+grpc,kubernetes,2
+grpc,mvvm,1
+grpc,redis,2
+grpc,swift,1
+grpc,английский язык,1
+grpc,ооп,1
+gson,java,1
+gson,kotlin,1
+gson,mvvm,1
+gson,okhttp,1
+gson,retrofit,1
+gson,room,1
+gson,xml,1
+gtest,linux,2
+gtest,stl,2
+gtest,tcp/ip,2
+gtest,многопоточность,2
+gwt,java,1
+gwt,kotlin,1
+gwt,mysql,1
+gwt,spring boot,1
+gwt,spring framework,1
+gwt,websocket,1
+hibernate,java,6
+hibernate,jmix,2
+hibernate,junit,1
+hibernate,kafka,2
+hibernate,keycloak,1
+hibernate,kotlin,6
+hibernate,kubernetes,1
+hibernate,linux,1
+hibernate,liquibase,1
+hibernate,mysql,1
+hibernate,oracle,1
+hibernate,postgres,1
+hibernate,postgresql,4
+hibernate,rabbitmq,1
+hibernate,redis,2
+hibernate,rest,2
+hibernate,soap,1
+hibernate,solid,2
+hibernate,spring boot,3
+hibernate,spring framework,6
+hibernate,sql,3
+hibernate,unit testing,1
+hibernate,английский язык,2
+hibernate,микросервисы,1
+hibernate,ооп,1
+hibernate orm,java,2
+hibernate orm,jenkins,1
+hibernate orm,jpa,1
+hibernate orm,jvm,1
+hibernate orm,kafka,2
+hibernate orm,kotlin,3
+hibernate orm,ldap,1
+hibernate orm,linux,1
+hibernate orm,maven,1
+hibernate orm,ms sql,1
+hibernate orm,postgresql,1
+hibernate orm,spring boot,1
+hibernate orm,spring data,1
+hibernate orm,spring framework,3
+hibernate orm,sql,2
+hidl,linux,1
+hilt,hms,1
+hilt,java,2
+hilt,jenkins,1
+hilt,junit,1
+hilt,koin,3
+hilt,kotlin,9
+hilt,mvc,1
+hilt,mvi,4
+hilt,mvvm,5
+hilt,retrofit,3
+hilt,room,2
+hilt,rxjava,1
+hilt,solid,1
+hilt,sqlite,1
+hilt,английский язык,1
+hilt,ооп,1
+hilt,сicerone,3
+hilt,сoroutines,3
+hms,kotlin,1
+hms,mvvm,1
+hms,retrofit,1
+hms,solid,1
+html,html5,1
+html,ios,3
+html,java,2
+html,javascript,5
+html,js,1
+html,json,1
+html,kotlin,1
+html,linux,1
+html,mac os,1
+html,mysql,2
+html,node.js,1
+html,python,1
+html,react,1
+html,react native,2
+html,sql,2
+html,swift,2
+html,typescript,2
+html,ui,1
+html,unit тесты,1
+html,ux,1
+html,vue.js,1
+html,webpack,1
+html,webrtc,1
+html,websockets,1
+html,xcode,1
+html,английский язык,1
+html,мобильная разработка,1
+html,мобильные приложения,2
+html,разработка компьютерных игр,1
+html,удаленная работа,1
+html,управление проектами,1
+html5,http,1
+html5,ios,2
+html5,java,1
+html5,javascript,3
+html5,json,3
+html5,json api,2
+html5,kotlin,2
+html5,linux,1
+html5,mac os,2
+html5,mobx,1
+html5,mui,1
+html5,mysql,1
+html5,nextjs,1
+html5,node.js,1
+html5,react,2
+html5,react native,2
+html5,redux,2
+html5,sql,1
+html5,swift,1
+html5,swift alliance,1
+html5,typescript,1
+html5,web,1
+html5,xcode,2
+html5,xml,2
+html5,английский,1
+html5,английский язык,3
+html5,верстка,1
+html5,разработка по,2
+html5,управление проектами,1
+http,ios,1
+http,java,7
+http,java se,3
+http,javascript,1
+http,json,4
+http,kiss,1
+http,kotlin,6
+http,livedata,1
+http,mobx,1
+http,mvvm,1
+http,nextjs,1
+http,node.js,2
+http,nodejs,1
+http,objective-c,1
+http,php,1
+http,postgresql,1
+http,python,1
+http,react,1
+http,react native,3
+http,redux,1
+http,rest,5
+http,room service,1
+http,rxjava,1
+http,soap,1
+http,solid,1
+http,sql,3
+http,swift,2
+http,typescript,1
+http,unit testing,1
+http,xml,1
+http,аналитическое мышление,3
+http,английский,1
+http,английский язык,3
+http,база данных: oracle,3
+http,базы данных,3
+http,линейное программирование,1
+http,разработка нового продукта,3
+http,разработка по,3
+https,json api,1
+https,rest api,1
+https,оптимизация кода,1
+iaas,java,2
+iaas,kafka,2
+iaas,kotlin,2
+iaas,kubernetes,1
+iaas,oss,1
+iaas,paas,2
+iaas,postgresql,2
+iaas,saas,2
+iaas,spring,1
+iaas,spring framework,1
+imageloader,jetpack compose,1
+imageloader,kmm,1
+imageloader,kmp,1
+imageloader,kotlin,1
+imageloader,ktor,1
+imageloader,retrofit,1
+insyde h2o,uefi,1
+insyde h2o,x86_x64,1
+ionic,ios,2
+ionic,react native,1
+ionic,realitykit,1
+ionic,realm,1
+ionic,scenekit,1
+ionic,spm,1
+ionic,swift,1
+ionic,swift package manage,1
+ionic,swiftui,1
+ionic,typescript,1
+ionic,uikit,1
+ionic,urlsession,1
+ionic,web sql,1
+ionic,xamarin,1
+ios,ios sdk,9
+ios,iot,1
+ios,ipad,1
+ios,iphone,2
+ios,it,1
+ios,java,9
+ios,javascript,11
+ios,jquery,1
+ios,js,1
+ios,json,5
+ios,json api,12
+ios,jssip,1
+ios,junior,1
+ios,kanban,1
+ios,keychain,1
+ios,kiss,2
+ios,kmm,1
+ios,kotlin,13
+ios,kotlin multiplatform mobile,1
+ios,linux,2
+ios,liquibase,1
+ios,mac os,9
+ios,macos,1
+ios,maui,1
+ios,meteorjs,1
+ios,middle,1
+ios,mobile,2
+ios,mobile application development,1
+ios,mobile developer,1
+ios,mongodb,1
+ios,moya,3
+ios,mrc,1
+ios,mvc,13
+ios,mvi,1
+ios,mvp,6
+ios,mvvm,23
+ios,mysql,2
+ios,nimble,1
+ios,node.js,2
+ios,nosql,1
+ios,objc,2
+ios,objective-c,34
+ios,office,1
+ios,opengl es,1
+ios,oracle pl/sql,1
+ios,performance,1
+ios,php,2
+ios,pinlayout,1
+ios,postgresql,2
+ios,pr-консультирование,1
+ios,pwa,1
+ios,python,4
+ios,quick,1
+ios,react,7
+ios,react native,16
+ios,react.js,1
+ios,reactjs,1
+ios,realitykit,2
+ios,realm,5
+ios,redux,5
+ios,rest,14
+ios,rest api,20
+ios,rest-api,1
+ios,restapi,1
+ios,restful,1
+ios,restful api,1
+ios,retrofit,1
+ios,rx,3
+ios,rxswift,8
+ios,scenekit,1
+ios,scicharts,1
+ios,scrum,9
+ios,snapkit,2
+ios,soap,1
+ios,solid,11
+ios,solid edge,2
+ios,spm,1
+ios,spring framework,1
+ios,sql,6
+ios,sqlite,1
+ios,starscream,1
+ios,storekit,2
+ios,storyboard/xib,2
+ios,storyboards,1
+ios,swagger,2
+ios,swift,140
+ios,swift alliance,5
+ios,swift concurrency,1
+ios,swift package manage,1
+ios,swiftui,17
+ios,tcp,1
+ios,teamcity,1
+ios,the elm architecture,1
+ios,tvos,1
+ios,typescript,7
+ios,ui,4
+ios,ui kit,2
+ios,uikit,30
+ios,unidirectional data flow,1
+ios,unit testing,5
+ios,unit-тестами,1
+ios,unity,4
+ios,urlsession,1
+ios,userdefaults,1
+ios,ux / ui,2
+ios,viper,12
+ios,vision pro,1
+ios,visualstudio,1
+ios,vr,1
+ios,vue,1
+ios,web,6
+ios,web socket,1
+ios,web sql,1
+ios,webrtc,2
+ios,websocket,4
+ios,websockets,2
+ios,webview,2
+ios,wedding photography,1
+ios,windows 7,1
+ios,xamarin,2
+ios,xcode,33
+ios,xib,2
+ios,xml,1
+ios,xr,1
+ios,xсode,1
+ios,английский язык,13
+ios,битрикс 24,2
+ios,быстрое обучение,1
+ios,высшее образование,1
+ios,дизайн интерфейсов,1
+ios,желание обучаться,3
+ios,желание работать и зарабатывать,1
+ios,желание работать и развиваться,1
+ios,мобильные приложения,10
+ios,модульное тестирование,1
+ios,навыки разрешения спорных ситуаций,1
+ios,немецкий язык,1
+ios,обучение и развитие,1
+ios,ооп,27
+ios,опп,1
+ios,оптимизация кода,3
+ios,"опытный пользователь пк, знание ms office",1
+ios,организационная осведомленность,1
+ios,приложения,1
+ios,программирование,1
+ios,программист,3
+ios,программист мобильных приложений,1
+ios,работа в команде,4
+ios,работа в условиях многозадачности,1
+ios,работа с командой,1
+ios,разрабатывать приложения,1
+ios,разработка,2
+ios,разработка cms,1
+ios,разработка мобильных приложений,1
+ios,разработка по,3
+ios,разработчик,1
+ios,рефакторинг кода,1
+ios,соблюдение сроков,1
+ios,средний middle,1
+ios,торговая площадка,1
+ios,удаленная работа,4
+ios,улаживание конфликтов,1
+ios,умение находить общий язык,1
+ios,умение принимать решения,1
+ios,умение работать в команде,1
+ios,умение читать чужой код,1
+ios,управление командой,1
+ios,управление проектами,2
+ios,эффективное принятие решений,1
+ios 15+,kingfisher,1
+ios 15+,mvvm,1
+ios 15+,swift,1
+ios 15+,swiftui,1
+ios 15+,view,1
+ios 15+,xcode,1
+ios sdk,json api,1
+ios sdk,moya,1
+ios sdk,mvc,1
+ios sdk,mvp,1
+ios sdk,mvvm,1
+ios sdk,objective-c,1
+ios sdk,rest-api,1
+ios sdk,storyboard/xib,2
+ios sdk,swift,11
+ios sdk,swiftui,1
+ios sdk,the elm architecture,1
+ios sdk,ui,1
+ios sdk,unidirectional data flow,1
+ios sdk,unit testing,1
+ios sdk,websockets,1
+ios sdk,xcode,3
+ios sdk,ооп,2
+iot,meteorjs,1
+ipad,iphone,1
+ipad,swift,1
+iphone,java,1
+iphone,javascript,1
+iphone,jquery,1
+iphone,kotlin,1
+iphone,mvc,1
+iphone,objective-c,1
+iphone,react,1
+iphone,react native,1
+iphone,swift,2
+iphone,vue,1
+iphone,xcode,1
+iphone,мобильные приложения,1
+iphone,ооп,1
+iphone,приложения,1
+iphone,программирование,1
+iphone,программист,1
+iphone,разработка,1
+iphone,разработчик,1
+istio,java,2
+istio,keycloak,2
+istio,kotlin,2
+istio,kubernetes,2
+istio,microservices,2
+istio,postgresql,2
+istio,spring boot,2
+it,kotlin,3
+it,pinlayout,1
+it,rxjava,1
+it,swift,1
+it,логистика,1
+it,ооп,1
+it,разработка логистики,3
+it,торговая площадка,5
+itsm,java,1
+itsm,jenkins,1
+itsm,kotlin,1
+itsm,linux,1
+itsm,maven,1
+itsm,nginx,1
+itsm,postgresql,1
+itsm,service desk,1
+itsm,svn,1
+itsm,tcp/ip,1
+itsm,vue2,1
+java,java 17,1
+java,java core,1
+java,java script,1
+java,java se,9
+java,javascript,10
+java,jenkins,3
+java,jetpack compose,11
+java,jira,4
+java,jmix,2
+java,jpa,1
+java,jquery,2
+java,js,1
+java,json,6
+java,json api,5
+java,junit,2
+java,kafka,16
+java,keycloak,3
+java,kiss,1
+java,koltin flow,1
+java,kotlin,178
+java,kotlin coroutines,5
+java,kotlin multiplatform,2
+java,ktor,5
+java,ktor framework,1
+java,kubernetes,6
+java,linux,12
+java,liquibase,1
+java,livedata,1
+java,mac os,1
+java,material design,1
+java,maven,4
+java,microservices,2
+java,mockito,1
+java,mongodb,5
+java,mpv,2
+java,ms sql,2
+java,multithread programming,1
+java,mvc,4
+java,mvi,5
+java,mvp,6
+java,mvvm,22
+java,mvvw,1
+java,mysql,2
+java,nginx,1
+java,node.js,2
+java,nosql,4
+java,objective-c,4
+java,okhttp,4
+java,oracle,5
+java,oss,1
+java,paas,2
+java,php,2
+java,postgres,3
+java,postgresql,39
+java,postman,1
+java,python,5
+java,rabbitmq,4
+java,react,6
+java,react native,8
+java,react navigation,1
+java,realm,2
+java,reanimated,1
+java,redis,3
+java,redux,3
+java,rest,15
+java,rest api,12
+java,retrofit,14
+java,retrofit2,1
+java,room,4
+java,room service,1
+java,rx,1
+java,rxjava,19
+java,rxjava2,3
+java,saas,2
+java,scala,1
+java,scicharts,1
+java,scrum,4
+java,sdk,3
+java,service desk,1
+java,soap,6
+java,solid,11
+java,spring,3
+java,spring batch,1
+java,spring boot,20
+java,spring data,1
+java,spring framework,32
+java,sql,24
+java,sqlite,8
+java,svn,1
+java,swagger,3
+java,swift,7
+java,swift alliance,4
+java,tarantool,1
+java,tcp/ip,3
+java,typescript,2
+java,ui,1
+java,uikit,1
+java,unit testing,6
+java,unit-тесты,1
+java,viper,1
+java,vue,1
+java,vue2,1
+java,websocket,5
+java,websockets,1
+java,webview,1
+java,xcode,2
+java,xib,1
+java,xml,7
+java,yandex сервис,1
+java,аналитическое мышление,3
+java,английский язык,20
+java,база данных: oracle,3
+java,базовые алгоритмы,1
+java,базы данных,3
+java,банковское по,1
+java,верстка на xml,1
+java,линейное программирование,1
+java,микросервисная архитектура,1
+java,микросервисы,2
+java,мобильная разработка,1
+java,мобильное тестирование,2
+java,мобильные приложения,2
+java,немецкий язык,2
+java,обучение и развитие,2
+java,онлайн касса,1
+java,ооп,26
+java,паттерны,1
+java,приложения,1
+java,программирование,1
+java,программист,1
+java,работа в команде,1
+java,работа в условиях многозадачности,1
+java,работа с банками,1
+java,разработка,1
+java,разработка нового продукта,3
+java,разработка по,7
+java,разработка под android,1
+java,разработчик,1
+java,рефакторинг кода,1
+java,с#,1
+java,с++,1
+java,сustomview,1
+java,структуры данных,1
+java,удаленная работа,1
+java,умение адаптироваться,1
+java 17,kotlin,1
+java core,java servlets,1
+java core,kafka,1
+java core,kotlin,2
+java core,kubernetes,1
+java core,nosql,1
+java core,spring,1
+java core,spring framework,1
+java core,sql,1
+java core,базы данных,1
+java script,js,1
+java script,json api,1
+java script,mongodb,1
+java script,ms sql,1
+java script,банковское по,1
+java script,онлайн касса,1
+java script,работа с банками,1
+java script,разработка по,1
+java script,с#,1
+java se,jira,1
+java se,json,3
+java se,kotlin,4
+java se,mvvm,1
+java se,postgresql,1
+java se,realm,1
+java se,rest,3
+java se,rxjava,1
+java se,sql,4
+java se,sqlite,1
+java se,аналитическое мышление,3
+java se,английский язык,3
+java se,база данных: oracle,3
+java se,базы данных,3
+java se,ооп,2
+java se,разработка нового продукта,3
+java se,разработка по,3
+java servlets,kafka,1
+java servlets,kotlin,1
+java servlets,kubernetes,1
+java servlets,nosql,1
+java servlets,spring,1
+java servlets,spring framework,1
+java servlets,sql,1
+java servlets,базы данных,1
+javascript,jquery,1
+javascript,js,1
+javascript,json api,2
+javascript,kotlin,5
+javascript,less,1
+javascript,linux,2
+javascript,mac os,1
+javascript,mobx,2
+javascript,mui,1
+javascript,mvc,1
+javascript,mysql,1
+javascript,next.js,1
+javascript,nextjs,1
+javascript,node.js,6
+javascript,nodejs,1
+javascript,objective-c,2
+javascript,php,1
+javascript,postgresql,1
+javascript,python,3
+javascript,react,11
+javascript,react native,28
+javascript,react navigation,1
+javascript,react.js,1
+javascript,reactjs,1
+javascript,reanimated,1
+javascript,redux,8
+javascript,rest,4
+javascript,rest api,5
+javascript,restful api,1
+javascript,scicharts,1
+javascript,scrum,1
+javascript,scss,1
+javascript,soap,2
+javascript,sql,1
+javascript,ssr,1
+javascript,swift,5
+javascript,swift alliance,4
+javascript,typescript,22
+javascript,ui,1
+javascript,unit тесты,1
+javascript,ux,1
+javascript,vue,1
+javascript,vue.js,1
+javascript,web,1
+javascript,web3,1
+javascript,webpack,1
+javascript,websocket,2
+javascript,websockets,1
+javascript,xcode,2
+javascript,xib,1
+javascript,английский,1
+javascript,английский язык,6
+javascript,верстка,1
+javascript,мобильная разработка,1
+javascript,мобильные приложения,4
+javascript,обучение и развитие,1
+javascript,ооп,1
+javascript,приложения,1
+javascript,программирование,1
+javascript,программист,1
+javascript,работа в команде,1
+javascript,разработка,1
+javascript,разработка компьютерных игр,1
+javascript,разработчик,1
+javascript,удаленная работа,1
+javascript/typescript,react native,1
+javascript/typescript,restful api,1
+jenkins,kafka,1
+jenkins,kotlin,3
+jenkins,linux,1
+jenkins,maven,1
+jenkins,mvc,1
+jenkins,mvi,1
+jenkins,nginx,1
+jenkins,postgresql,1
+jenkins,retrofit,1
+jenkins,rxjava,1
+jenkins,service desk,1
+jenkins,spring boot,1
+jenkins,sql,1
+jenkins,svn,1
+jenkins,tcp/ip,1
+jenkins,vue2,1
+jenkins,ооп,1
+jetpack,junit,1
+jetpack,kotlin,1
+jetpack,mvvm,1
+jetpack,solid,1
+jetpack,swift,1
+jetpack,ui,1
+jetpack compose,jira,2
+jetpack compose,json api,1
+jetpack compose,kmm,1
+jetpack compose,kmp,2
+jetpack compose,koltin flow,1
+jetpack compose,kotlin,24
+jetpack compose,kotlin coroutine,2
+jetpack compose,kotlin coroutines,3
+jetpack compose,kotlin multiplatform,2
+jetpack compose,ktor,2
+jetpack compose,linux,1
+jetpack compose,mvi,4
+jetpack compose,mvi/mvvm,1
+jetpack compose,mvp,4
+jetpack compose,mvvm,8
+jetpack compose,mvvw,1
+jetpack compose,okhttp,4
+jetpack compose,okhttp3,1
+jetpack compose,postgresql,1
+jetpack compose,rest,3
+jetpack compose,rest api,4
+jetpack compose,retrofit,7
+jetpack compose,retrofit 2,1
+jetpack compose,retrofit2,1
+jetpack compose,room,5
+jetpack compose,rxjava2,3
+jetpack compose,rxjava3,1
+jetpack compose,scrum,1
+jetpack compose,services,1
+jetpack compose,sqlite,3
+jetpack compose,unit testing,3
+jetpack compose,unit-тесты,1
+jetpack compose,websocket,2
+jetpack compose,websockets,1
+jetpack compose,workmanager,1
+jetpack compose,youtrack,1
+jetpack compose,английский язык,2
+jetpack compose,немецкий язык,2
+jetpack compose,ооп,4
+jetpack compose,паттерны проектирования,1
+jetpack compose,рефакторинг кода,1
+jetpack compose,сoroutines,1
+jetpack navigation,kotlin,1
+jetpack navigation,mvi,1
+jetpack navigation,mvvm,1
+jetpack navigation,retrofit 2,1
+jetpack navigation,ui-тесты,1
+jetpack navigation,unit-тестирование,1
+jetpack navigation,многопоточность,1
+jira,koltin flow,1
+jira,kotlin,7
+jira,material design,1
+jira,mvi,2
+jira,mvp,3
+jira,mvvm,4
+jira,mvvw,1
+jira,orm,2
+jira,rest,2
+jira,rest api,1
+jira,rps,1
+jira,scrum,1
+jira,sqlite,1
+jira,unit-тесты,1
+jira,youtrack,1
+jira,ооп,3
+jira,рефакторинг кода,1
+jmix,kotlin,2
+jmix,postgresql,2
+jmix,spring boot,2
+jmix,spring framework,2
+jmix,sql,2
+jpa,maven,1
+jpa,postgresql,1
+jpa,spring data,1
+jpa,spring framework,1
+jpa,sql,1
+jquery,junit,1
+jquery,kotlin,3
+jquery,mockito,1
+jquery,ms visual studio,1
+jquery,mvc,1
+jquery,objective-c,1
+jquery,oracle,1
+jquery,react,1
+jquery,react native,2
+jquery,sql,1
+jquery,swift,1
+jquery,vue,1
+jquery,vue.js,1
+jquery,xcode,1
+jquery,веб-программирование,1
+jquery,мобильные приложения,1
+jquery,ооп,1
+jquery,приложения,1
+jquery,программирование,1
+jquery,программист,1
+jquery,разработка,1
+jquery,разработчик,1
+js,json api,1
+js,kotlin,1
+js,mongodb,2
+js,ms sql,1
+js,mysql,1
+js,node.js,1
+js,nosql,1
+js,react native,1
+js,react.js,1
+js,reactjs,1
+js,redux,1
+js,swift,1
+js,typescript,2
+js,unit тесты,1
+js,vue.js,1
+js,webpack,1
+js,xcode,1
+js,английский язык,1
+js,банковское по,1
+js,мобильные приложения,1
+js,онлайн касса,1
+js,работа с банками,1
+js,разработка компьютерных игр,1
+js,разработка по,1
+js,с#,1
+js,удаленная работа,1
+"js, ts",react,1
+"js, ts",react native,1
+json,json api,3
+json,kotlin,6
+json,livedata,1
+json,mac os,1
+json,mvc,1
+json,mvvm,3
+json,mysql,1
+json,rest,5
+json,rest api,3
+json,room service,1
+json,rxswift,2
+json,soap,1
+json,sql,4
+json,swift,3
+json,ui,1
+json,unit testing,2
+json,xcode,1
+json,xml,6
+json,аналитическое мышление,3
+json,английский язык,6
+json,база данных: oracle,3
+json,базы данных,3
+json,мобильные приложения,1
+json,ооп,5
+json,оптимизация кода,1
+json,разработка нового продукта,3
+json,разработка по,5
+json,управление проектами,1
+json api,kotlin,5
+json api,linux,1
+json api,mac os,3
+json api,mobile application development,1
+json api,mongodb,1
+json api,ms sql,2
+json api,mvc,1
+json api,mvp,2
+json api,mvvm,2
+json api,mysql,1
+json api,objective-c,1
+json api,oracle,2
+json api,postgresql,2
+json api,postman,2
+json api,python,2
+json api,react native,3
+json api,redux,2
+json api,rest,8
+json api,rest api,11
+json api,rest-api,1
+json api,scrum,2
+json api,soap,1
+json api,solid edge,2
+json api,spring framework,1
+json api,sql,3
+json api,sqlite,1
+json api,swift,1
+json api,swift alliance,2
+json api,ui,1
+json api,unit testing,1
+json api,websocket,2
+json api,xml,3
+json api,английский язык,6
+json api,банковское по,1
+json api,желание обучаться,3
+json api,микросервисная архитектура,1
+json api,мобильные приложения,3
+json api,онлайн касса,1
+json api,ооп,6
+json api,оптимизация кода,1
+json api,паттерны проектирования,1
+json api,работа в команде,3
+json api,работа с банками,1
+json api,разработка мобильных приложений,1
+json api,разработка по,5
+json api,с#,1
+json api,удаленная работа,3
+jssip,mobile developer,1
+jssip,objective-c,1
+jssip,react,1
+jssip,react native,1
+jssip,redux,1
+jssip,swift,1
+jssip,typescript,1
+jssip,webrtc,1
+junior,middle,1
+junior,restapi,1
+junior,swift,1
+junior,swiftui,1
+junior,uikit,1
+junit,kotlin,4
+junit,kubernetes,1
+junit,linux,1
+junit,mockito,1
+junit,mvvm,2
+junit,room,1
+junit,solid,2
+junit,spring framework,1
+junit,английский язык,1
+junit,ооп,1
+jvm,kafka,1
+jvm,kotlin,1
+jvm,ldap,1
+jvm,linux,1
+jvm,spring framework,1
+jwt,kubernetes,2
+jwt,redis,2
+kafka,keycloak,1
+kafka,kotlin,19
+kafka,ktor,2
+kafka,kubernetes,3
+kafka,ldap,1
+kafka,linux,2
+kafka,liquibase,1
+kafka,mongodb,2
+kafka,nosql,3
+kafka,oss,1
+kafka,paas,2
+kafka,php,1
+kafka,postgres,1
+kafka,postgresql,11
+kafka,rabbitmq,4
+kafka,react,1
+kafka,redis,3
+kafka,rest,1
+kafka,rest api,1
+kafka,saas,2
+kafka,scala,1
+kafka,soap,1
+kafka,solid,2
+kafka,spring,4
+kafka,spring batch,1
+kafka,spring boot,8
+kafka,spring framework,11
+kafka,sql,5
+kafka,tcp/ip,1
+kafka,unit testing,1
+kafka,английский язык,3
+kafka,базы данных,1
+kafka,микросервисы,1
+kafka,ооп,1
+kanban,objective-c,1
+kanban,react,1
+kanban,react native,1
+kanban,rest api,1
+kanban,scrum,1
+kanban,solid,1
+kanban,swift,1
+kanban,typescript,1
+kanban,unit testing,1
+kaspresso,kotlin,1
+kaspresso,okhttp,1
+keychain,rxswift,1
+keychain,starscream,1
+keychain,swift,1
+keychain,uikit,1
+keycloak,kotlin,3
+keycloak,kubernetes,2
+keycloak,liquibase,1
+keycloak,microservices,2
+keycloak,postgresql,3
+keycloak,rabbitmq,1
+keycloak,redis,1
+keycloak,spring boot,2
+keycloak,spring framework,1
+keycloak,английский язык,1
+kingfisher,mvvm,1
+kingfisher,swift,1
+kingfisher,swiftui,1
+kingfisher,view,1
+kingfisher,xcode,1
+kiss,kotlin,2
+kiss,mvc,1
+kiss,mvvm,1
+kiss,rest,1
+kiss,rest api,3
+kiss,solid,4
+kiss,swift,3
+kiss,ux / ui,2
+kiss,viper,1
+kiss,websocket,2
+kmm,kmp,1
+kmm,kotlin,2
+kmm,kotlin multiplatform mobile,1
+kmm,ktor,1
+kmm,retrofit,1
+kmm,rxjava,1
+kmm,solid,1
+kmm,swift,1
+kmp,kotlin,3
+kmp,ktor,2
+kmp,okhttp,1
+kmp,retrofit,1
+koin,kotlin,3
+koin,mvi,3
+koin,mvvm,3
+koin,room,1
+koin,сicerone,3
+koin,сoroutines,3
+koltin flow,kotlin,1
+koltin flow,mvi,1
+koltin flow,mvp,1
+koltin flow,mvvw,1
+koltin flow,scrum,1
+koltin flow,unit-тесты,1
+kotlin,kotlin coroutine,2
+kotlin,kotlin coroutines,10
+kotlin,kotlin multiplatform,3
+kotlin,ktor,7
+kotlin,ktor framework,1
+kotlin,kubernetes,8
+kotlin,launcher,1
+kotlin,ldap,1
+kotlin,linux,11
+kotlin,liquibase,1
+kotlin,livedata,1
+kotlin,material design,3
+kotlin,maven,3
+kotlin,microservices,2
+kotlin,middle+,1
+kotlin,mockito,1
+kotlin,mongodb,6
+kotlin,mpv,2
+kotlin,ms sql,2
+kotlin,ms visual studio,1
+kotlin,multithread programming,1
+kotlin,mvc,4
+kotlin,mvi,11
+kotlin,mvi coroutines,1
+kotlin,mvi/mvvm,1
+kotlin,mvp,15
+kotlin,mvvm,52
+kotlin,mvvw,1
+kotlin,mysql,2
+kotlin,nginx,1
+kotlin,node.js,2
+kotlin,nodejs,1
+kotlin,nosql,6
+kotlin,objective-c,5
+kotlin,okhttp,6
+kotlin,okhttp3,1
+kotlin,oracle,6
+kotlin,orm,2
+kotlin,oss,1
+kotlin,paas,2
+kotlin,php,1
+kotlin,postgres,3
+kotlin,postgresql,33
+kotlin,postman,1
+kotlin,python,2
+kotlin,rabbitmq,4
+kotlin,react,5
+kotlin,react native,8
+kotlin,react navigation,1
+kotlin,react.js,1
+kotlin,reactjs,1
+kotlin,realm,4
+kotlin,reanimated,1
+kotlin,redis,3
+kotlin,redux,3
+kotlin,rest,15
+kotlin,rest api,13
+kotlin,retrofit,32
+kotlin,retrofit + okhttp,1
+kotlin,retrofit 2,2
+kotlin,retrofit2,2
+kotlin,room,14
+kotlin,room service,1
+kotlin,room views,1
+kotlin,rps,1
+kotlin,rx,3
+kotlin,rxjava,28
+kotlin,rxjava 2,4
+kotlin,rxjava2,5
+kotlin,rxjava3,1
+kotlin,saas,2
+kotlin,scala,1
+kotlin,scrum,7
+kotlin,sdk,3
+kotlin,service desk,1
+kotlin,services,1
+kotlin,soap,6
+kotlin,solid,21
+kotlin,spring,5
+kotlin,spring batch,1
+kotlin,spring boot,21
+kotlin,spring framework,30
+kotlin,sql,19
+kotlin,sqlite,13
+kotlin,storekit,2
+kotlin,svn,1
+kotlin,swagger,3
+kotlin,swift,15
+kotlin,swift alliance,1
+kotlin,swiftui,2
+kotlin,tarantool,1
+kotlin,tcp/ip,3
+kotlin,typescript,3
+kotlin,ui,2
+kotlin,ui-тесты,1
+kotlin,ui/ux,1
+kotlin,uikit,2
+kotlin,unit testing,9
+kotlin,unit-test,1
+kotlin,unit-тестирование,1
+kotlin,unit-тесты,1
+kotlin,unity,2
+kotlin,version control system,1
+kotlin,viper,1
+kotlin,vue,1
+kotlin,vue.js,1
+kotlin,vue2,1
+kotlin,websocket,4
+kotlin,websockets,1
+kotlin,webview,2
+kotlin,wedding photography,1
+kotlin,workmanager,1
+kotlin,xcode,4
+kotlin,xml,7
+kotlin,youtrack,2
+kotlin,алгоритмы,1
+kotlin,аналитическое мышление,1
+kotlin,английский язык,20
+kotlin,база данных: oracle,1
+kotlin,базовые алгоритмы,1
+kotlin,базы данных,2
+kotlin,быстрое обучение,1
+kotlin,веб-программирование,1
+kotlin,верстка на xml,1
+kotlin,корпоративная этика,1
+kotlin,кроссплатформенная разработка,2
+kotlin,линейное программирование,1
+kotlin,логистика,1
+kotlin,микросервисная архитектура,1
+kotlin,микросервисы,2
+kotlin,многопоточность,1
+kotlin,мобильные приложения,2
+kotlin,немецкий язык,2
+kotlin,обучение и развитие,1
+kotlin,ооп,32
+kotlin,паттерны,1
+kotlin,паттерны проектирования,2
+kotlin,приложения,1
+kotlin,программирование,1
+kotlin,программист,1
+kotlin,работа в команде,1
+kotlin,работа в условиях многозадачности,1
+kotlin,разработка,1
+kotlin,разработка логистики,2
+kotlin,разработка нового продукта,1
+kotlin,разработка по,7
+kotlin,разработка под android,1
+kotlin,разработчик,1
+kotlin,рефакторинг кода,1
+kotlin,с++,1
+kotlin,сicerone,3
+kotlin,сoroutines,4
+kotlin,сustomview,1
+kotlin,структуры данных,1
+kotlin,тестирование android,1
+kotlin,торговая площадка,1
+kotlin,удаленная работа,1
+kotlin,умение адаптироваться,1
+kotlin coroutine,mvp,2
+kotlin coroutine,mvvm,2
+kotlin coroutines,material design,1
+kotlin coroutines,mvi,1
+kotlin coroutines,mvvm,4
+kotlin coroutines,okhttp,3
+kotlin coroutines,rest api,3
+kotlin coroutines,retrofit,3
+kotlin coroutines,room,2
+kotlin coroutines,rxjava2,3
+kotlin coroutines,unit testing,3
+kotlin coroutines,websocket,3
+kotlin coroutines,ооп,4
+kotlin coroutines,работа в условиях многозадачности,1
+kotlin multiplatform,objective-c,2
+kotlin multiplatform,rest,1
+kotlin multiplatform,rest api,1
+kotlin multiplatform,solid,1
+kotlin multiplatform,swift,2
+kotlin multiplatform,swiftui,2
+kotlin multiplatform mobile,solid,1
+kotlin multiplatform mobile,swift,1
+ktor,linux,1
+ktor,mongodb,1
+ktor,nosql,1
+ktor,okhttp,1
+ktor,postgresql,4
+ktor,rabbitmq,2
+ktor,rest api,1
+ktor,retrofit,1
+ktor,scrum,2
+ktor,soap,1
+ktor,solid,1
+ktor,spring batch,1
+ktor,spring boot,1
+ktor,spring framework,4
+ktor,sql,1
+ktor,swagger,2
+ktor,tcp/ip,1
+ktor,ооп,1
+ktor framework,linux,1
+ktor framework,rest,1
+ktor framework,rest api,1
+ktor framework,soap,1
+ktor framework,solid,1
+ktor framework,tarantool,1
+kubernetes,linux,1
+kubernetes,microservices,2
+kubernetes,nosql,1
+kubernetes,paas,1
+kubernetes,postgresql,3
+kubernetes,redis,2
+kubernetes,saas,1
+kubernetes,solid,2
+kubernetes,spring,2
+kubernetes,spring boot,4
+kubernetes,spring framework,2
+kubernetes,sql,2
+kubernetes,базы данных,1
+kubernetes,ооп,1
+ldap,linux,1
+ldap,spring framework,1
+leadership skills,scrum,1
+leadership skills,team management,1
+leadership skills,оптимизация кода,1
+leadership skills,тайм-менеджмент,1
+less,mobx,1
+less,react,1
+less,react native,1
+less,redux,1
+less,rest api,1
+less,scss,1
+less,typescript,1
+less,web3,1
+linux,mac os,1
+linux,maven,1
+linux,ms sql,1
+linux,mvc,2
+linux,mvvm,1
+linux,mysql,2
+linux,nginx,1
+linux,nosql,1
+linux,open source,2
+linux,postgresql,6
+linux,python,6
+linux,qt,2
+linux,rabbitmq,1
+linux,rest,2
+linux,rest api,2
+linux,sailfish os,2
+linux,service desk,1
+linux,shell scripting,1
+linux,soap,2
+linux,solid,4
+linux,spring batch,1
+linux,spring boot,1
+linux,spring framework,3
+linux,sql,6
+linux,sqlite,2
+linux,stl,2
+linux,svn,1
+linux,swift alliance,1
+linux,tarantool,1
+linux,tcp/ip,4
+linux,typescript,1
+linux,uefi,2
+linux,vue2,1
+linux,x86,1
+linux,xcode,1
+linux,английский язык,2
+linux,базовые алгоритмы,1
+linux,деловая коммуникация,2
+linux,знание английского языка,2
+linux,многопоточность,2
+linux,ооп,4
+linux,с++,1
+linux,структуры данных,1
+liquibase,postgresql,1
+liquibase,rabbitmq,1
+liquibase,redis,1
+liquibase,rest,1
+liquibase,spring framework,1
+liquibase,английский язык,1
+livedata,mvvm,1
+livedata,rest,1
+livedata,room service,1
+livedata,soap,1
+livedata,unit testing,1
+livedata,xml,1
+mac os,mrc,1
+mac os,mvc,1
+mac os,mysql,1
+mac os,objective-c,2
+mac os,opengl es,1
+mac os,rest api,4
+mac os,sql,1
+mac os,swift,3
+mac os,swift alliance,2
+mac os,tcp,1
+mac os,uikit,2
+mac os,viper,1
+mac os,windows 7,1
+mac os,xcode,3
+mac os,английский язык,5
+mac os,ооп,1
+mac os,управление проектами,1
+macos,mvvm,1
+macos,objective-c,1
+macos,office,1
+macos,pr-консультирование,1
+macos,swift,1
+macos,xcode,1
+macos,мобильные приложения,1
+macos,модульное тестирование,1
+macos,навыки разрешения спорных ситуаций,1
+macos,оптимизация кода,1
+macos,"опытный пользователь пк, знание ms office",1
+macos,организационная осведомленность,1
+macos,удаленная работа,1
+macos,улаживание конфликтов,1
+macos,эффективное принятие решений,1
+material design,mvvm,2
+material design,rest,1
+material design,rest api,1
+material design,rps,1
+material design,websocket,1
+material design,youtrack,1
+maui,oracle pl/sql,1
+maui,wpf,1
+maui,xamarin,2
+maui,работа в графических редакторах,1
+maven,nginx,1
+maven,oracle,2
+maven,postgres,2
+maven,postgresql,2
+maven,service desk,1
+maven,spring boot,2
+maven,spring data,1
+maven,spring framework,1
+maven,sql,1
+maven,svn,1
+maven,tcp/ip,1
+maven,vue2,1
+microservices,postgresql,2
+microservices,spring boot,2
+middle,restapi,1
+middle,swift,1
+middle,swiftui,1
+middle,uikit,1
+middle+,spring boot,1
+middle+,spring framework,1
+mobile,rest api,2
+mobile,scrum,2
+mobile,swagger,2
+mobile,битрикс 24,2
+mobile application development,react native,1
+mobile application development,rest api,1
+mobile application development,разработка мобильных приложений,1
+mobile developer,objective-c,1
+mobile developer,react,1
+mobile developer,react native,1
+mobile developer,redux,1
+mobile developer,swift,1
+mobile developer,typescript,1
+mobile developer,webrtc,1
+mobile developer,ооп,1
+mobx,nextjs,1
+mobx,node.js,2
+mobx,react,5
+mobx,react native,5
+mobx,react native gesture handler,1
+mobx,react native navigation,1
+mobx,react native reanimated,1
+mobx,reactnative,2
+mobx,redux,2
+mobx,rest api,1
+mobx,scss,1
+mobx,typescript,4
+mobx,web3,1
+mobx,аккредитованная ит-компания,1
+mobx,английский,1
+mobx,удаленная работа,1
+mobx,фитнес,1
+mongodb,ms sql,1
+mongodb,node.js,1
+mongodb,nosql,2
+mongodb,postgresql,1
+mongodb,rabbitmq,2
+mongodb,react native,1
+mongodb,react.js,1
+mongodb,reactjs,1
+mongodb,redux,1
+mongodb,rest,1
+mongodb,soap,1
+mongodb,spring boot,1
+mongodb,spring framework,3
+mongodb,swift,1
+mongodb,typescript,1
+mongodb,xcode,1
+mongodb,английский язык,3
+mongodb,банковское по,1
+mongodb,онлайн касса,1
+mongodb,ооп,1
+mongodb,работа с банками,1
+mongodb,разработка по,1
+mongodb,с#,1
+mongodb,умение адаптироваться,1
+moya,mvvm,1
+moya,realm,1
+moya,rxswift,1
+moya,snapkit,1
+moya,swift,2
+moya,swiftui,1
+moya,the elm architecture,1
+moya,uikit,1
+moya,unidirectional data flow,1
+moya,viper,1
+moya,ооп,1
+mpv,ооп,2
+mrc,objective-c,1
+mrc,opengl es,1
+mrc,tcp,1
+mrc,uikit,1
+mrc,xcode,1
+ms sql,openapi,1
+ms sql,postgresql,2
+ms sql,spring framework,1
+ms sql,sql,1
+ms sql,wpf,1
+ms sql,английский язык,1
+ms sql,банковское по,1
+ms sql,онлайн касса,1
+ms sql,работа с банками,1
+ms sql,разработка по,1
+ms sql,с#,1
+ms visual studio,oracle,1
+ms visual studio,react native,1
+ms visual studio,sql,1
+ms visual studio,vue.js,1
+ms visual studio,веб-программирование,1
+mui,react,1
+mui,react native,1
+mui,redux,1
+mui,web,1
+mui,верстка,1
+multithread programming,sql,1
+mvc,mvi,1
+mvc,mvp,2
+mvc,mvvm,7
+mvc,mysql,2
+mvc,objective-c,6
+mvc,python,2
+mvc,react,1
+mvc,react native,1
+mvc,rest api,3
+mvc,rest-api,1
+mvc,retrofit,1
+mvc,rxjava,1
+mvc,scrum,2
+mvc,solid,2
+mvc,sql,2
+mvc,swift,11
+mvc,swift alliance,1
+mvc,ui,2
+mvc,uikit,4
+mvc,viper,4
+mvc,vue,1
+mvc,xcode,3
+mvc,xml,1
+mvc,английский язык,1
+mvc,деловая коммуникация,2
+mvc,знание английского языка,2
+mvc,мобильные приложения,3
+mvc,ооп,7
+mvc,приложения,1
+mvc,программирование,1
+mvc,программист,1
+mvc,разработка,1
+mvc,разработка cms,1
+mvc,разработчик,1
+mvi,mvp,3
+mvi,mvvm,9
+mvi,mvvw,1
+mvi,rest,1
+mvi,rest api,1
+mvi,retrofit,1
+mvi,retrofit 2,1
+mvi,room,1
+mvi,room views,1
+mvi,rxjava,1
+mvi,rxjava 2,1
+mvi,scrum,1
+mvi,sqlite,3
+mvi,swift,1
+mvi,swift concurrency,1
+mvi,swiftui,1
+mvi,ui-тесты,1
+mvi,uikit,1
+mvi,unit-test,1
+mvi,unit-тестами,1
+mvi,unit-тестирование,1
+mvi,unit-тесты,1
+mvi,viper,1
+mvi,xcode,1
+mvi,многопоточность,1
+mvi,ооп,2
+mvi,работа в команде,1
+mvi,работа в условиях многозадачности,1
+mvi,рефакторинг кода,1
+mvi,сicerone,3
+mvi,сoroutines,3
+mvi,управление командой,1
+mvi coroutines,mvvm,1
+mvi coroutines,retrofit + okhttp,1
+mvi coroutines,ооп,1
+mvi/mvvm,okhttp3,1
+mvi/mvvm,retrofit2,1
+mvi/mvvm,room,1
+mvi/mvvm,rxjava3,1
+mvi/mvvm,services,1
+mvi/mvvm,websockets,1
+mvi/mvvm,workmanager,1
+mvp,mvvm,17
+mvp,mvvw,1
+mvp,objective-c,1
+mvp,orm,2
+mvp,rest,4
+mvp,rest-api,1
+mvp,retrofit,3
+mvp,room,1
+mvp,rxjava,4
+mvp,rxjava2,1
+mvp,rxswift,1
+mvp,scrum,1
+mvp,soap,1
+mvp,solid,2
+mvp,sql,1
+mvp,sqlite,2
+mvp,storyboards,1
+mvp,swift,6
+mvp,swift concurrency,1
+mvp,swiftui,1
+mvp,ui,1
+mvp,uikit,2
+mvp,unit testing,1
+mvp,unit-тестами,1
+mvp,unit-тесты,1
+mvp,viper,3
+mvp,web socket,1
+mvp,webrtc,1
+mvp,xcode,2
+mvp,xib,1
+mvp,xml,1
+mvp,xсode,1
+mvp,верстка ui кодом и желательно в xib/storyboard,1
+mvp,знание принципов solid,1
+mvp,"написание тестов (quick, nimble)",1
+mvp,настройка ci/cd,1
+mvp,ооп,4
+mvp,ооп и структуры данных,1
+mvp,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+mvp,паттерны проектирования,1
+mvp,понимание принципов di и протоколо-ориентированного программирования,1
+mvp,понимание принципов работы мобильного приложения,1
+mvp,работа в команде,1
+mvp,распространенные шаблоны проектирования,1
+mvp,сложные анимации и ux сюжеты,1
+mvp,управление командой,1
+mvvm,objc,2
+mvvm,objective-c,4
+mvvm,office,1
+mvvm,okhttp,4
+mvvm,orm,2
+mvvm,pr-консультирование,1
+mvvm,provider,1
+mvvm,python,1
+mvvm,realm,2
+mvvm,rest,4
+mvvm,rest api,7
+mvvm,rest-api,1
+mvvm,restapi,1
+mvvm,retrofit,12
+mvvm,retrofit + okhttp,1
+mvvm,retrofit 2,1
+mvvm,room,8
+mvvm,room service,1
+mvvm,rx,3
+mvvm,rxjava,11
+mvvm,rxjava2,4
+mvvm,rxswift,5
+mvvm,scrum,3
+mvvm,server driven ui,1
+mvvm,snapkit,1
+mvvm,snapshot testing,1
+mvvm,soap,1
+mvvm,solid,12
+mvvm,sqlite,4
+mvvm,swift,29
+mvvm,swift concurrency,1
+mvvm,swiftui,7
+mvvm,ui,2
+mvvm,ui-тесты,1
+mvvm,uikit,11
+mvvm,unit testing,8
+mvvm,unit-тестами,1
+mvvm,unit-тестирование,1
+mvvm,userdefaults,1
+mvvm,version control system,1
+mvvm,view,1
+mvvm,viper,8
+mvvm,web socket,1
+mvvm,webrtc,1
+mvvm,websocket,4
+mvvm,xcode,7
+mvvm,xml,4
+mvvm,xсode,1
+mvvm,yandex map kit,1
+mvvm,английский язык,2
+mvvm,верстка ui кодом и желательно в xib/storyboard,1
+mvvm,знание принципов solid,1
+mvvm,коммуникабельность,1
+mvvm,многопоточность,1
+mvvm,мобильные приложения,1
+mvvm,модульное тестирование,1
+mvvm,навыки разрешения спорных ситуаций,1
+mvvm,"написание тестов (quick, nimble)",1
+mvvm,настройка ci/cd,1
+mvvm,обучение сотрудников,1
+mvvm,ооп,17
+mvvm,ооп и структуры данных,1
+mvvm,оптимизация кода,1
+mvvm,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+mvvm,"опытный пользователь пк, знание ms office",1
+mvvm,организационная осведомленность,1
+mvvm,паттерны проектирования,1
+mvvm,понимание принципов di и протоколо-ориентированного программирования,1
+mvvm,понимание принципов работы мобильного приложения,1
+mvvm,работа в команде,1
+mvvm,разработка по,1
+mvvm,распространенные шаблоны проектирования,1
+mvvm,рефакторинг кода,1
+mvvm,сicerone,3
+mvvm,сoroutines,3
+mvvm,сложные анимации и ux сюжеты,1
+mvvm,удаленная работа,1
+mvvm,улаживание конфликтов,1
+mvvm,управление командой,1
+mvvm,эффективное принятие решений,1
+mvvw,scrum,1
+mvvw,unit-тесты,1
+mysql,net core,1
+mysql,node.js,1
+mysql,openapi,1
+mysql,oracle,1
+mysql,postgresql,2
+mysql,python,2
+mysql,rest,2
+mysql,retrofit,1
+mysql,soap,1
+mysql,solid,1
+mysql,spring boot,1
+mysql,spring framework,2
+mysql,sql,4
+mysql,sqlite,1
+mysql,swift,2
+mysql,typescript,1
+mysql,unit тесты,1
+mysql,vue.js,1
+mysql,webpack,1
+mysql,websocket,1
+mysql,windows forms,1
+mysql,xamarin,1
+mysql,xcode,1
+mysql,деловая коммуникация,2
+mysql,знание английского языка,2
+mysql,мобильные приложения,1
+mysql,ооп,2
+mysql,разработка компьютерных игр,1
+mysql,разработка по,2
+mysql,удаленная работа,1
+mysql,управление проектами,1
+net core,openapi,1
+net core,postgresql,1
+net core,solid,1
+net core,windows forms,1
+net core,xamarin,1
+net core,разработка по,1
+next.js,react native,1
+next.js,react.js,1
+next.js,scrum,1
+next.js,ssr,1
+nextjs,node.js,1
+nextjs,react,1
+nextjs,react native,1
+nextjs,redux,1
+nextjs,typescript,1
+nextjs,английский,1
+nginx,postgresql,1
+nginx,service desk,1
+nginx,svn,1
+nginx,tcp/ip,1
+nginx,vue2,1
+nimble,quick,1
+nimble,swift,1
+nimble,swiftui,1
+nimble,uikit,1
+node.js,php,1
+node.js,postgresql,1
+node.js,python,1
+node.js,react,6
+node.js,react native,8
+node.js,react native gesture handler,1
+node.js,react native navigation,1
+node.js,react native reanimated,1
+node.js,redux,2
+node.js,spring boot,1
+node.js,sql,1
+node.js,swift,2
+node.js,typescript,6
+node.js,unit тесты,1
+node.js,vue.js,1
+node.js,webpack,1
+node.js,аккредитованная ит-компания,1
+node.js,английский,1
+node.js,английский язык,1
+node.js,мобильные приложения,1
+node.js,разработка компьютерных игр,1
+node.js,удаленная работа,2
+node.js,фитнес,1
+nodejs,objective-c,1
+nodejs,postgresql,1
+nodejs,react native,2
+nodejs,swift,1
+nosql,php,1
+nosql,postgresql,1
+nosql,rabbitmq,2
+nosql,react,1
+nosql,react native,1
+nosql,react.js,1
+nosql,reactjs,1
+nosql,redux,1
+nosql,rest api,1
+nosql,soap,1
+nosql,solid,2
+nosql,spring,1
+nosql,spring batch,1
+nosql,spring boot,1
+nosql,spring framework,3
+nosql,sql,3
+nosql,sql-субд,1
+nosql,swift,1
+nosql,tcp/ip,1
+nosql,typescript,1
+nosql,xcode,1
+nosql,английский язык,2
+nosql,базы данных,1
+nosql,ооп,2
+objc,swift,2
+objc,viper,2
+objective-c,office,1
+objective-c,opengl es,1
+objective-c,postgresql,1
+objective-c,pr-консультирование,1
+objective-c,react,3
+objective-c,react native,5
+objective-c,react navigation,1
+objective-c,reanimated,1
+objective-c,redux,2
+objective-c,rest-api,1
+objective-c,scrum,2
+objective-c,snapkit,1
+objective-c,solid,1
+objective-c,sql,2
+objective-c,sqlite,1
+objective-c,swift,38
+objective-c,swift alliance,1
+objective-c,swiftui,3
+objective-c,tcp,1
+objective-c,teamcity,1
+objective-c,typescript,2
+objective-c,ui,2
+objective-c,uikit,6
+objective-c,unit testing,1
+objective-c,viper,2
+objective-c,vue,1
+objective-c,webrtc,1
+objective-c,windows 7,1
+objective-c,xcode,11
+objective-c,английский язык,2
+objective-c,высшее образование,1
+objective-c,желание работать и зарабатывать,1
+objective-c,желание работать и развиваться,1
+objective-c,мобильные приложения,3
+objective-c,модульное тестирование,1
+objective-c,навыки разрешения спорных ситуаций,1
+objective-c,ооп,10
+objective-c,оптимизация кода,1
+objective-c,"опытный пользователь пк, знание ms office",1
+objective-c,организационная осведомленность,1
+objective-c,приложения,1
+objective-c,программирование,1
+objective-c,программист,1
+objective-c,разработка,1
+objective-c,разработка cms,1
+objective-c,разработчик,1
+objective-c,соблюдение сроков,1
+objective-c,удаленная работа,1
+objective-c,улаживание конфликтов,1
+objective-c,умение находить общий язык,1
+objective-c,умение читать чужой код,1
+objective-c,эффективное принятие решений,1
+odata,provider,1
+odata,rest api,1
+odata,solid,1
+odata,ооп,1
+office,pr-консультирование,1
+office,swift,1
+office,xcode,1
+office,мобильные приложения,1
+office,модульное тестирование,1
+office,навыки разрешения спорных ситуаций,1
+office,оптимизация кода,1
+office,"опытный пользователь пк, знание ms office",1
+office,организационная осведомленность,1
+office,удаленная работа,1
+office,улаживание конфликтов,1
+office,эффективное принятие решений,1
+okhttp,rest api,3
+okhttp,retrofit,4
+okhttp,room,3
+okhttp,rxjava2,3
+okhttp,unit testing,3
+okhttp,websocket,2
+okhttp,xml,1
+okhttp,ооп,3
+okhttp3,retrofit2,1
+okhttp3,room,1
+okhttp3,rxjava3,1
+okhttp3,services,1
+okhttp3,websockets,1
+okhttp3,workmanager,1
+open source,python,2
+open source,qt,2
+open source,sailfish os,2
+openapi,postgresql,2
+openapi,solid,1
+openapi,windows forms,1
+openapi,wpf,1
+openapi,xamarin,1
+openapi,разработка по,1
+opengl es,tcp,1
+opengl es,uikit,1
+opengl es,xcode,1
+oracle,postgres,2
+oracle,postgresql,3
+oracle,postman,1
+oracle,react native,1
+oracle,rest,1
+oracle,rest api,1
+oracle,room,1
+oracle,soap,2
+oracle,spring boot,2
+oracle,spring framework,3
+oracle,sql,4
+oracle,swagger,1
+oracle,vue.js,1
+oracle,xml,1
+oracle,веб-программирование,1
+oracle,микросервисная архитектура,1
+oracle pl/sql,xamarin,1
+orm,ооп,2
+oss,paas,1
+oss,postgresql,1
+oss,saas,1
+oss,spring framework,1
+paas,postgresql,2
+paas,saas,2
+paas,spring,1
+paas,spring framework,1
+pci,uefi,1
+pci,uefi bios,1
+pci,программист,1
+performance,swift,1
+performance,xcode,1
+php,python,1
+php,react native,1
+php,react-native,1
+php,rest,1
+php,scicharts,1
+php,spring,1
+php,swift,1
+php,websockets,1
+php,xib,1
+php,английский язык,1
+php,обучение и развитие,1
+pinlayout,swift,1
+pinlayout,ооп,1
+pinlayout,торговая площадка,1
+postgres,redis,1
+postgres,rest,1
+postgres,solid,1
+postgres,spring boot,3
+postgres,spring framework,1
+postgres,sql,1
+postgres,unit testing,1
+postgres,английский язык,1
+postgres,микросервисы,1
+postgresql,postman,1
+postgresql,python,1
+postgresql,rabbitmq,3
+postgresql,react,4
+postgresql,react native,4
+postgresql,redis,1
+postgresql,rest,3
+postgresql,rest api,3
+postgresql,saas,2
+postgresql,scala,1
+postgresql,scrum,2
+postgresql,service desk,1
+postgresql,soap,3
+postgresql,solid,2
+postgresql,spring,2
+postgresql,spring batch,1
+postgresql,spring boot,11
+postgresql,spring data,1
+postgresql,spring framework,24
+postgresql,sql,16
+postgresql,sqlite,2
+postgresql,svn,1
+postgresql,swagger,3
+postgresql,swift,1
+postgresql,tcp/ip,2
+postgresql,typescript,1
+postgresql,unit testing,1
+postgresql,vue2,1
+postgresql,windows forms,1
+postgresql,wpf,1
+postgresql,xamarin,1
+postgresql,активные продажи,2
+postgresql,английский язык,3
+postgresql,базовые алгоритмы,1
+postgresql,бизнес-анализ,2
+postgresql,информационные технологии,2
+postgresql,микросервисная архитектура,1
+postgresql,обновление конфигурации 1с,2
+postgresql,обучение и развитие,2
+postgresql,ооп,1
+postgresql,разработка по,3
+postgresql,разработка технических заданий,2
+postgresql,с++,1
+postgresql,структуры данных,1
+postman,rest api,2
+postman,scrum,1
+postman,soap,1
+postman,spring framework,1
+postman,sql,1
+postman,микросервисная архитектура,1
+postman,ооп,1
+postman,работа в команде,1
+pr-консультирование,swift,1
+pr-консультирование,xcode,1
+pr-консультирование,мобильные приложения,1
+pr-консультирование,модульное тестирование,1
+pr-консультирование,навыки разрешения спорных ситуаций,1
+pr-консультирование,оптимизация кода,1
+pr-консультирование,"опытный пользователь пк, знание ms office",1
+pr-консультирование,организационная осведомленность,1
+pr-консультирование,удаленная работа,1
+pr-консультирование,улаживание конфликтов,1
+pr-консультирование,эффективное принятие решений,1
+promisekit,swift,1
+provider,rest api,1
+provider,restapi,1
+provider,solid,2
+provider,websocket,1
+provider,yandex map kit,1
+provider,ооп,2
+python,qt,2
+python,react native,3
+python,redux,2
+python,rest,3
+python,rest api,2
+python,sailfish os,2
+python,scala,1
+python,shell scripting,1
+python,solid,1
+python,sql,4
+python,swift alliance,2
+python,uefi,1
+python,websocket,2
+python,английский язык,1
+python,деловая коммуникация,2
+python,знание английского языка,2
+python,ооп,2
+python,программный код,1
+qml,qt,2
+qt,sailfish os,2
+quick,swift,1
+quick,swiftui,1
+quick,uikit,1
+rabbitmq,react,1
+rabbitmq,redis,2
+rabbitmq,rest api,1
+rabbitmq,soap,1
+rabbitmq,solid,1
+rabbitmq,spring batch,1
+rabbitmq,spring boot,1
+rabbitmq,spring framework,4
+rabbitmq,sql,1
+rabbitmq,tcp/ip,1
+rabbitmq,typescript,1
+rabbitmq,английский язык,1
+rabbitmq,ооп,1
+react,react native,27
+react,react native gesture handler,1
+react,react native navigation,1
+react,react native reanimated,1
+react,reactjs,1
+react,realm,1
+react,redis,1
+react,redux,6
+react,rest,1
+react,rest api,3
+react,scrum,1
+react,scss,1
+react,solid,1
+react,spring,1
+react,spring boot,2
+react,sql,4
+react,swift,4
+react,typescript,17
+react,ui,1
+react,unity,1
+react,vue,1
+react,web,1
+react,web3,1
+react,webrtc,2
+react,websockets,1
+react,webview,1
+react,wedding photography,1
+react,xcode,1
+react,аккредитованная ит-компания,1
+react,английский,1
+react,английский язык,3
+react,быстрое обучение,1
+react,верстка,1
+react,мобильные приложения,3
+react,ооп,1
+react,приложения,1
+react,программирование,1
+react,программист,1
+react,разработка,1
+react,разработчик,1
+react,удаленная работа,1
+react,фитнес,1
+react native,react native gesture handler,1
+react native,react native navigation,1
+react native,react native reanimated,1
+react native,react navigation,2
+react native,react.js,2
+react native,react/redux,1
+react native,reactjs,2
+react native,realitykit,1
+react native,realm,2
+react native,reanimated,1
+react native,redux,12
+react native,rest,3
+react native,rest api,7
+react native,restful api,2
+react native,rxjs,1
+react native,scenekit,1
+react native,scrum,3
+react native,scss,1
+react native,solid,1
+react native,spm,1
+react native,sql,2
+react native,ssr,1
+react native,swift,9
+react native,swift alliance,3
+react native,swift package manage,1
+react native,swiftui,1
+react native,typescript,31
+react native,uikit,1
+react native,urlsession,1
+react native,vue,1
+react native,vue.js,1
+react native,web,1
+react native,web3,1
+react native,webrtc,2
+react native,websocket,2
+react native,websockets,1
+react native,xamarin,1
+react native,xcode,2
+react native,zustand,1
+react native,аккредитованная ит-компания,1
+react native,английский,1
+react native,английский язык,4
+react native,базы данных,1
+react native,веб-программирование,1
+react native,верстка,1
+react native,криптовалюта,1
+react native,мобильная разработка,1
+react native,мобильные приложения,3
+react native,ооп,2
+react native,приложения,1
+react native,программирование,1
+react native,программист,1
+react native,разработка,1
+react native,разработка мобильных приложений,1
+react native,разработка мобильных приложений ios/android,1
+react native,разработка по,1
+react native,разработчик,1
+react native,удаленная работа,2
+react native,управление командой,1
+react native,фитнес,1
+react native gesture handler,react native navigation,1
+react native gesture handler,react native reanimated,1
+react native gesture handler,аккредитованная ит-компания,1
+react native gesture handler,удаленная работа,1
+react native gesture handler,фитнес,1
+react native navigation,react native reanimated,1
+react native navigation,аккредитованная ит-компания,1
+react native navigation,удаленная работа,1
+react native navigation,фитнес,1
+react native reanimated,аккредитованная ит-компания,1
+react native reanimated,удаленная работа,1
+react native reanimated,фитнес,1
+react navigation,reanimated,1
+react navigation,redux,1
+react navigation,rxjs,1
+react navigation,swift alliance,1
+react navigation,typescript,2
+react-native,react-navigation,1
+react-native,redux,1
+react-native,rest,1
+react-native,управление командой,1
+react-navigation,redux,1
+react-navigation,управление командой,1
+react.js,reactjs,1
+react.js,redux,1
+react.js,scrum,1
+react.js,ssr,1
+react.js,swift,1
+react.js,typescript,1
+react.js,xcode,1
+react.js,английский язык,1
+react/redux,мобильная разработка,1
+react/redux,мобильные приложения,1
+reactjs,redux,2
+reactjs,swift,1
+reactjs,typescript,2
+reactjs,xcode,1
+reactjs,английский язык,1
+reactjs,мобильные приложения,1
+realitykit,realm,1
+realitykit,scenekit,1
+realitykit,spm,1
+realitykit,swift,2
+realitykit,swift package manage,1
+realitykit,swiftui,1
+realitykit,uikit,1
+realitykit,urlsession,1
+realitykit,vision pro,1
+realitykit,vr,1
+realitykit,xamarin,1
+realitykit,xr,1
+realm,rest,3
+realm,rest api,2
+realm,rxjava,1
+realm,rxswift,1
+realm,scenekit,1
+realm,solid,2
+realm,spm,2
+realm,storekit,2
+realm,swift,4
+realm,swift package manage,1
+realm,swiftui,3
+realm,typescript,1
+realm,uikit,6
+realm,urlsession,2
+realm,viper,1
+realm,websocket,1
+realm,xamarin,1
+realm,xcode,3
+realm,ооп,3
+realm,рефакторинг кода,1
+reanimated,redux,1
+reanimated,swift alliance,1
+reanimated,typescript,1
+redis,rest,1
+redis,solid,1
+redis,spring boot,1
+redis,spring framework,2
+redis,sql,1
+redis,typescript,1
+redis,unit testing,1
+redis,английский язык,3
+redis,микросервисы,1
+redux,rest,3
+redux,rest api,3
+redux,scss,1
+redux,swift,3
+redux,swift alliance,3
+redux,typescript,9
+redux,web,1
+redux,web3,1
+redux,webrtc,1
+redux,websocket,2
+redux,xcode,1
+redux,zustand,1
+redux,английский,1
+redux,английский язык,1
+redux,верстка,1
+redux,мобильные приложения,1
+redux,управление командой,1
+rest,rest api,7
+rest,retrofit 2,1
+rest,riverpod,1
+rest,room,1
+rest,room service,1
+rest,rps,1
+rest,rxjava,1
+rest,scrum,1
+rest,soap,7
+rest,solid,8
+rest,solid edge,2
+rest,spm,1
+rest,spring boot,1
+rest,spring framework,2
+rest,sql,7
+rest,sqlite,3
+rest,storekit,2
+rest,swift,2
+rest,swift alliance,2
+rest,swiftui,2
+rest,tarantool,1
+rest,tdd,1
+rest,typescript,1
+rest,ui,1
+rest,uikit,1
+rest,unit testing,3
+rest,urlsession,1
+rest,viper,1
+rest,websocket,3
+rest,xcode,3
+rest,xml,2
+rest,youtrack,1
+rest,активные продажи,2
+rest,аналитическое мышление,3
+rest,английский язык,5
+rest,база данных: oracle,3
+rest,базы данных,3
+rest,бизнес-анализ,2
+rest,информационные технологии,2
+rest,микросервисы,1
+rest,мобильная разработка,1
+rest,обновление конфигурации 1с,2
+rest,обучение и развитие,2
+rest,ооп,7
+rest,паттерны проектирования,1
+rest,приложения,1
+rest,работа в команде,2
+rest,разработка,1
+rest,разработка нового продукта,3
+rest,разработка по,6
+rest,разработка технических заданий,2
+rest,рефакторинг кода,2
+rest,умение адаптироваться,1
+rest,управление проектами,1
+rest api,retrofit,3
+rest api,room,2
+rest api,rxcocoa,1
+rest api,rxjava2,3
+rest api,rxswift,1
+rest api,scrum,4
+rest api,scss,1
+rest api,soap,3
+rest api,solid,10
+rest api,spring batch,1
+rest api,spring boot,1
+rest api,spring framework,3
+rest api,sql,2
+rest api,sqlite,2
+rest api,swagger,2
+rest api,swift,7
+rest api,swift alliance,3
+rest api,tarantool,1
+rest api,tcp/ip,1
+rest api,typescript,3
+rest api,ui,1
+rest api,uikit,4
+rest api,unit testing,5
+rest api,ux / ui,2
+rest api,viper,2
+rest api,web3,1
+rest api,websocket,6
+rest api,xml,1
+rest api,английский язык,5
+rest api,битрикс 24,2
+rest api,криптовалюта,1
+rest api,микросервисная архитектура,1
+rest api,мобильные приложения,1
+rest api,ооп,11
+rest api,оптимизация кода,2
+rest api,работа в команде,2
+rest api,разработка мобильных приложений,1
+rest api,разработка по,1
+rest api,рефакторинг кода,2
+rest-api,swift,1
+rest-api,ui,1
+rest-api,ооп,1
+restapi,solid,1
+restapi,swift,1
+restapi,swiftui,1
+restapi,uikit,1
+restapi,websocket,1
+restapi,yandex map kit,1
+restapi,ооп,1
+restful,web,1
+restful api,typescript,1
+retrofit,room,7
+retrofit,rxjava,7
+retrofit,rxjava 2,3
+retrofit,rxjava2,3
+retrofit,scrum,1
+retrofit,solid,6
+retrofit,sql,1
+retrofit,sqlite,4
+retrofit,swift,1
+retrofit,unit testing,5
+retrofit,websocket,2
+retrofit,xml,1
+retrofit,ооп,5
+retrofit + okhttp,ооп,1
+retrofit 2,room,1
+retrofit 2,ui-тесты,1
+retrofit 2,unit-тестирование,1
+retrofit 2,многопоточность,1
+retrofit2,room,1
+retrofit2,rxjava3,1
+retrofit2,services,1
+retrofit2,websockets,1
+retrofit2,workmanager,1
+riverpod,solid,1
+riverpod,tdd,1
+riverpod,ui,1
+riverpod,мобильная разработка,1
+riverpod,приложения,1
+riverpod,рефакторинг кода,1
+room,rxjava,1
+room,rxjava 2,3
+room,rxjava2,2
+room,rxjava3,1
+room,scrum,1
+room,services,1
+room,sql,1
+room,unit testing,2
+room,websocket,2
+room,websockets,1
+room,workmanager,1
+room,xml,1
+room,youtrack,1
+room,английский язык,1
+room,ооп,3
+room,сicerone,1
+room,сoroutines,2
+room service,soap,1
+room service,unit testing,1
+room service,xml,1
+room views,rxjava 2,1
+room views,unit-test,1
+rps,youtrack,1
+rx,rxjava,1
+rx,swift,3
+rx,uikit,1
+rxcocoa,rxswift,1
+rxcocoa,swift,1
+rxcocoa,uikit,1
+rxjava,server driven ui,1
+rxjava,snapshot testing,1
+rxjava,solid,5
+rxjava,sqlite,2
+rxjava,ui,1
+rxjava,uikit,1
+rxjava,unit testing,1
+rxjava,ооп,4
+rxjava,разработка логистики,1
+rxjava,разработка по,1
+rxjava 2,unit-test,1
+rxjava2,solid,1
+rxjava2,unit testing,4
+rxjava2,websocket,2
+rxjava2,ооп,3
+rxjava3,services,1
+rxjava3,websockets,1
+rxjava3,workmanager,1
+rxjs,typescript,1
+rxswift,starscream,1
+rxswift,swift,9
+rxswift,swiftui,3
+rxswift,uikit,4
+rxswift,viper,2
+rxswift,верстка ui кодом и желательно в xib/storyboard,1
+rxswift,знание принципов solid,1
+rxswift,"написание тестов (quick, nimble)",1
+rxswift,настройка ci/cd,1
+rxswift,ооп,2
+rxswift,ооп и структуры данных,1
+rxswift,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+rxswift,понимание принципов di и протоколо-ориентированного программирования,1
+rxswift,понимание принципов работы мобильного приложения,1
+rxswift,распространенные шаблоны проектирования,1
+rxswift,сложные анимации и ux сюжеты,1
+saas,spring,1
+saas,spring framework,1
+saas,vue.js,1
+saas,работать в команде,1
+scala,spring boot,1
+scala,sql,1
+scenekit,spm,1
+scenekit,swift,1
+scenekit,swift package manage,1
+scenekit,swiftui,1
+scenekit,uikit,1
+scenekit,urlsession,1
+scenekit,xamarin,1
+scicharts,swift,1
+scicharts,websockets,1
+scicharts,xib,1
+scicharts,английский язык,1
+scicharts,обучение и развитие,1
+scrum,solid,2
+scrum,spring framework,2
+scrum,ssr,1
+scrum,swagger,4
+scrum,swift,5
+scrum,team management,1
+scrum,typescript,1
+scrum,unit testing,1
+scrum,unit-тесты,1
+scrum,базы данных,1
+scrum,битрикс 24,2
+scrum,ооп,6
+scrum,оптимизация кода,1
+scrum,работа в команде,1
+scrum,тайм-менеджмент,1
+scrum,управление проектами,1
+scss,typescript,1
+scss,web3,1
+sensortower,аналитическое мышление,1
+sensortower,организаторские навыки,1
+server driven ui,snapshot testing,1
+server driven ui,ui,1
+server driven ui,unit testing,1
+service desk,svn,1
+service desk,tcp/ip,1
+service desk,vue2,1
+services,websockets,1
+services,workmanager,1
+shell scripting,uefi,1
+snapkit,sql,1
+snapkit,teamcity,1
+snapshot testing,ui,1
+snapshot testing,unit testing,1
+soap,solid,2
+soap,spring batch,1
+soap,spring boot,1
+soap,spring framework,3
+soap,sql,2
+soap,swift,1
+soap,tarantool,1
+soap,tcp/ip,1
+soap,unit testing,1
+soap,viper,1
+soap,xml,1
+soap,английский язык,1
+soap,микросервисная архитектура,1
+soap,ооп,2
+soap,умение адаптироваться,1
+solid,spring batch,1
+solid,spring boot,3
+solid,spring framework,3
+solid,sql,2
+solid,sql-субд,1
+solid,storekit,2
+solid,swift,9
+solid,swiftui,2
+solid,tarantool,1
+solid,tcp/ip,1
+solid,tdd,1
+solid,typescript,1
+solid,ui,1
+solid,ui/ux,1
+solid,uikit,2
+solid,unit testing,1
+solid,unity,1
+solid,ux / ui,2
+solid,viper,1
+solid,websocket,3
+solid,windows forms,1
+solid,xamarin,1
+solid,xcode,3
+solid,yandex map kit,1
+solid,английский язык,1
+solid,микросервисы,1
+solid,мобильная разработка,1
+solid,ооп,10
+solid,приложения,1
+solid,разработка по,1
+solid,рефакторинг кода,1
+solid edge,ооп,2
+solid edge,работа в команде,2
+spm,swift,1
+spm,swift package manage,1
+spm,swiftui,1
+spm,uikit,2
+spm,urlsession,2
+spm,websocket,1
+spm,xamarin,1
+spm,xcode,1
+spm,ооп,1
+spring,spring boot,1
+spring,spring framework,1
+spring,sql,2
+spring,базы данных,1
+spring batch,spring boot,1
+spring batch,spring framework,1
+spring batch,sql,1
+spring batch,tcp/ip,1
+spring batch,ооп,1
+spring boot,spring framework,8
+spring boot,sql,7
+spring boot,tcp/ip,1
+spring boot,unit testing,1
+spring boot,websocket,1
+spring boot,английский язык,1
+spring boot,микросервисы,2
+spring boot,ооп,1
+spring data,spring framework,1
+spring data,sql,1
+spring framework,sql,12
+spring framework,swagger,3
+spring framework,swift,1
+spring framework,tcp/ip,1
+spring framework,unit testing,2
+spring framework,websocket,1
+spring framework,xml,1
+spring framework,английский язык,3
+spring framework,базы данных,1
+spring framework,микросервисная архитектура,1
+spring framework,микросервисы,1
+spring framework,ооп,2
+sql,swift,5
+sql,tcp/ip,1
+sql,teamcity,1
+sql,typescript,1
+sql,unit testing,1
+sql,vue.js,1
+sql,xcode,1
+sql,xml,3
+sql,активные продажи,2
+sql,аналитическое мышление,3
+sql,английский язык,7
+sql,база данных: oracle,3
+sql,базовые алгоритмы,1
+sql,базы данных,4
+sql,бизнес-анализ,2
+sql,веб-программирование,1
+sql,деловая коммуникация,2
+sql,знание английского языка,2
+sql,информационные технологии,2
+sql,микросервисная архитектура,1
+sql,микросервисы,1
+sql,обновление конфигурации 1с,2
+sql,обучение и развитие,2
+sql,ооп,3
+sql,опп,1
+sql,разработка нового продукта,3
+sql,разработка по,5
+sql,разработка технических заданий,2
+sql,с++,1
+sql,структуры данных,1
+sql,управление проектами,1
+sql-субд,ооп,1
+sqlite,swift,1
+sqlite,ui,1
+sqlite,ооп,3
+sqlite,разработка по,1
+sqlite,рефакторинг кода,1
+starscream,swift,1
+starscream,uikit,1
+stl,tcp/ip,2
+stl,многопоточность,2
+storekit,swiftui,2
+storekit,xcode,2
+storyboard/xib,swift,2
+storyboard/xib,xcode,2
+storyboards,swift,1
+storyboards,uikit,1
+storyboards,xcode,1
+storyboards,xib,1
+svn,tcp/ip,1
+svn,vue2,1
+swagger,битрикс 24,2
+swift,swift concurrency,1
+swift,swift package manage,1
+swift,swiftpm,1
+swift,swiftui,20
+swift,the elm architecture,1
+swift,tvos,1
+swift,typescript,4
+swift,ui,3
+swift,ui kit,1
+swift,uikit,41
+swift,unidirectional data flow,1
+swift,unit testing,6
+swift,unit-тестами,1
+swift,unity,1
+swift,urlsession,1
+swift,userdefaults,1
+swift,ux / ui,2
+swift,version control system,1
+swift,view,1
+swift,viper,13
+swift,vision pro,1
+swift,vr,1
+swift,vue,1
+swift,web socket,1
+swift,webrtc,2
+swift,websocket,2
+swift,websockets,2
+swift,webview,1
+swift,windows 7,1
+swift,xamarin,1
+swift,xcode,30
+swift,xib,2
+swift,xr,1
+swift,xсode,1
+swift,адаптивность,1
+swift,английский язык,9
+swift,высшее образование,1
+swift,грамотность,1
+swift,желание работать и зарабатывать,1
+swift,желание работать и развиваться,1
+swift,кроссплатформенная разработка,2
+swift,мобильная разработка,1
+swift,мобильные приложения,5
+swift,модульное тестирование,1
+swift,навыки разрешения спорных ситуаций,1
+swift,немецкий язык,1
+swift,обучение и развитие,1
+swift,обучение сотрудников,1
+swift,ооп,24
+swift,опп,1
+swift,оптимизация кода,1
+swift,"опытный пользователь пк, знание ms office",1
+swift,организационная осведомленность,1
+swift,приложения,1
+swift,программирование,1
+swift,программист,1
+swift,работа в команде,2
+swift,работа с командой,1
+swift,разработка,1
+swift,разработка cms,1
+swift,разработка по,1
+swift,разработчик,1
+swift,рефакторинг кода,1
+swift,соблюдение сроков,1
+swift,торговая площадка,1
+swift,удаленная работа,1
+swift,улаживание конфликтов,1
+swift,умение находить общий язык,1
+swift,умение принимать решения,1
+swift,умение работать в команде,1
+swift,умение читать чужой код,1
+swift,управление командой,1
+swift,управление проектами,1
+swift,эффективное принятие решений,1
+swift alliance,typescript,1
+swift alliance,websocket,2
+swift alliance,xcode,1
+swift alliance,английский язык,1
+swift concurrency,swiftui,1
+swift concurrency,uikit,1
+swift concurrency,unit-тестами,1
+swift concurrency,viper,1
+swift concurrency,xcode,1
+swift concurrency,работа в команде,1
+swift concurrency,управление командой,1
+swift package manage,swiftui,1
+swift package manage,uikit,1
+swift package manage,urlsession,1
+swift package manage,xamarin,1
+swiftpm,uikit,1
+swiftui,the elm architecture,1
+swiftui,uikit,11
+swiftui,unidirectional data flow,1
+swiftui,unit testing,1
+swiftui,unit-тестами,1
+swiftui,urlsession,1
+swiftui,userdefaults,1
+swiftui,view,1
+swiftui,viper,1
+swiftui,xamarin,1
+swiftui,xcode,6
+swiftui,ооп,2
+swiftui,работа в команде,1
+swiftui,управление командой,1
+tcp,uikit,1
+tcp,xcode,1
+tcp/ip,vue2,1
+tcp/ip,многопоточность,2
+tcp/ip,ооп,1
+tdd,ui,1
+tdd,мобильная разработка,1
+tdd,приложения,1
+tdd,рефакторинг кода,1
+team management,оптимизация кода,1
+team management,тайм-менеджмент,1
+the elm architecture,unidirectional data flow,1
+the elm architecture,ооп,1
+tvos,uikit,1
+tvos,работа с командой,1
+typescript,unit тесты,1
+typescript,vue.js,1
+typescript,web sql,1
+typescript,web3,1
+typescript,webpack,1
+typescript,webrtc,1
+typescript,xcode,1
+typescript,zustand,1
+typescript,английский,1
+typescript,английский язык,2
+typescript,мобильные приложения,2
+typescript,разработка компьютерных игр,1
+typescript,удаленная работа,1
+uefi,uefi bios,1
+uefi,x86,1
+uefi,x86_x64,1
+uefi,программист,1
+uefi bios,программист,1
+ui,unit testing,1
+ui,unity,1
+ui,ux,1
+ui,webview,1
+ui,wedding photography,1
+ui,xml,1
+ui,английский язык,1
+ui,быстрое обучение,1
+ui,мобильная разработка,1
+ui,мобильные приложения,1
+ui,ооп,2
+ui,приложения,1
+ui,рефакторинг кода,1
+ui kit,английский язык,1
+ui-тесты,unit-тестирование,1
+ui-тесты,многопоточность,1
+uikit,unit-тестами,1
+uikit,urlsession,2
+uikit,userdefaults,1
+uikit,viper,6
+uikit,websocket,1
+uikit,xamarin,1
+uikit,xcode,9
+uikit,xib,1
+uikit,адаптивность,1
+uikit,английский язык,2
+uikit,грамотность,1
+uikit,немецкий язык,1
+uikit,ооп,3
+uikit,работа в команде,1
+uikit,работа с командой,1
+uikit,рефакторинг кода,1
+uikit,управление командой,1
+unidirectional data flow,ооп,1
+unit testing,viper,1
+unit testing,websocket,2
+unit testing,xcode,1
+unit testing,xml,1
+unit testing,английский язык,1
+unit testing,микросервисы,1
+unit testing,ооп,5
+unit тесты,vue.js,1
+unit тесты,webpack,1
+unit тесты,мобильные приложения,1
+unit тесты,разработка компьютерных игр,1
+unit тесты,удаленная работа,1
+unit-тестами,viper,1
+unit-тестами,xcode,1
+unit-тестами,работа в команде,1
+unit-тестами,управление командой,1
+unit-тестирование,многопоточность,1
+unity,webview,1
+unity,wedding photography,1
+unity,быстрое обучение,1
+unity,мобильные приложения,1
+unity,ооп,1
+unity,тестирование android,1
+urlsession,websocket,1
+urlsession,xamarin,1
+urlsession,xcode,1
+urlsession,ооп,1
+userdefaults,xcode,1
+ux / ui,websocket,2
+view,xcode,1
+viper,xcode,2
+viper,английский язык,1
+viper,верстка ui кодом и желательно в xib/storyboard,1
+viper,высшее образование,1
+viper,желание работать и зарабатывать,1
+viper,желание работать и развиваться,1
+viper,знание принципов solid,1
+viper,мобильные приложения,1
+viper,"написание тестов (quick, nimble)",1
+viper,настройка ci/cd,1
+viper,ооп,1
+viper,ооп и структуры данных,1
+viper,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+viper,понимание принципов di и протоколо-ориентированного программирования,1
+viper,понимание принципов работы мобильного приложения,1
+viper,работа в команде,1
+viper,распространенные шаблоны проектирования,1
+viper,сложные анимации и ux сюжеты,1
+viper,соблюдение сроков,1
+viper,умение находить общий язык,1
+viper,управление командой,1
+vision pro,vr,1
+vision pro,xr,1
+visualstudio,мобильные приложения,1
+visualstudio,работа в условиях многозадачности,1
+vr,xr,1
+vue,xcode,1
+vue,мобильные приложения,1
+vue,ооп,1
+vue,приложения,1
+vue,программирование,1
+vue,программист,1
+vue,разработка,1
+vue,разработчик,1
+vue.js,webpack,1
+vue.js,веб-программирование,1
+vue.js,мобильные приложения,1
+vue.js,работать в команде,1
+vue.js,разработка компьютерных игр,1
+vue.js,удаленная работа,1
+web,верстка,1
+web socket,webrtc,1
+webpack,мобильные приложения,1
+webpack,разработка компьютерных игр,1
+webpack,удаленная работа,1
+webrtc,websockets,1
+websocket,xcode,1
+websocket,yandex map kit,1
+websocket,ооп,4
+websockets,workmanager,1
+websockets,xcode,1
+websockets,xib,1
+websockets,английский язык,1
+websockets,обучение и развитие,1
+webview,wedding photography,1
+webview,быстрое обучение,1
+webview,мобильные приложения,1
+wedding photography,быстрое обучение,1
+wedding photography,мобильные приложения,1
+windows forms,xamarin,1
+windows forms,разработка по,1
+wpf,xamarin,1
+wpf,работа в графических редакторах,1
+xamarin,работа в графических редакторах,1
+xamarin,разработка по,1
+xcode,xib,1
+xcode,английский язык,4
+xcode,высшее образование,1
+xcode,желание работать и зарабатывать,1
+xcode,желание работать и развиваться,1
+xcode,мобильные приложения,3
+xcode,модульное тестирование,1
+xcode,навыки разрешения спорных ситуаций,1
+xcode,немецкий язык,1
+xcode,ооп,8
+xcode,оптимизация кода,1
+xcode,"опытный пользователь пк, знание ms office",1
+xcode,организационная осведомленность,1
+xcode,приложения,1
+xcode,программирование,1
+xcode,программист,1
+xcode,работа в команде,1
+xcode,разработка,1
+xcode,разработка cms,1
+xcode,разработчик,1
+xcode,соблюдение сроков,1
+xcode,удаленная работа,1
+xcode,улаживание конфликтов,1
+xcode,умение находить общий язык,1
+xcode,умение принимать решения,1
+xcode,управление командой,1
+xcode,управление проектами,1
+xcode,эффективное принятие решений,1
+xib,английский язык,1
+xib,обучение и развитие,1
+xml,английский язык,3
+xml,ооп,2
+xml,разработка по,2
+xсode,ооп,1
+yandex map kit,ооп,1
+yandex сервис,разработка по,1
+youtrack,сoroutines,1
+адаптивность,грамотность,1
+аккредитованная ит-компания,удаленная работа,1
+аккредитованная ит-компания,фитнес,1
+активные продажи,бизнес-анализ,2
+активные продажи,информационные технологии,2
+активные продажи,обновление конфигурации 1с,2
+активные продажи,обучение и развитие,2
+активные продажи,разработка по,2
+активные продажи,разработка технических заданий,2
+аналитическое мышление,английский язык,3
+аналитическое мышление,база данных: oracle,3
+аналитическое мышление,базы данных,3
+аналитическое мышление,организаторские навыки,1
+аналитическое мышление,разработка нового продукта,3
+аналитическое мышление,разработка по,3
+английский язык,база данных: oracle,3
+английский язык,базы данных,3
+английский язык,микросервисы,1
+английский язык,немецкий язык,3
+английский язык,обучение и развитие,1
+английский язык,ооп,5
+английский язык,разработка нового продукта,3
+английский язык,разработка по,5
+английский язык,умение адаптироваться,1
+английский язык,умение читать чужой код,1
+база данных: oracle,базы данных,3
+база данных: oracle,разработка нового продукта,3
+база данных: oracle,разработка по,3
+базовые алгоритмы,с++,1
+базовые алгоритмы,структуры данных,1
+базы данных,ооп,1
+базы данных,разработка нового продукта,3
+базы данных,разработка по,3
+банковское по,онлайн касса,1
+банковское по,работа с банками,1
+банковское по,разработка по,1
+банковское по,с#,1
+бизнес-анализ,информационные технологии,2
+бизнес-анализ,обновление конфигурации 1с,2
+бизнес-анализ,обучение и развитие,2
+бизнес-анализ,разработка по,2
+бизнес-анализ,разработка технических заданий,2
+быстрое обучение,мобильные приложения,1
+вариативность в поиске решений задач,ответственность,1
+вариативность в поиске решений задач,пунктуальность,1
+вариативность в поиске решений задач,системное мышление,1
+вариативность в поиске решений задач,умение и желание быстро обучаться,1
+вариативность в поиске решений задач,широкий кругозор,1
+верстка ui кодом и желательно в xib/storyboard,знание принципов solid,1
+верстка ui кодом и желательно в xib/storyboard,"написание тестов (quick, nimble)",1
+верстка ui кодом и желательно в xib/storyboard,настройка ci/cd,1
+верстка ui кодом и желательно в xib/storyboard,ооп и структуры данных,1
+верстка ui кодом и желательно в xib/storyboard,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+верстка ui кодом и желательно в xib/storyboard,понимание принципов di и протоколо-ориентированного программирования,1
+верстка ui кодом и желательно в xib/storyboard,понимание принципов работы мобильного приложения,1
+верстка ui кодом и желательно в xib/storyboard,распространенные шаблоны проектирования,1
+верстка ui кодом и желательно в xib/storyboard,сложные анимации и ux сюжеты,1
+верстка на xml,сustomview,1
+высшее образование,желание работать и зарабатывать,1
+высшее образование,желание работать и развиваться,1
+высшее образование,соблюдение сроков,1
+высшее образование,умение находить общий язык,1
+деловая коммуникация,знание английского языка,2
+деловая коммуникация,ооп,2
+дизайн интерфейсов,разрабатывать приложения,1
+дизайн интерфейсов,средний middle,1
+желание обучаться,мобильные приложения,3
+желание обучаться,удаленная работа,3
+желание работать и зарабатывать,желание работать и развиваться,1
+желание работать и зарабатывать,соблюдение сроков,1
+желание работать и зарабатывать,умение находить общий язык,1
+желание работать и развиваться,соблюдение сроков,1
+желание работать и развиваться,умение находить общий язык,1
+знание английского языка,ооп,2
+знание принципов solid,"написание тестов (quick, nimble)",1
+знание принципов solid,настройка ci/cd,1
+знание принципов solid,ооп и структуры данных,1
+знание принципов solid,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+знание принципов solid,понимание принципов di и протоколо-ориентированного программирования,1
+знание принципов solid,понимание принципов работы мобильного приложения,1
+знание принципов solid,распространенные шаблоны проектирования,1
+знание принципов solid,сложные анимации и ux сюжеты,1
+информационные технологии,обновление конфигурации 1с,2
+информационные технологии,обучение и развитие,2
+информационные технологии,разработка по,2
+информационные технологии,разработка технических заданий,2
+корпоративная этика,ооп,1
+логистика,разработка логистики,1
+мобильная разработка,мобильные приложения,2
+мобильная разработка,приложения,1
+мобильная разработка,рефакторинг кода,1
+мобильные приложения,модульное тестирование,1
+мобильные приложения,навыки разрешения спорных ситуаций,1
+мобильные приложения,ооп,1
+мобильные приложения,оптимизация кода,2
+мобильные приложения,"опытный пользователь пк, знание ms office",1
+мобильные приложения,организационная осведомленность,1
+мобильные приложения,приложения,1
+мобильные приложения,программирование,1
+мобильные приложения,программист,1
+мобильные приложения,работа в условиях многозадачности,1
+мобильные приложения,разработка,1
+мобильные приложения,разработка cms,1
+мобильные приложения,разработка компьютерных игр,1
+мобильные приложения,разработчик,1
+мобильные приложения,удаленная работа,5
+мобильные приложения,улаживание конфликтов,1
+мобильные приложения,эффективное принятие решений,1
+модульное тестирование,навыки разрешения спорных ситуаций,1
+модульное тестирование,оптимизация кода,1
+модульное тестирование,"опытный пользователь пк, знание ms office",1
+модульное тестирование,организационная осведомленность,1
+модульное тестирование,удаленная работа,1
+модульное тестирование,улаживание конфликтов,1
+модульное тестирование,эффективное принятие решений,1
+навыки разрешения спорных ситуаций,оптимизация кода,1
+навыки разрешения спорных ситуаций,"опытный пользователь пк, знание ms office",1
+навыки разрешения спорных ситуаций,организационная осведомленность,1
+навыки разрешения спорных ситуаций,удаленная работа,1
+навыки разрешения спорных ситуаций,улаживание конфликтов,1
+навыки разрешения спорных ситуаций,эффективное принятие решений,1
+"написание тестов (quick, nimble)",настройка ci/cd,1
+"написание тестов (quick, nimble)",ооп и структуры данных,1
+"написание тестов (quick, nimble)",опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+"написание тестов (quick, nimble)",понимание принципов di и протоколо-ориентированного программирования,1
+"написание тестов (quick, nimble)",понимание принципов работы мобильного приложения,1
+"написание тестов (quick, nimble)",распространенные шаблоны проектирования,1
+"написание тестов (quick, nimble)",сложные анимации и ux сюжеты,1
+настройка ci/cd,ооп и структуры данных,1
+настройка ci/cd,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+настройка ci/cd,понимание принципов di и протоколо-ориентированного программирования,1
+настройка ci/cd,понимание принципов работы мобильного приложения,1
+настройка ci/cd,распространенные шаблоны проектирования,1
+настройка ci/cd,сложные анимации и ux сюжеты,1
+настройка по,настройка сетевых подключений,1
+настройка по,работа с базами данных,1
+настройка по,умение работать в коллективе,1
+настройка сетевых подключений,работа с базами данных,1
+настройка сетевых подключений,умение работать в коллективе,1
+обновление конфигурации 1с,обучение и развитие,2
+обновление конфигурации 1с,разработка по,2
+обновление конфигурации 1с,разработка технических заданий,2
+образованность,организация учебного процесса,1
+образованность,ответственное отношение к работе,1
+образованность,преподавание,1
+обучение и развитие,ооп,1
+обучение и развитие,работа в команде,1
+обучение и развитие,разработка по,2
+обучение и развитие,разработка технических заданий,2
+онлайн касса,работа с банками,1
+онлайн касса,разработка по,1
+онлайн касса,с#,1
+ооп,паттерны,1
+ооп,приложения,1
+ооп,программирование,1
+ооп,программист,1
+ооп,работа в команде,5
+ооп,разработка,1
+ооп,разработка по,1
+ооп,разработка под android,1
+ооп,разработчик,1
+ооп,рефакторинг кода,1
+ооп,торговая площадка,1
+ооп,умение адаптироваться,1
+ооп,умение принимать решения,1
+ооп,умение работать в команде,1
+ооп и структуры данных,опыт разработки ios-приложений в команде разработчиков от 5 лет,1
+ооп и структуры данных,понимание принципов di и протоколо-ориентированного программирования,1
+ооп и структуры данных,понимание принципов работы мобильного приложения,1
+ооп и структуры данных,распространенные шаблоны проектирования,1
+ооп и структуры данных,сложные анимации и ux сюжеты,1
+оптимизация кода,"опытный пользователь пк, знание ms office",1
+оптимизация кода,организационная осведомленность,1
+оптимизация кода,разработка по,1
+оптимизация кода,тайм-менеджмент,1
+оптимизация кода,удаленная работа,1
+оптимизация кода,улаживание конфликтов,1
+оптимизация кода,эффективное принятие решений,1
+опыт разработки ios-приложений в команде разработчиков от 5 лет,понимание принципов di и протоколо-ориентированного программирования,1
+опыт разработки ios-приложений в команде разработчиков от 5 лет,понимание принципов работы мобильного приложения,1
+опыт разработки ios-приложений в команде разработчиков от 5 лет,распространенные шаблоны проектирования,1
+опыт разработки ios-приложений в команде разработчиков от 5 лет,сложные анимации и ux сюжеты,1
+"опытный пользователь пк, знание ms office",организационная осведомленность,1
+"опытный пользователь пк, знание ms office",удаленная работа,1
+"опытный пользователь пк, знание ms office",улаживание конфликтов,1
+"опытный пользователь пк, знание ms office",эффективное принятие решений,1
+организационная осведомленность,удаленная работа,1
+организационная осведомленность,улаживание конфликтов,1
+организационная осведомленность,эффективное принятие решений,1
+организация учебного процесса,ответственное отношение к работе,1
+организация учебного процесса,преподавание,1
+ответственное отношение к работе,преподавание,1
+ответственность,пунктуальность,1
+ответственность,системное мышление,1
+ответственность,умение и желание быстро обучаться,1
+ответственность,широкий кругозор,1
+паттерны,разработка под android,1
+понимание принципов di и протоколо-ориентированного программирования,понимание принципов работы мобильного приложения,1
+понимание принципов di и протоколо-ориентированного программирования,распространенные шаблоны проектирования,1
+понимание принципов di и протоколо-ориентированного программирования,сложные анимации и ux сюжеты,1
+понимание принципов работы мобильного приложения,распространенные шаблоны проектирования,1
+понимание принципов работы мобильного приложения,сложные анимации и ux сюжеты,1
+приложения,программирование,1
+приложения,программист,1
+приложения,разработка,1
+приложения,разработчик,1
+приложения,рефакторинг кода,1
+программирование,программист,1
+программирование,разработка,1
+программирование,разработчик,1
+программист,программист мобильных приложений,1
+программист,разработка,1
+программист,разработка по,1
+программист,разработчик,1
+программист мобильных приложений,разработка по,1
+пунктуальность,системное мышление,1
+пунктуальность,умение и желание быстро обучаться,1
+пунктуальность,широкий кругозор,1
+работа в команде,умение работать в команде,1
+работа в команде,управление командой,1
+работа с базами данных,умение работать в коллективе,1
+работа с банками,разработка по,1
+работа с банками,с#,1
+разрабатывать приложения,средний middle,1
+разработка,разработчик,1
+разработка компьютерных игр,удаленная работа,1
+разработка нового продукта,разработка по,3
+разработка по,разработка технических заданий,2
+разработка по,с#,1
+разработка по,удаленная работа,1
+разработка по,управление командой,1
+разработка приложений,тестирование ios-приложений,1
+распространенные шаблоны проектирования,сложные анимации и ux сюжеты,1
+с++,структуры данных,1
+сicerone,сoroutines,3
+системное мышление,умение и желание быстро обучаться,1
+системное мышление,широкий кругозор,1
+соблюдение сроков,умение находить общий язык,1
+удаленная работа,улаживание конфликтов,1
+удаленная работа,управление командой,1
+удаленная работа,фитнес,1
+удаленная работа,эффективное принятие решений,1
+улаживание конфликтов,эффективное принятие решений,1
+умение и желание быстро обучаться,широкий кругозор,1

@@ -1,0 +1,47 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-parallel
+spec:
+  completionMode: Indexed
+  completions: 4
+  parallelism: 4
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: calculation
+          image: skills-mapreduce:local
+          imagePullPolicy: Never
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              set -e
+              part="${JOB_COMPLETION_INDEX}"
+              echo "Обрабатываю часть ${part}"
+              uv run --no-sync python src/mapreduce.py \
+                --endpoint http://rustfs:9000 \
+                --bucket hh-lake \
+                --key "parts/part-${part}.csv" \
+                --chunk-size 5000 \
+                --output-dir "results/part-${part}"
+              sleep 3600
+          env:
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-credentials
+                  key: access-key
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rustfs-credentials
+                  key: secret-key
+          resources:
+            requests:
+              cpu: "1"
+              memory: 128Mi
+            limits:
+              cpu: "1"
+              memory: 256Mi

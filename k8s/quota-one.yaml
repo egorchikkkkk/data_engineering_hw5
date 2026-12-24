@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: quota-one
+  namespace: quota-lab
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: sleeper
+          image: skills-mapreduce:local
+          imagePullPolicy: Never
+          command: ["/bin/sh", "-c"]
+          args: ["sleep 600"]
+          resources:
+            requests:
+              cpu: 700m
+              memory: 64Mi
+            limits:
+              cpu: "1"
+              memory: 128Mi

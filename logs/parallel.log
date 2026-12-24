@@ -1,0 +1,88 @@
+[pod/skills-parallel-3-89k6b/calculation] Обрабатываю часть 3
+[pod/skills-parallel-3-89k6b/calculation] Чанк 1: пик памяти процесса 79.5 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 2: пик памяти процесса 108.4 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 3: пик памяти процесса 108.9 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 4: пик памяти процесса 109.2 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 5: пик памяти процесса 110.0 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 6: пик памяти процесса 110.9 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 7: пик памяти процесса 111.4 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 8: пик памяти процесса 111.4 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 9: пик памяти процесса 111.4 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 10: пик памяти процесса 111.4 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 11: пик памяти процесса 111.8 MiB
+[pod/skills-parallel-3-89k6b/calculation] Чанк 12: пик памяти процесса 113.0 MiB
+[pod/skills-parallel-3-89k6b/calculation] Всего чанков: 12
+[pod/skills-parallel-3-89k6b/calculation] Суммарный размер чанков: 57347
+[pod/skills-parallel-3-89k6b/calculation] Размер последнего чанка: 2347
+[pod/skills-parallel-3-89k6b/calculation] Всего уникальных навыков: 547
+[pod/skills-parallel-3-89k6b/calculation] Самые популярные навыки (5): [('kotlin', 328), ('android', 273), ('ios', 239), ('git', 229), ('java', 214)]
+[pod/skills-parallel-3-89k6b/calculation] Всего уникальных пар навыков: 5286
+[pod/skills-parallel-3-89k6b/calculation] Самые популярные пары навыков (3): [(('java', 'kotlin'), 184), (('android', 'kotlin'), 184), (('ios', 'swift'), 153)]
+[pod/skills-parallel-3-89k6b/calculation] Всего уникальных троек навыков: 22029
+[pod/skills-parallel-3-89k6b/calculation] Самые популярные тройки навыков (3): [(('android', 'java', 'kotlin'), 92), (('android', 'android sdk', 'kotlin'), 90), (('android sdk', 'java', 'kotlin'), 76)]
+[pod/skills-parallel-0-ntx57/calculation] Обрабатываю часть 0
+[pod/skills-parallel-0-ntx57/calculation] Чанк 1: пик памяти процесса 79.9 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 2: пик памяти процесса 108.7 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 3: пик памяти процесса 108.9 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 4: пик памяти процесса 110.7 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 5: пик памяти процесса 110.7 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 6: пик памяти процесса 110.8 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 7: пик памяти процесса 112.7 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 8: пик памяти процесса 112.7 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 9: пик памяти процесса 112.9 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 10: пик памяти процесса 113.6 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 11: пик памяти процесса 113.6 MiB
+[pod/skills-parallel-0-ntx57/calculation] Чанк 12: пик памяти процесса 113.6 MiB
+[pod/skills-parallel-0-ntx57/calculation] Всего чанков: 12
+[pod/skills-parallel-0-ntx57/calculation] Суммарный размер чанков: 57347
+[pod/skills-parallel-0-ntx57/calculation] Размер последнего чанка: 2347
+[pod/skills-parallel-0-ntx57/calculation] Всего уникальных навыков: 628
+[pod/skills-parallel-0-ntx57/calculation] Самые популярные навыки (5): [('kotlin', 343), ('android', 292), ('ios', 224), ('git', 223), ('java', 216)]
+[pod/skills-parallel-0-ntx57/calculation] Всего уникальных пар навыков: 7014
+[pod/skills-parallel-0-ntx57/calculation] Самые популярные пары навыков (3): [(('android', 'kotlin'), 190), (('java', 'kotlin'), 178), (('ios', 'swift'), 140)]
+[pod/skills-parallel-0-ntx57/calculation] Всего уникальных троек навыков: 33377
+[pod/skills-parallel-0-ntx57/calculation] Самые популярные тройки навыков (3): [(('android', 'android sdk', 'kotlin'), 104), (('android', 'java', 'kotlin'), 86), (('android sdk', 'java', 'kotlin'), 74)]
+[pod/skills-parallel-1-6bdfg/calculation] Обрабатываю часть 1
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 1: пик памяти процесса 79.4 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 2: пик памяти процесса 108.3 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 3: пик памяти процесса 109.3 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 4: пик памяти процесса 109.9 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 5: пик памяти процесса 110.4 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 6: пик памяти процесса 110.8 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 7: пик памяти процесса 112.4 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 8: пик памяти процесса 112.4 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 9: пик памяти процесса 112.6 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 10: пик памяти процесса 113.4 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 11: пик памяти процесса 113.7 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Чанк 12: пик памяти процесса 113.7 MiB
+[pod/skills-parallel-1-6bdfg/calculation] Всего чанков: 12
+[pod/skills-parallel-1-6bdfg/calculation] Суммарный размер чанков: 57347
+[pod/skills-parallel-1-6bdfg/calculation] Размер последнего чанка: 2347
+[pod/skills-parallel-1-6bdfg/calculation] Всего уникальных навыков: 579
+[pod/skills-parallel-1-6bdfg/calculation] Самые популярные навыки (5): [('kotlin', 361), ('android', 318), ('java', 225), ('git', 222), ('ios', 202)]
+[pod/skills-parallel-1-6bdfg/calculation] Всего уникальных пар навыков: 6174
+[pod/skills-parallel-1-6bdfg/calculation] Самые популярные пары навыков (3): [(('android', 'kotlin'), 228), (('java', 'kotlin'), 197), (('android sdk', 'kotlin'), 133)]
+[pod/skills-parallel-1-6bdfg/calculation] Всего уникальных троек навыков: 29420
+[pod/skills-parallel-1-6bdfg/calculation] Самые популярные тройки навыков (3): [(('android', 'android sdk', 'kotlin'), 107), (('android', 'java', 'kotlin'), 102), (('android', 'git', 'kotlin'), 73)]
+[pod/skills-parallel-2-mgvnt/calculation] Обрабатываю часть 2
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 1: пик памяти процесса 80.5 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 2: пик памяти процесса 109.0 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 3: пик памяти процесса 109.3 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 4: пик памяти процесса 109.4 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 5: пик памяти процесса 110.3 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 6: пик памяти процесса 110.7 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 7: пик памяти процесса 111.3 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 8: пик памяти процесса 111.3 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 9: пик памяти процесса 112.5 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 10: пик памяти процесса 112.5 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 11: пик памяти процесса 112.5 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Чанк 12: пик памяти процесса 112.5 MiB
+[pod/skills-parallel-2-mgvnt/calculation] Всего чанков: 12
+[pod/skills-parallel-2-mgvnt/calculation] Суммарный размер чанков: 57347
+[pod/skills-parallel-2-mgvnt/calculation] Размер последнего чанка: 2347
+[pod/skills-parallel-2-mgvnt/calculation] Всего уникальных навыков: 559
+[pod/skills-parallel-2-mgvnt/calculation] Самые популярные навыки (5): [('kotlin', 309), ('android', 290), ('ios', 235), ('git', 212), ('java', 203)]
+[pod/skills-parallel-2-mgvnt/calculation] Всего уникальных пар навыков: 5849
+[pod/skills-parallel-2-mgvnt/calculation] Самые популярные пары навыков (3): [(('android', 'kotlin'), 183), (('java', 'kotlin'), 160), (('ios', 'swift'), 144)]
+[pod/skills-parallel-2-mgvnt/calculation] Всего уникальных троек навыков: 26931
+[pod/skills-parallel-2-mgvnt/calculation] Самые популярные тройки навыков (3): [(('android', 'android sdk', 'kotlin'), 89), (('android', 'java', 'kotlin'), 84), (('android sdk', 'java', 'kotlin'), 65)]
